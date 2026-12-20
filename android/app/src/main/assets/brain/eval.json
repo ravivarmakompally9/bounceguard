@@ -1,0 +1,22 @@
+{
+ "note": "Money Brain accuracy on the frozen 363-question test set (held-out phrasings + 2 unseen bank SMS formats), scored with the same LiteRT-LM engine as the phone. Written by hand from model/train/results; update after each training round.",
+ "testQuestions": 363,
+ "base": {
+  "label": "Google FunctionGemma 270M (untrained)",
+  "function": 2.5,
+  "amount": 5.1
+ },
+ "finetuned": {
+  "label": "Fine-tuned by us (round 3)",
+  "function": 94.5,
+  "amount": 97.7
+ },
+ "byLanguage": {
+  "te": 96.2,
+  "hi": 96.2,
+  "en": 100.0,
+  "tg": 92.3,
+  "hg": 76.9,
+  "sms": 100.0
+ }
+}

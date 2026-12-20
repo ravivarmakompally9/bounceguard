@@ -1,0 +1,4936 @@
+{
+ "label": "r3-val3",
+ "bos": true,
+ "seconds": 58.0,
+ "overall": {
+  "n": 229,
+  "function": 98.3,
+  "amount": 96.9,
+  "exact": 85.2
+ },
+ "by_lang": {
+  "en": {
+   "n": 48,
+   "function": 100.0,
+   "amount": 100.0,
+   "exact": 100.0
+  },
+  "hg": {
+   "n": 35,
+   "function": 97.1,
+   "amount": 100.0,
+   "exact": 88.6
+  },
+  "hi": {
+   "n": 40,
+   "function": 95.0,
+   "amount": 91.7,
+   "exact": 92.5
+  },
+  "sms": {
+   "n": 45,
+   "function": 100.0,
+   "amount": 97.8,
+   "exact": 51.1
+  },
+  "te": {
+   "n": 29,
+   "function": 100.0,
+   "amount": 90.0,
+   "exact": 89.7
+  },
+  "tg": {
+   "n": 32,
+   "function": 96.9,
+   "amount": 100.0,
+   "exact": 93.8
+  }
+ },
+ "predictions": [
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_upi",
+   "query": "ICICI Bank Acct XX8654 debited for Rs 963.00 on 10-Dec-26; PHONEPE MERCHANT credited. UPI:779061429582. Avl Bal Rs 89,578.58. Call 18002662 for dispute.",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x8654",
+     "type": "debit",
+     "amount": 963,
+     "merchant": "PHONEPE MERCHANT",
+     "balance": 89578.58,
+     "date": "2026-12-10"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x8654<escape>,amount:963,balance:89578.58,date:<escape>2026-12-10<escape>,merchant:<escape>PHONEPE MERCHANT<escape>,type:<escape>debit<escape>}",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x8654",
+     "amount": 963,
+     "balance": 89578.58,
+     "date": "2026-12-10",
+     "merchant": "PHONEPE MERCHANT",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "en",
+   "kind": "voice",
+   "query": "lock my salary plan",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "lock"
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>lock<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "lock"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "ee week save chesa, mechhuko",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "saved_well",
+     "tone": "gentle"
+    }
+   },
+   "raw": "<start_function_call>call:coach{kind:<escape>saved_well<escape>,tone:<escape>gentle<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "kind": "saved_well",
+     "tone": "gentle"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "बचत में 6000 रुपये डालो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "savings",
+     "amount": 6000
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:6000,pot:<escape>savings<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 6000,
+     "pot": "savings"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "HDFC se rs.10,000 nikal sakta hoon",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 10000,
+     "from_account": "hdfc"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:10000,from_account:<escape>hdfc<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 10000,
+     "from_account": "hdfc"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "voice",
+   "query": "₹40,000 రూపాయలు ఖర్చు చేస్తే ఏమైనా ఇబ్బందా?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 40000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:40000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 40000
+    }
+   }
+  },
+  {
+   "func": "add_goal",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "goa ke liye ₹15,000 ka goal banao",
+   "call": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "goa",
+     "target_amount": 15000
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>goa<escape>,target_amount:15000}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "goa",
+     "target_amount": 15000
+    }
+   }
+  },
+  {
+   "func": "clarify",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "मदद",
+   "call": {
+    "name": "clarify",
+    "arguments": {
+     "options": [
+      "free_to_spend",
+      "check_bill",
+      "goal_status"
+     ]
+    }
+   },
+   "raw": "<start_function_call>call:clarify{options:[<escape>free_to_spend<escape>,<escape>check_bill<escape>,<escape>goal_status<escape>]}<end_function_call>",
+   "pred": {
+    "name": "clarify",
+    "arguments": {
+     "options": [
+      "free_to_spend",
+      "check_bill",
+      "goal_status"
+     ]
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "en",
+   "kind": "voice",
+   "query": "what if my salary is 7 days late?",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "salary_late",
+     "days": 7
+    }
+   },
+   "raw": "<start_function_call>call:what_if{days:7,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 7,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "en",
+   "kind": "voice",
+   "query": "why is netflix so high?",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>netflix<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "hdfc_sent",
+   "query": "Sent Rs.8,500.00 From HDFC Bank A/C *9784 To BAJAJ FIN On 27/09/26 Ref 598856491380 Not You? Call 18002586161",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9784",
+     "type": "debit",
+     "amount": 8500,
+     "merchant": "BAJAJ FIN",
+     "date": "2026-09-27"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9784<escape>,amount:8500,date:<escape>2026-09-27<escape>,merchant:<escape>BAJAJ FIN<escape>,type:<escape>debit<escape>}<end_function_call>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9784",
+     "amount": 8500,
+     "date": "2026-09-27",
+     "merchant": "BAJAJ FIN",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "te",
+   "kind": "voice",
+   "query": "జీతం రోజు ICICI కి ₹1,800 పంపమని గుర్తు చేయి",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "salary_day",
+     "text": "move money to ICICI",
+     "amount": 1800
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{amount:1800,text:<escape>move money to ICICI<escape>,trigger:<escape>salary_day<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "amount": 1800,
+     "text": "move money to ICICI",
+     "trigger": "salary_day"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_upi",
+   "query": "Dear UPI user A/C X7972 debited by 24701.80 on date 19Sep26 trf to CRED CLUB Refno 470189678175. Avl Bal Rs.63,844.64. If not u? call 1800111109 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7972",
+     "type": "debit",
+     "amount": 24701.8,
+     "merchant": "CRED CLUB",
+     "balance": 63844.64,
+     "date": "2026-09-19"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x7972<escape>,amount:24701.8,balance:63844.64,date:<escape>2026-09-19<escape>,merchant:<escape>CRED CLUB<escape>,type:<escape>de",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7972",
+     "amount": 24701.8,
+     "balance": 63844.64,
+     "date": "2026-09-19",
+     "merchant": "CRED CLUB"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "te",
+   "kind": "voice",
+   "query": "నేను 38, IT లో పని, విశాఖపట్నం",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 38,
+     "job": "salaried",
+     "city": "Visakhapatnam"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:38,city:<escape>Visakhapatnam<escape>,job:<escape>salaried<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 38,
+     "city": "Visakhapatnam",
+     "job": "salaried"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "car EMI bounce avtunda?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>car emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "EMI रिटर्न क्यों हुई?",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:bounce_status{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "en",
+   "kind": "voice",
+   "query": "check my phone emi",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>phone emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.62.63 debited from A/c XX3625 on 15-06-26 towards MEDPLUS. Avl Bal: Rs.74,889.19",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x3625",
+     "type": "debit",
+     "amount": 62.63,
+     "merchant": "MEDPLUS",
+     "balance": 74889.19,
+     "date": "2026-06-15"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x3625<escape>,amount:62.63,balance:74889.19,date:<escape>2026-06-15<escape>,merchant:<escape>MEDPLUS<escape>,type:<escape>debit<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x3625",
+     "amount": 62.63,
+     "balance": 74889.19,
+     "date": "2026-06-15",
+     "merchant": "MEDPLUS",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "naaku health insurance undi",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "health_ins": true
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "insurance"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "फ़्री टू स्पेंड क्यों बढ़ गया?",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>free_to_spend<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.1,731.40 debited from A/c XX3629 on 07-03-27 towards PHONEPE MERCHANT. Avl Bal: Rs.7,251.09",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x3629",
+     "type": "debit",
+     "amount": 1731.4,
+     "merchant": "PHONEPE MERCHANT",
+     "balance": 7251.09,
+     "date": "2027-03-07"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x3629<escape>,amount:1731.4,balance:7251.09,date:<escape>2027-03-07<escape>,merchant:<escape>PHONEPE MERCHANT<escape>,type:<escape>debit",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x3629",
+     "amount": 1731.4,
+     "balance": 7251.09,
+     "date": "2027-03-07",
+     "merchant": "PHONEPE MERCHANT"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_upi",
+   "query": "ICICI Bank Acct XX5364 debited for Rs 922.00 on 03-Jul-27; HPCL FUEL credited. UPI:719362966005. Avl Bal Rs 65,984.63. Call 18002662 for dispute.",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x5364",
+     "type": "debit",
+     "amount": 922,
+     "merchant": "HPCL FUEL",
+     "balance": 65984.63,
+     "date": "2027-07-03"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x5364<escape>,amount:922,balance:65984.63,date:<escape>2027-07-03<escape>,merchant:<escape>HPCL FUEL<escape>,type:<escape>debit<escape>}",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x5364",
+     "amount": 922,
+     "balance": 65984.63,
+     "date": "2027-07-03",
+     "merchant": "HPCL FUEL",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "hindi mein baat karo",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "language": "hi"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{language:<escape>hi<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "language": "hi"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "en",
+   "kind": "voice",
+   "query": "the emi bounced, what should i do?",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "en",
+   "kind": "voice",
+   "query": "why did free to spend go up?",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>free_to_spend<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "agar achanak 3 hazaar ka kharcha aa jaye toh?",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "big_expense",
+     "amount": 3000
+    }
+   },
+   "raw": "<start_function_call>call:what_if{amount:3000,event:<escape>big_expense<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "amount": 3000,
+     "event": "big_expense"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_hindi",
+   "query": "आपके खाते XX9293 से रु 227.70 डेबिट किए गए, 13May26 को SWIGGY को UPI से। उपलब्ध शेष रु 6,037.63 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9293",
+     "type": "debit",
+     "amount": 227.7,
+     "merchant": "SWIGGY",
+     "balance": 6037.63,
+     "date": "2026-05-13"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9293<escape>,amount:227.7,balance:6037.63,date:<escape>2026-05-13<escape>,merchant:<escape>SWIGGY<escape>,type:<escape>debit<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9293",
+     "amount": 227.7,
+     "balance": 6037.63,
+     "date": "2026-05-13",
+     "merchant": "SWIGGY",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "te",
+   "kind": "voice",
+   "query": "నా సేవింగ్స్ ఎందుకు ఎరుపుగా ఉంది?",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "do i have 1.5k to spare for a headphones?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1500
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:1500}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1500
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "voice",
+   "query": "నా డబ్బు ఆరోగ్యం ఎలా ఉంది",
+   "call": {
+    "name": "health_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:health_status{}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "Goa goal kaisa chal raha hai?",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "voice",
+   "query": "కూరగాయలు కి 800 రూపాయలు ఇచ్చా",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 800,
+     "category": "groceries"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:800,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 800,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "en",
+   "kind": "voice",
+   "query": "what's my money health score",
+   "call": {
+    "name": "health_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:health_status{}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "voice",
+   "query": "పాలు కి రెండు వందలు ఇచ్చా",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 200,
+     "category": "groceries"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:200,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 200,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "te",
+   "kind": "voice",
+   "query": "ఈ వారం ఏ బిల్లులు ఉన్నాయి?",
+   "call": {
+    "name": "list_bills",
+    "arguments": {
+     "period": "week"
+    }
+   },
+   "raw": "<start_function_call>call:list_bills{period:<escape>week<escape>}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {
+     "period": "week"
+    }
+   }
+  },
+  {
+   "func": "clarify",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "EMI का क्या",
+   "call": {
+    "name": "clarify",
+    "arguments": {
+     "options": [
+      "check_bill",
+      "list_bills",
+      "bounce_status"
+     ]
+    }
+   },
+   "raw": "<start_function_call>call:clarify{options:[<escape>check_bill<escape>,<escape>list_bills<escape>,<escape>bounce_status<escape>]}<end_function_call>",
+   "pred": {
+    "name": "clarify",
+    "arguments": {
+     "options": [
+      "check_bill",
+      "list_bills",
+      "bounce_status"
+     ]
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.276.54 debited from A/c XX9416 on 07-02-26 towards HPCL FUEL. Avl Bal: Rs.10,315.52",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9416",
+     "type": "debit",
+     "amount": 276.54,
+     "merchant": "HPCL FUEL",
+     "balance": 10315.52,
+     "date": "2026-02-07"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9416<escape>,amount:276.54,balance:10315.52,date:<escape>2026-02-07<escape>,merchant:<escape>HPCL FUEL<escape>,type:<escape>de",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9416",
+     "amount": 276.54,
+     "balance": 10315.52,
+     "date": "2026-02-07",
+     "merchant": "HPCL FUEL"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_upi",
+   "query": "Dear UPI user A/C X6866 debited by 21500.00 on date 02Dec27 trf to BAJAJ FIN Refno 128933466723. Avl Bal Rs.45,403.47. If not u? call 1800111109 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x6866",
+     "type": "debit",
+     "amount": 21500,
+     "merchant": "BAJAJ FIN",
+     "balance": 45403.47,
+     "date": "2027-12-02"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x6866<escape>,amount:21500,balance:45403.47,date:<escape>2027-12-02<escape>,merchant:<escape>BAJAJ FIN<escape>,type:<escape>de",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x6866",
+     "amount": 21500,
+     "balance": 45403.47,
+     "date": "2027-12-02",
+     "merchant": "BAJAJ FIN"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "en",
+   "kind": "voice",
+   "query": "is there enough for my bike emi?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>bike emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.26,884.10 debited from A/c XX8183 on 17-05-27 towards DMART. Avl Bal: Rs.80,416.03",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x8183",
+     "type": "debit",
+     "amount": 26884.1,
+     "merchant": "DMART",
+     "balance": 80416.03,
+     "date": "2027-05-17"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x8183<escape>,amount:26884.1,balance:80416.03,date:<escape>2027-05-17<escape>,merchant:<escape>DMART<escape>,type:<escape>de",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x8183",
+     "amount": 26884.1,
+     "balance": 80416.03,
+     "date": "2027-05-17",
+     "merchant": "DMART"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "en",
+   "kind": "voice",
+   "query": "what if my salary is 4 days late",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "salary_late",
+     "days": 4
+    }
+   },
+   "raw": "<start_function_call>call:what_if{days:4,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 4,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "salary wale din ICICI mein rs.3,500 daalne ka remind karna",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "salary_day",
+     "text": "move money to ICICI",
+     "amount": 3500
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{amount:3500,text:<escape>move money to ICICI<escape>,trigger:<escape>salary_day<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "amount": 3500,
+     "text": "move money to ICICI",
+     "trigger": "salary_day"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "hdfc_sent",
+   "query": "Sent Rs.14,000.00 From HDFC Bank A/C *1167 To BAJAJ FIN On 01/05/26 Ref 733083813890 Not You? Call 18002586161",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x1167",
+     "type": "debit",
+     "amount": 14000,
+     "merchant": "BAJAJ FIN",
+     "date": "2026-05-01"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x1167<escape>,amount:14000,date:<escape>2026-05-01<escape>,merchant:<escape>BAJAJ FIN<escape>,type:<escape>debit<escape>}<end_function_call>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x1167",
+     "amount": 14000,
+     "date": "2026-05-01",
+     "merchant": "BAJAJ FIN",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "खर्च के लिए कितना है",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "kotak_credit",
+   "query": "Rs.35,452.40 credited to your Kotak Bank a/c XX9967 on 10-10-27 by PRIYA S. Bal: Rs.34,425.62",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9967",
+     "type": "credit",
+     "amount": 35452.4,
+     "merchant": "PRIYA S",
+     "balance": 34425.62,
+     "date": "2027-10-10"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9967<escape>,amount:35452.4,balance:34425.62,date:<escape>2027-10-10<escape>,merchant:<escape>PRIYA S<escape>,type:<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9967",
+     "amount": 35452.4,
+     "balance": 34425.62,
+     "date": "2027-10-10",
+     "merchant": "PRIYA S"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "sbi nundi 30k teeyocha?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 30000,
+     "from_account": "sbi"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:30000,from_account:<escape>savings<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 30000,
+     "from_account": "savings"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "bus ki rs.450 ichanu",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 450,
+     "category": "transport"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:450,category:<escape>transport<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 450,
+     "category": "transport"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_upi",
+   "query": "ICICI Bank Acct XX9859 debited for Rs 596.63 on 24-Oct-26; APOLLO PHARMACY credited. UPI:167333107742. Avl Bal Rs 20,633.41. Call 18002662 for dispute.",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9859",
+     "type": "debit",
+     "amount": 596.63,
+     "merchant": "APOLLO PHARMACY",
+     "balance": 20633.41,
+     "date": "2026-10-24"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9859<escape>,amount:596.63,balance:20633.41,date:<escape>2026-10-24<escape>,merchant:<escape>APOLLO PHARMACY<escape>,type",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9859",
+     "amount": 596.63,
+     "balance": 20633.41,
+     "date": "2026-10-24",
+     "merchant": "APOLLO PHARMACY"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Will spending Rs 1200 right now hurt my bills?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1200,
+     "when": "today"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:1200,when:<escape>today<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1200,
+     "when": "today"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "Kotak से ₹45,000 निकाल सकता हूँ?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 45000,
+     "from_account": "kotak"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:45000,from_account:<escape>kotak<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 45000,
+     "from_account": "kotak"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "मेरा सैलरी प्लान दिखाओ",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "show"
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>show<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "show"
+    }
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "is mahine kya kya bharna hai",
+   "call": {
+    "name": "list_bills",
+    "arguments": {
+     "period": "month"
+    }
+   },
+   "raw": "<start_function_call>call:list_bills{period:<escape>month<escape>,type:<escape>emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {
+     "period": "month",
+     "type": "emi"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "en",
+   "kind": "voice",
+   "query": "What is this SMS charge",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>sms_charge<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "kotak_credit",
+   "query": "Rs.62,400.00 credited to your Kotak Bank a/c XX5491 on 02-02-26 by ACME SOFTWARE PVT LTD SALARY. Bal: Rs.81,493.32",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x5491",
+     "type": "credit",
+     "amount": 62400,
+     "merchant": "ACME SOFTWARE PVT LTD SALARY",
+     "balance": 81493.32,
+     "date": "2026-02-02"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x5491<escape>,amount:62400,balance:81493.32,date:<escape>2026-02-02<escape>,merchant:<escape>ACME SOFTWARE PVT LTD SALARY<escape>,",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x5491",
+     "amount": 62400,
+     "balance": 81493.32,
+     "date": "2026-02-02",
+     "merchant": "ACME SOFTWARE PVT LTD SALARY"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "English lo matladu",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "language": "en"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{language:<escape>en<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "language": "en"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "bus pe rs.600 cash kharch kiye",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 600,
+     "category": "transport"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:600,category:<escape>transport<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 600,
+     "category": "transport"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_hindi",
+   "query": "आपके खाते XX7786 से रु 500.00 डेबिट किए गए, 05Jan27 को DMART को UPI से। उपलब्ध शेष रु 38,293.77 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7786",
+     "type": "debit",
+     "amount": 500,
+     "merchant": "DMART",
+     "balance": 38293.77,
+     "date": "2027-01-05"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x7786<escape>,amount:500,balance:38293.77,date:<escape>2027-01-05<escape>,merchant:<escape>DMART<escape>,type:<escape>debit<escape>}<end_function_call>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7786",
+     "amount": 500,
+     "balance": 38293.77,
+     "date": "2027-01-05",
+     "merchant": "DMART",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "free paisa kitna hai",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Remind me on salary day to move ₹4,000 to Kotak",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "salary_day",
+     "text": "move money to Kotak",
+     "amount": 4000
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{amount:4000,text:<escape>move money to Kotak<escape>,trigger:<escape>salary_day<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "amount": 4000,
+     "text": "move money to Kotak",
+     "trigger": "salary_day"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "insurance ki balance saripotunda?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "ippudu 45k kharchu pettocha?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 45000,
+     "when": "today"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:45000,when:<escape>today<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 45000,
+     "when": "today"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.1,500.00 debited from A/c XX8073 on 16-10-26 towards HPCL FUEL. Avl Bal: Rs.26,836.88",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x8073",
+     "type": "debit",
+     "amount": 1500,
+     "merchant": "HPCL FUEL",
+     "balance": 26836.88,
+     "date": "2026-10-16"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x8073<escape>,amount:1500,balance:26836.88,date:<escape>2026-10-16<escape>,merchant:<escape>HPCL FUEL<escape>,type:<escape>debit<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x8073",
+     "amount": 1500,
+     "balance": 26836.88,
+     "date": "2026-10-16",
+     "merchant": "HPCL FUEL",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Can I spend 1500 rupees today",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1500,
+     "when": "today"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:1500,when:<escape>today<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1500,
+     "when": "today"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "tea ki 60 rupayalu ichanu",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 60,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:60,category:<escape>food<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 60,
+     "category": "food"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.655.37 debited from A/c XX6410 on 22-11-26 towards PHONEPE MERCHANT. Avl Bal: Rs.1,829.67",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x6410",
+     "type": "debit",
+     "amount": 655.37,
+     "merchant": "PHONEPE MERCHANT",
+     "balance": 1829.67,
+     "date": "2026-11-22"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x6410<escape>,amount:655.37,balance:1829.67,date:<escape>2026-11-22<escape>,merchant:<escape>PHONEPE MERCHANT<escape>,type:<escape>debit",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x6410",
+     "amount": 655.37,
+     "balance": 1829.67,
+     "date": "2026-11-22",
+     "merchant": "PHONEPE MERCHANT"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "फ़ोन EMI के लिए पैसे काफ़ी हैं?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>phone emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "डॉक्टर पर ₹600 रुपये कैश खर्च किए",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 600,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:600,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 600,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_upi",
+   "query": "ICICI Bank Acct XX2384 debited for Rs 273.88 on 24-Sep-27; JIO RECHARGE credited. UPI:114541851799. Avl Bal Rs 21,495.04. Call 18002662 for dispute.",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2384",
+     "type": "debit",
+     "amount": 273.88,
+     "merchant": "JIO RECHARGE",
+     "balance": 21495.04,
+     "date": "2027-09-24"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x2384<escape>,amount:273.88,balance:21495.04,date:<escape>2027-09-24<escape>,merchant:<escape>JIO RECHARGE<escape>,type:<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2384",
+     "amount": 273.88,
+     "balance": 21495.04,
+     "date": "2027-09-24",
+     "merchant": "JIO RECHARGE"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "ye SMS charge kya hai?",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>sms_charge<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "entha kharchu pettochu?",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "is mahine kya kya bharna hai?",
+   "call": {
+    "name": "list_bills",
+    "arguments": {
+     "period": "month"
+    }
+   },
+   "raw": "<start_function_call>call:list_bills{period:<escape>month<escape>,type:<escape>emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {
+     "period": "month",
+     "type": "emi"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "payment bounce ho gaya, kya karun",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_upi",
+   "query": "Dear UPI user A/C X9339 debited by 112.00 on date 11Feb27 trf to IRCTC Refno 566082927457. Avl Bal Rs.85,391.77. If not u? call 1800111109 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9339",
+     "type": "debit",
+     "amount": 112,
+     "merchant": "IRCTC",
+     "balance": 85391.77,
+     "date": "2027-02-11"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9339<escape>,amount:112,balance:85391.77,date:<escape>2027-02-11<escape>,merchant:<escape>IRCTC<escape>,type:<escape>debit<escape>}<end_function_call>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9339",
+     "amount": 112,
+     "balance": 85391.77,
+     "date": "2027-02-11",
+     "merchant": "IRCTC",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "voice",
+   "query": "అద్దె కి బ్యాలెన్స్ సరిపోతుందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "rent"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>rent<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "rent"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_hindi",
+   "query": "आपके खाते XX9338 से रु 5000.00 डेबिट किए गए, 06Jan26 को MEDPLUS को UPI से। उपलब्ध शेष रु 13,667.74 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9338",
+     "type": "debit",
+     "amount": 5000,
+     "merchant": "MEDPLUS",
+     "balance": 13667.74,
+     "date": "2026-01-06"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9338<escape>,amount:5000,balance:13667.74,date:<escape>2026-01-06<escape>,merchant:<escape>MEDPLUS<escape>,type:<escape>debit<escape>}",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9338",
+     "amount": 5000,
+     "balance": 13667.74,
+     "date": "2026-01-06",
+     "merchant": "MEDPLUS",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Change my goals pot to rs.3,500",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 3500
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:3500,pot:<escape>goals<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 3500,
+     "pot": "goals"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.125.00 debited from A/c XX1526 on 14-04-26 towards MEDPLUS. Avl Bal: Rs.86,671.39",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x1526",
+     "type": "debit",
+     "amount": 125,
+     "merchant": "MEDPLUS",
+     "balance": 86671.39,
+     "date": "2026-04-14"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x1526<escape>,amount:125,balance:86671.39,date:<escape>2026-04-14<escape>,merchant:<escape>MEDPLUS<escape>,type:<escape>debit<escape>}<end_function_call>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x1526",
+     "amount": 125,
+     "balance": 86671.39,
+     "date": "2026-04-14",
+     "merchant": "MEDPLUS",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "add_goal",
+   "lang": "te",
+   "kind": "voice",
+   "query": "ఎమర్జెన్సీ ఫండ్ కోసం కొత్త గోల్",
+   "call": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>emergency<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "emergency"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "इस हफ़्ते बचत की, शाबाशी दो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "saved_well",
+     "tone": "gentle"
+    }
+   },
+   "raw": "<start_function_call>call:coach{kind:<escape>saved_well<escape>,tone:<escape>gentle<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "kind": "saved_well",
+     "tone": "gentle"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "naaku Rs 80000 watch konadaniki untaya",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 80000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:80000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 80000
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "350 doctor mein gaye",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:350,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "mere subscriptions dikhao",
+   "call": {
+    "name": "list_bills",
+    "arguments": {
+     "type": "subscription"
+    }
+   },
+   "raw": "<start_function_call>call:list_bills{type:<escape>subscription<escape>}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {
+     "type": "subscription"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "doctor ki rs.120 cash kharchu",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:120,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_upi",
+   "query": "ICICI Bank Acct XX2951 debited for Rs 4,000.00 on 17-May-26; HPCL FUEL credited. UPI:597543485810. Avl Bal Rs 64,074.49. Call 18002662 for dispute.",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2951",
+     "type": "debit",
+     "amount": 4000,
+     "merchant": "HPCL FUEL",
+     "balance": 64074.49,
+     "date": "2026-05-17"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x2951<escape>,amount:4000,balance:64074.49,date:<escape>2026-05-17<escape>,merchant:<escape>HPCL FUEL<escape>,type:<escape>debit<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2951",
+     "amount": 4000,
+     "balance": 64074.49,
+     "date": "2026-05-17",
+     "merchant": "HPCL FUEL",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "kotak_credit",
+   "query": "Rs.46,320.30 credited to your Kotak Bank a/c XX5527 on 13-06-26 by ACME SOFTWARE PVT LTD SALARY. Bal: Rs.58,640.82",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x5527",
+     "type": "credit",
+     "amount": 46320.3,
+     "merchant": "ACME SOFTWARE PVT LTD SALARY",
+     "balance": 58640.82,
+     "date": "2026-06-13"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x5527<escape>,amount:46320.3,balance:58640.82,date:<escape>2026-06-13<escape>,merchant:<escape>ACME SOFTWARE PVT LTD SALARY",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x5527",
+     "amount": 46320.3,
+     "balance": 58640.82,
+     "date": "2026-06-13"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Should I spend Rs 1200 on a TV?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1200
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:1200}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1200
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "hdfc_sent",
+   "query": "Sent Rs.586.00 From HDFC Bank A/C *9887 To PHONEPE MERCHANT On 22/05/27 Ref 401716471480 Not You? Call 18002586161",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9887",
+     "type": "debit",
+     "amount": 586,
+     "merchant": "PHONEPE MERCHANT",
+     "date": "2027-05-22"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9887<escape>,amount:586,date:<escape>2027-05-22<escape>,merchant:<escape>PHONEPE MERCHANT<escape>,type:<escape>debit<escape>}<end_function_call>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9887",
+     "amount": 586,
+     "date": "2027-05-22",
+     "merchant": "PHONEPE MERCHANT",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "te",
+   "kind": "voice",
+   "query": "నా క్రెడిట్ కార్డ్ బిల్ బౌన్స్ అయింది, ఇప్పుడు ఏం చేయాలి?",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "card"
+    }
+   },
+   "raw": "<start_function_call>call:bounce_status{bill:<escape>card<escape>}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "card"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "voice",
+   "query": "జీతం వచ్చాక ఫోన్ కొనడానికి ₹3,000 ఉందా?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 3000,
+     "when": "after_salary"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:3000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 3000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "can i afford 100000 once salary is credited",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 100000,
+     "when": "after_salary"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:100000,when:<escape>after_salary<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 100000,
+     "when": "after_salary"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "savings mein 2 hazaar daalo",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "savings",
+     "amount": 2000
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:2000,pot:<escape>savings<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 2000,
+     "pot": "savings"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "voice",
+   "query": "Axis నుండి ఇరవై ఐదు వేలు తీయొచ్చా?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 25000,
+     "from_account": "axis"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:20000,from_account:<escape>axis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 20000,
+     "from_account": "axis"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "voice",
+   "query": "ఈ 1000 బహుమతి కొనొచ్చా?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:1000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "shoes 8000 ki konala, ok na?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:8000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "card bill bounce avtunda",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "card"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>card<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "card"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "मेरी EMI कट जाएगी ना",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "clarify",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "paisa",
+   "call": {
+    "name": "clarify",
+    "arguments": {
+     "options": [
+      "free_to_spend",
+      "check_bill",
+      "goal_status"
+     ]
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>income<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "income"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "bounce ayindi em cheyali",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "hdfc_sent",
+   "query": "Sent Rs.16,500.00 From HDFC Bank A/C *7162 To IRCTC On 19/08/27 Ref 958531992453 Not You? Call 18002586161",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7162",
+     "type": "debit",
+     "amount": 16500,
+     "merchant": "IRCTC",
+     "date": "2027-08-19"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x7162<escape>,amount:16500,date:<escape>2027-08-19<escape>,merchant:<escape>IRCTC<escape>,type:<escape>debit<escape>}<end_function_call>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7162",
+     "amount": 16500,
+     "date": "2027-08-19",
+     "merchant": "IRCTC",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Will my phone EMI go through?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>phone emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "te",
+   "kind": "voice",
+   "query": "శాలరీ 7 రోజులు లేట్ అయితే ఏమవుతుంది",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "salary_late",
+     "days": 7
+    }
+   },
+   "raw": "<start_function_call>call:what_if{days:7,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 7,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "en",
+   "kind": "voice",
+   "query": "2 people depend on me",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "dependants": 2
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{dependants:2}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "dependants": 2
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Roast me for my Swiggy spending",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "overspend_food",
+     "tone": "funny"
+    }
+   },
+   "raw": "<start_function_call>call:coach{kind:<escape>overspend_food<escape>,tone:<escape>funny<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "kind": "overspend_food",
+     "tone": "funny"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_hindi",
+   "query": "आपके खाते XX7361 से रु 11000.00 डेबिट किए गए, 16Apr27 को BLINKIT को UPI से। उपलब्ध शेष रु 38,001.12 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7361",
+     "type": "debit",
+     "amount": 11000,
+     "merchant": "BLINKIT",
+     "balance": 38001.12,
+     "date": "2027-04-16"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x7361<escape>,amount:11000,balance:38001.12,date:<escape>2027-04-16<escape>,merchant:<escape>BLINKIT<escape>,type:<escape>debit<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7361",
+     "amount": 11000,
+     "balance": 38001.12,
+     "date": "2027-04-16",
+     "merchant": "BLINKIT",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_credit",
+   "query": "Your A/c XX9425 credited by Rs.14,396.00 on 23Nov26 transfer from REFUND AMAZON. Avl Bal Rs.37,571.76 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9425",
+     "type": "credit",
+     "amount": 14396,
+     "merchant": "REFUND AMAZON",
+     "balance": 37571.76,
+     "date": "2026-11-23"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9425<escape>,amount:14396,balance:37571.76,date:<escape>2026-11-23<escape>,merchant:<escape>REFUND AMAZON<escape>,type:<escape>credit",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9425",
+     "amount": 14396,
+     "balance": 37571.76,
+     "date": "2026-11-23",
+     "merchant": "REFUND AMAZON"
+    }
+   }
+  },
+  {
+   "func": "add_goal",
+   "lang": "te",
+   "kind": "voice",
+   "query": "ఆగస్టు లోపు ఎమర్జెన్సీ ఫండ్ కోసం ₹5,000 రూపాయలు సేవ్ చేయాలి",
+   "call": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "emergency",
+     "target_amount": 5000,
+     "by_date": "aug"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{by_date:<escape>aug<escape>,name:<escape>emergency<escape>,target_amount:5000}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "by_date": "aug",
+     "name": "emergency",
+     "target_amount": 5000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "SBI से 200000 निकाल सकता हूँ?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 200000,
+     "from_account": "sbi"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:200000,from_account:<escape>sbi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 200000,
+     "from_account": "sbi"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_hindi",
+   "query": "आपके खाते XX5095 से रु 679.45 डेबिट किए गए, 18Mar27 को BAJAJ FIN को UPI से। उपलब्ध शेष रु 76,147.99 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x5095",
+     "type": "debit",
+     "amount": 679.45,
+     "merchant": "BAJAJ FIN",
+     "balance": 76147.99,
+     "date": "2027-03-18"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x5095<escape>,amount:679.45,balance:76147.99,date:<escape>2027-03-18<escape>,merchant:<escape>BAJAJ FIN<escape>,type:<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x5095",
+     "amount": 679.45,
+     "balance": 76147.99,
+     "date": "2027-03-18",
+     "merchant": "BAJAJ FIN"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "अगर सैलरी 7 दिन लेट हो तो",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "salary_late",
+     "days": 7
+    }
+   },
+   "raw": "<start_function_call>call:what_if{days:7,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 7,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "pelli goal ela undi?",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>wedding<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   }
+  },
+  {
+   "func": "add_goal",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "December tak Goa ke liye rs.35,000 bachana hai",
+   "call": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "goa",
+     "target_amount": 35000,
+     "by_date": "dec"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{by_date:<escape>dec<escape>,name:<escape>goa<escape>,target_amount:35000}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "by_date": "dec",
+     "name": "goa",
+     "target_amount": 35000
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_credit",
+   "query": "Your A/c XX4459 credited by Rs.17,388.90 on 12Apr27 transfer from INFOTECH SOLUTIONS SALARY. Avl Bal Rs.11,965.57 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x4459",
+     "type": "credit",
+     "amount": 17388.9,
+     "merchant": "INFOTECH SOLUTIONS SALARY",
+     "balance": 11965.57,
+     "date": "2027-04-12"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x4459<escape>,amount:17388.9,balance:11965.57,date:<escape>2027-04-12<escape>,merchant:<escape>INFOTECH SOLUTIONS SALARY<escape>,",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x4459",
+     "amount": 17388.9,
+     "balance": 11965.57,
+     "date": "2027-04-12",
+     "merchant": "INFOTECH SOLUTIONS SALARY"
+    }
+   }
+  },
+  {
+   "func": "add_goal",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "laptop ka naya goal",
+   "call": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "laptop"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_upi",
+   "query": "ICICI Bank Acct XX2096 debited for Rs 743.15 on 04-Jan-26; LAKSHMI K credited. UPI:793239247950. Avl Bal Rs 77,616.00. Call 18002662 for dispute.",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2096",
+     "type": "debit",
+     "amount": 743.15,
+     "merchant": "LAKSHMI K",
+     "balance": 77616,
+     "date": "2026-01-04"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x2096<escape>,amount:743.15,balance:77616,date:<escape>2026-01-04<escape>,merchant:<escape>LAKSHMI K<escape>,type:<escape>debit",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2096",
+     "amount": 743.15,
+     "balance": 77616,
+     "date": "2026-01-04",
+     "merchant": "LAKSHMI K"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_upi",
+   "query": "Dear UPI user A/C X8489 debited by 989.12 on date 24Nov26 trf to MEDPLUS Refno 501866127253. Avl Bal Rs.40,068.68. If not u? call 1800111109 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x8489",
+     "type": "debit",
+     "amount": 989.12,
+     "merchant": "MEDPLUS",
+     "balance": 40068.68,
+     "date": "2026-11-24"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x8489<escape>,amount:989.12,balance:40068.68,date:<escape>2026-11-24<escape>,merchant:<escape>MEDPLUS<escape>,type:<escape>debit",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x8489",
+     "amount": 989.12,
+     "balance": 40068.68,
+     "date": "2026-11-24",
+     "merchant": "MEDPLUS"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Show my bill payments meter",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "bills_on_time"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>bills_on_time<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "bills_on_time"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "voice",
+   "query": "నా సేవింగ్స్ ఎలా ఉంది?",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.25.58 debited from A/c XX2900 on 22-09-27 towards BLINKIT. Avl Bal: Rs.25,124.98",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2900",
+     "type": "debit",
+     "amount": 25.58,
+     "merchant": "BLINKIT",
+     "balance": 25124.98,
+     "date": "2027-09-22"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x2900<escape>,amount:2558,balance:25124.98,date:<escape>2027-09-22<escape>,merchant:<escape>BLINKIT<escape>,type:<escape>debit<escape>}",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2900",
+     "amount": 2558,
+     "balance": 25124.98,
+     "date": "2027-09-22",
+     "merchant": "BLINKIT",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "salary 2 days late aithe?",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "salary_late",
+     "days": 2
+    }
+   },
+   "raw": "<start_function_call>call:what_if{days:2,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 2,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "बचत में 4500 डालो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "savings",
+     "amount": 4500
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:4500,pot:<escape>savings<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 4500,
+     "pot": "savings"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "en",
+   "kind": "voice",
+   "query": "my sip bounced, what now?",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "sip"
+    }
+   },
+   "raw": "<start_function_call>call:bounce_status{bill:<escape>sip<escape>}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "sip"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "en",
+   "kind": "voice",
+   "query": "What if I spend 6 thousand on something big?",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "big_expense",
+     "amount": 6000
+    }
+   },
+   "raw": "<start_function_call>call:what_if{amount:6000,event:<escape>big_expense<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "amount": 6000,
+     "event": "big_expense"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "jeetham 7 rojulu late aithe em avtundi?",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "salary_late",
+     "days": 7
+    }
+   },
+   "raw": "<start_function_call>call:what_if{days:7,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 7,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_credit",
+   "query": "Your A/c XX7244 credited by Rs.19,041.90 on 05Jul26 transfer from REFUND AMAZON. Avl Bal Rs.16,595.77 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7244",
+     "type": "credit",
+     "amount": 19041.9,
+     "merchant": "REFUND AMAZON",
+     "balance": 16595.77,
+     "date": "2026-07-05"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x7244<escape>,amount:19041.9,balance:16595.77,date:<escape>2026-07-05<escape>,merchant:<escape>REFUND AMAZON<escape>,type:",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7244",
+     "amount": 19041.9,
+     "balance": 16595.77,
+     "date": "2026-07-05",
+     "merchant": "REFUND AMAZON"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_hindi",
+   "query": "आपके खाते XX9891 से रु 12500.00 डेबिट किए गए, 18Apr27 को BLINKIT को UPI से। उपलब्ध शेष रु 13,315.43 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9891",
+     "type": "debit",
+     "amount": 12500,
+     "merchant": "BLINKIT",
+     "balance": 13315.43,
+     "date": "2027-04-18"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9891<escape>,amount:12500,balance:13315.43,date:<escape>2027-04-18<escape>,merchant:<escape>BLINKIT<escape>,type:<escape>debit<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9891",
+     "amount": 12500,
+     "balance": 13315.43,
+     "date": "2027-04-18",
+     "merchant": "BLINKIT",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "naa car EMI safe aa",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>car emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_hindi",
+   "query": "आपके खाते XX2527 से रु 5000.00 डेबिट किए गए, 20Mar26 को SWIGGY को UPI से। उपलब्ध शेष रु 69,621.69 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2527",
+     "type": "debit",
+     "amount": 5000,
+     "merchant": "SWIGGY",
+     "balance": 69621.69,
+     "date": "2026-03-20"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x2527<escape>,amount:5000,balance:69621.69,date:<escape>2026-03-20<escape>,merchant:<escape>SWIGGY<escape>,type:<escape>debit<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2527",
+     "amount": 5000,
+     "balance": 69621.69,
+     "date": "2026-03-20",
+     "merchant": "SWIGGY",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "salary 3 din der se aaye toh kya hoga?",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "salary_late",
+     "days": 3
+    }
+   },
+   "raw": "<start_function_call>call:what_if{days:3,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 3,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "800 rupaye dawai mein gaye",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 800,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:800,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 800,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Why did PlayMax go up?",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>playmax<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "en",
+   "kind": "voice",
+   "query": "cash rs.80 tea",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 80,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:80,category:<escape>food<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 80,
+     "category": "food"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Will spending 5000 rupees tomorrow hurt my bills?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 5000,
+     "when": "tomorrow"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:5000,when:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 5000,
+     "when": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "te",
+   "kind": "voice",
+   "query": "జీతం రోజు SBI కి 4500 పంపమని గుర్తు చేయి",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "salary_day",
+     "text": "move money to SBI",
+     "amount": 4500
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{amount:4500,text:<escape>move money to SBI<escape>,trigger:<escape>salary_day<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "amount": 4500,
+     "text": "move money to SBI",
+     "trigger": "salary_day"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "ऑटो के ₹40 रुपये दिए",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 40,
+     "category": "transport"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:40,category:<escape>transport<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 40,
+     "category": "transport"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "hdfc_sent",
+   "query": "Sent Rs.409.96 From HDFC Bank A/C *4522 To AMAZON PAY On 16/05/26 Ref 206111279423 Not You? Call 18002586161",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x4522",
+     "type": "debit",
+     "amount": 409.96,
+     "merchant": "AMAZON PAY",
+     "date": "2026-05-16"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x4522<escape>,amount:409.96,date:<escape>2026-05-16<escape>,merchant:<escape>AMAZON PAY<escape>,type:<escape>debit<escape>}<end_function_call>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x4522",
+     "amount": 409.96,
+     "date": "2026-05-16",
+     "merchant": "AMAZON PAY",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "hdfc_sent",
+   "query": "Sent Rs.24,500.00 From HDFC Bank A/C *6793 To BAJAJ FIN On 12/10/27 Ref 447634561306 Not You? Call 18002586161",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x6793",
+     "type": "debit",
+     "amount": 24500,
+     "merchant": "BAJAJ FIN",
+     "date": "2027-10-12"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x6793<escape>,amount:24500,date:<escape>2027-10-12<escape>,merchant:<escape>BAJAJ FIN<escape>,type:<escape>debit<escape>}<end_function_call>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x6793",
+     "amount": 24500,
+     "date": "2027-10-12",
+     "merchant": "BAJAJ FIN",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.639.00 debited from A/c XX9704 on 20-03-26 towards BIGBASKET. Avl Bal: Rs.22,652.50",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9704",
+     "type": "debit",
+     "amount": 639,
+     "merchant": "BIGBASKET",
+     "balance": 22652.5,
+     "date": "2026-03-20"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9704<escape>,amount:639,balance:22652.5,date:<escape>2026-03-20<escape>,merchant:<escape>BIGBASKET<escape>,type:<escape>debit<escape>}",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9704",
+     "amount": 639,
+     "balance": 22652.5,
+     "date": "2026-03-20",
+     "merchant": "BIGBASKET",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "te",
+   "kind": "voice",
+   "query": "ఫ్రీ టు స్పెండ్ ఎందుకు ఎరుపుగా ఉంది?",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>free_to_spend<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "en",
+   "kind": "voice",
+   "query": "What happened to my card bill payment",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "card"
+    }
+   },
+   "raw": "<start_function_call>call:bounce_status{bill:<escape>card<escape>}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "card"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.737.00 debited from A/c XX9635 on 21-05-26 towards HPCL FUEL. Avl Bal: Rs.14,044.74",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9635",
+     "type": "debit",
+     "amount": 737,
+     "merchant": "HPCL FUEL",
+     "balance": 14044.74,
+     "date": "2026-05-21"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9635<escape>,amount:737,balance:14044.74,date:<escape>2026-05-21<escape>,merchant:<escape>HPCL FUEL<escape>,type:<escape>debit<escape>}",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9635",
+     "amount": 737,
+     "balance": 14044.74,
+     "date": "2026-05-21",
+     "merchant": "HPCL FUEL",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "salary 7 din der se aaye toh kya hoga",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "salary_late",
+     "days": 7
+    }
+   },
+   "raw": "<start_function_call>call:what_if{days:7,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 7,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "en",
+   "kind": "voice",
+   "query": "explain netflix",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>netflix<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "थोड़ा सख़्ती से बात करो",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "tone": "strict"
+    }
+   },
+   "raw": "<start_function_call>call:coach{kind:<escape>saved_well<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "kind": "saved_well"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_upi",
+   "query": "Dear UPI user A/C X6115 debited by 11500.00 on date 26Jun26 trf to BAJAJ FIN Refno 438344099466. Avl Bal Rs.6,266.58. If not u? call 1800111109 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x6115",
+     "type": "debit",
+     "amount": 11500,
+     "merchant": "BAJAJ FIN",
+     "balance": 6266.58,
+     "date": "2026-06-26"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x6115<escape>,amount:11500,balance:6266.58,date:<escape>2026-06-26<escape>,merchant:<escape>BAJAJ FIN<escape>,type:<escape>debit",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x6115",
+     "amount": 11500,
+     "balance": 6266.58,
+     "date": "2026-06-26",
+     "merchant": "BAJAJ FIN"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "voice",
+   "query": "8000 ఖర్చు చేస్తే ఏమైనా ఇబ్బందా?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:8000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_hindi",
+   "query": "आपके खाते XX7142 से रु 640.67 डेबिट किए गए, 23Dec27 को SWIGGY को UPI से। उपलब्ध शेष रु 742.07 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7142",
+     "type": "debit",
+     "amount": 640.67,
+     "merchant": "SWIGGY",
+     "balance": 742.07,
+     "date": "2027-12-23"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x7142<escape>,amount:640.67,balance:742.07,date:<escape>2027-12-23<escape>,merchant:<escape>SWIGGY<escape>,type:<escape>debit<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7142",
+     "amount": 640.67,
+     "balance": 742.07,
+     "date": "2027-12-23",
+     "merchant": "SWIGGY",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "सारी EMI के लिए पैसे काफ़ी हैं?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "कल टीवी के लिए ₹1,500 है क्या?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1500,
+     "when": "tomorrow"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:1500,when:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1500,
+     "when": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "en",
+   "kind": "voice",
+   "query": "what if i get a surprise bill of 12000 rupees?",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "big_expense",
+     "amount": 12000
+    }
+   },
+   "raw": "<start_function_call>call:what_if{amount:12000,event:<escape>big_expense<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "amount": 12000,
+     "event": "big_expense"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "क्या मैं ₹10,000 रुपये का लैपटॉप ले सकता हूँ",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 10000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:10000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 10000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Do I have ₹12,000 to spare for a laptop",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 12000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:12000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 12000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Is it okay to buy a gift for 35000 once salary is credited?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 35000,
+     "when": "after_salary"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:35000,when:<escape>after_salary<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 35000,
+     "when": "after_salary"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "en",
+   "kind": "voice",
+   "query": "What if my salary is 10 days late?",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "salary_late",
+     "days": 10
+    }
+   },
+   "raw": "<start_function_call>call:what_if{days:10,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 10,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "icici_ach",
+   "query": "Rs.2,000.00 debited from A/c XX7344 on 10-10-26 towards RAMESH KIRANA. Avl Bal: Rs.50,382.13",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7344",
+     "type": "debit",
+     "amount": 2000,
+     "merchant": "RAMESH KIRANA",
+     "balance": 50382.13,
+     "date": "2026-10-10"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x7344<escape>,amount:2000,balance:50382.13,date:<escape>2026-10-10<escape>,merchant:<escape>RAMESH KIRANA<escape>,type:<escape>debit",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7344",
+     "amount": 2000,
+     "balance": 50382.13,
+     "date": "2026-10-10",
+     "merchant": "RAMESH KIRANA"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "रेंट का क्या हाल है?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "rent"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>rent<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "rent"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Spent ₹180 cash on medicine",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 180,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:180,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 180,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "लैपटॉप के लिए कितना बचाया?",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "अगर अचानक ₹10,000 रुपये का खर्च आ जाए तो?",
+   "call": {
+    "name": "what_if",
+    "arguments": {
+     "event": "big_expense",
+     "amount": 10000
+    }
+   },
+   "raw": "<start_function_call>call:what_if{amount:10000,event:<escape>big_expense<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "amount": 10000,
+     "event": "big_expense"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_credit",
+   "query": "Your A/c XX2756 credited by Rs.21,764.60 on 05Jul27 transfer from ACME SOFTWARE PVT LTD SALARY. Avl Bal Rs.35,252.42 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2756",
+     "type": "credit",
+     "amount": 21764.6,
+     "merchant": "ACME SOFTWARE PVT LTD SALARY",
+     "balance": 35252.42,
+     "date": "2027-07-05"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x2756<escape>,amount:21764.6,balance:35252.42,date:<escape>2027-07-05<escape>,merchant:<escape>ACME SOFTWARE PVT LTD SALARY",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x2756",
+     "amount": 21764.6,
+     "balance": 35252.42,
+     "date": "2027-07-05"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "सारी EMI बाउंस तो नहीं होगी?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_upi",
+   "query": "Dear UPI user A/C X1156 debited by 25000.00 on date 05Dec26 trf to MEDPLUS Refno 791933229204. Avl Bal Rs.3,770.93. If not u? call 1800111109 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x1156",
+     "type": "debit",
+     "amount": 25000,
+     "merchant": "MEDPLUS",
+     "balance": 3770.93,
+     "date": "2026-12-05"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x1156<escape>,amount:25000,balance:3770.93,date:<escape>2026-12-05<escape>,merchant:<escape>MEDPLUS<escape>,type:<escape>debit<escape>}",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x1156",
+     "amount": 25000,
+     "balance": 3770.93,
+     "date": "2026-12-05",
+     "merchant": "MEDPLUS",
+     "type": "debit"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_credit",
+   "query": "Your A/c XX9469 credited by Rs.19,500.00 on 05Feb27 transfer from ACME SOFTWARE PVT LTD SALARY. Avl Bal Rs.86,070.92 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9469",
+     "type": "credit",
+     "amount": 19500,
+     "merchant": "ACME SOFTWARE PVT LTD SALARY",
+     "balance": 86070.92,
+     "date": "2027-02-05"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x9469<escape>,amount:19500,balance:86070.92,date:<escape>2027-02-05<escape>,merchant:<escape>ACME SOFTWARE PVT LTD SALARY<escape>,",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x9469",
+     "amount": 19500,
+     "balance": 86070.92,
+     "date": "2027-02-05",
+     "merchant": "ACME SOFTWARE PVT LTD SALARY"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "क्या मैं ₹35,000 रुपये का जूते ले सकता हूँ?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 35000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:35000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 35000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "phone lena hai Rs 12000 ka, chalega?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 12000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:12000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 12000
+    }
+   }
+  },
+  {
+   "func": "add_goal",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Save 10K for a new phone",
+   "call": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "phone",
+     "target_amount": 10000
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>phone<escape>,target_amount:10000}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "phone",
+     "target_amount": 10000
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "en",
+   "kind": "voice2",
+   "query": "rate my rent ratio",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "rent_income"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>rent_income<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "rent_income"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "en",
+   "kind": "voice2",
+   "query": "Rate my emergency fund",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "buffer"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>buffer<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "buffer"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "voice2",
+   "query": "ఇన్సూరెన్స్ మీటర్ చూపించు",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "insurance"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "insurance"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hi",
+   "kind": "voice2",
+   "query": "मेरी सेविंग्स की हालत कैसी है",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hi",
+   "kind": "voice2",
+   "query": "मेरी इंश्योरेंस की हालत कैसी है?",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "insurance"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "insurance"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hg",
+   "kind": "voice2",
+   "query": "savings ki halat kaisi hai",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "te",
+   "kind": "voice2",
+   "query": "ల్యాప్‌టాప్ ప్రోగ్రెస్ చూపించు",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "voice2",
+   "query": "नई बाइक का टारगेट कितना दूर है",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>bike<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "voice2",
+   "query": "नई बाइक समय पर पूरा होगा",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>bike<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "tg",
+   "kind": "voice2",
+   "query": "kotha bike target ki entha dooram lo unna?",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>bike<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hg",
+   "kind": "voice2",
+   "query": "nayi bike time pe ho jayega?",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>bike<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hg",
+   "kind": "voice2",
+   "query": "kharche ke liye kitna free hai?",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hg",
+   "kind": "voice2",
+   "query": "kharche ke liye kitna free hai",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "hi",
+   "kind": "voice2",
+   "query": "बाउंस से कितना नुकसान हुआ",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "tg",
+   "kind": "voice2",
+   "query": "anni emis auto debit fail ayindi",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:bounce_status{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "tg",
+   "kind": "voice2",
+   "query": "salary lo 6000 savings ki veyyi",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "savings",
+     "amount": 6000
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:6000,pot:<escape>savings<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 6000,
+     "pot": "savings"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "en",
+   "kind": "voice2",
+   "query": "Praise me, I didn't overspend this week",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "saved_well",
+     "tone": "gentle"
+    }
+   },
+   "raw": "<start_function_call>call:coach{kind:<escape>saved_well<escape>,tone:<escape>gentle<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "kind": "saved_well",
+     "tone": "gentle"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hg",
+   "kind": "voice2",
+   "query": "laptop mein late ho gaya, himmat do",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>laptop<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "laptop",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "te",
+   "kind": "voice2",
+   "query": "నా సేవింగ్స్ అర్థం కాలేదు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hg",
+   "kind": "voice2",
+   "query": "sms charge ke peeche wajah kya hai",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>sms_charge<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hg",
+   "kind": "voice2",
+   "query": "PlayMax ke peeche wajah kya hai?",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>playmax<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "voice2",
+   "query": "ఫోన్ EMI కి అకౌంట్ లో సరిపడా ఉందా?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>phone emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "voice2",
+   "query": "rent ki account lo saripada undaa?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "rent"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>rent<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "rent"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "voice2",
+   "query": "anni bills time ki cut avtunda?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "voice2",
+   "query": "car emi time ki cut avtunda",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>car emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "te",
+   "kind": "voice2",
+   "query": "తర్వాత ఏ బిల్లులు రావాలి?",
+   "call": {
+    "name": "list_bills",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:list_bills{}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "clarify",
+   "lang": "tg",
+   "kind": "voice2",
+   "query": "cheppu",
+   "call": {
+    "name": "clarify",
+    "arguments": {
+     "options": [
+      "free_to_spend",
+      "check_bill",
+      "goal_status"
+     ]
+    }
+   },
+   "raw": "<start_function_call>call:clarify{options:[<escape>free_to_spend<escape>,<escape>check_bill<escape>,<escape>goal_status<escape>]}<end_function_call>",
+   "pred": {
+    "name": "clarify",
+    "arguments": {
+     "options": [
+      "free_to_spend",
+      "check_bill",
+      "goal_status"
+     ]
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "is my bill payments at a safe level?",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "bills_on_time"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>bills_on_time<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "bills_on_time"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "Am I doing fine on rent ratio?",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "rent_income"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>rent_income<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "rent_income"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "Check my emergency fund health",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "buffer"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>buffer<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "buffer"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "Do I have enough savings rate for my age?",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "voice3",
+   "query": "నా ఎమర్జెన్సీ ఫండ్ సరైన స్థాయిలో ఉందా?",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "buffer"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>buffer<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "buffer"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "voice3",
+   "query": "నా వయసుకి EMI భారం సరిపోతుందా?",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "emi_income"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>emi_income<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "emi_income"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "मेरी उम्र के हिसाब से EMI का बोझ काफ़ी है",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "emi_income"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:25000}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 25000
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "निवेश मीटर किस रंग में है?",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "investing"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>investing<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "investing"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hg",
+   "kind": "voice3",
+   "query": "emergency fund meter kis color mein hai",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "buffer"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>buffer<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "buffer"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "can my account cover the all my emis this time?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "SIP कटने के लिए खाते में पैसा है?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "sip"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>sip<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "sip"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "इंश्योरेंस कटने के लिए खाते में पैसा है?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "voice3",
+   "query": "ee sari car EMI cut avvadaniki saripada undaa?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>car emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hg",
+   "kind": "voice3",
+   "query": "car EMI katne ke liye account mein paisa hai?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>car emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "Tell me where my new bike savings stand",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>bike<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "इमरजेंसी फ़ंड बचत का अपडेट दो",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>emergency<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "tg",
+   "kind": "voice3",
+   "query": "pelli savings update cheppu",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>wedding<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "tg",
+   "kind": "voice3",
+   "query": "emergency fund fund lo entha undi",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>emergency<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hg",
+   "kind": "voice3",
+   "query": "goa trip savings ka update do",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "I'm falling behind on emergency fund, motivate me",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>emergency<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "emergency",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "नई बाइक में पिछड़ रहा हूँ, जोश दिलाओ",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>bike<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "bike",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "tg",
+   "kind": "voice3",
+   "query": "kotha bike lo venakabadutunna, josh ivvu",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>bike<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "bike",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "voice3",
+   "query": "నగదు ₹500 రూపాయలు ఆటో కి",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 500,
+     "category": "transport"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:500,category:<escape>transport<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 500,
+     "category": "transport"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "दवाई का कैश खर्च सौ",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 100,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:500,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 500,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "डॉक्टर का कैश खर्च ₹300 रुपये",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 300,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:300,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 300,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "What does my health score mean for me?",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "health_score"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>health_score<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "health_score"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hg",
+   "kind": "voice3",
+   "query": "PlayMax ke baare mein batao",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>playmax<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "बाउंस की पूरी पेनल्टी कितनी है",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "How much is safe to spend before payday?",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hi",
+   "kind": "voice3",
+   "query": "सैलरी से पहले कितना खर्च सेफ़ है?",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "I'm self-employed",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "job": "self_employed"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{job:<escape>self_employed<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "job": "self_employed"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "en",
+   "kind": "voice3",
+   "query": "Nobody depends on me",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "dependants": 0
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{dependants:0}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "dependants": 0
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "te",
+   "kind": "voice3",
+   "query": "కఠినంగా చెప్పు",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "tone": "strict"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{tone:<escape>cautious<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "tone": "cautious"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "tg",
+   "kind": "voice3",
+   "query": "naa vayasu 23",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 23
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:23}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 23
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "tg",
+   "kind": "voice3",
+   "query": "bangalore lo untanu",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "city": "Bengaluru"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{city:<escape>Bengaluru<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "city": "Bengaluru"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hg",
+   "kind": "voice3",
+   "query": "meri age 25 hai",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 25
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:25}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 25
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hg",
+   "kind": "voice3",
+   "query": "hyderabad mein rehta hoon",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "city": "Hyderabad"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{city:<escape>Hyderabad<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "city": "Hyderabad"
+    }
+   }
+  }
+ ]
+}

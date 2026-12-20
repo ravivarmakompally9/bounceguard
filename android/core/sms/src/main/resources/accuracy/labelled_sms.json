@@ -1,0 +1,455 @@
+{
+ "note": "50 labelled bank SMS for the accuracy check (spec 9). Written by hand from real Indian bank SMS formats; made-up numbers, no real person's data. Frozen: fix the parser, not this file.",
+ "messages": [
+  {
+   "id": 1,
+   "sender": "AX-HDFCBK-S",
+   "body": "Sent Rs.250.00\nFrom HDFC Bank A/C *4521\nTo ZOMATO LIMITED\nOn 12/12/26\nRef 634512345678\nNot You?\nCall 18002586161/SMS BLOCK UPI to 7308080808",
+   "type": "debit",
+   "amount": "250.00",
+   "topic": "upi",
+   "lang": "en"
+  },
+  {
+   "id": 2,
+   "sender": "AX-HDFCBK-S",
+   "body": "Money Received - INR 5,000.00 in your HDFC Bank A/c xx4521 on 10-12-26 by A/c linked to mobile 9XXXXXX123 (IMPS Ref No. 634412345678) Avl bal: INR 12,345.67",
+   "type": "credit",
+   "amount": "5000.00",
+   "topic": "imps",
+   "lang": "en"
+  },
+  {
+   "id": 3,
+   "sender": "AX-HDFCBK-S",
+   "body": "Update! INR 45,000.00 deposited in HDFC Bank A/c XX4521 on 01-DEC-26 for NEFT Cr-CITI0000002-ACME TECHNOLOGIES PVT LTD-RAVI KUMAR-CITIN26123456.Avl bal INR 52,300.10. Cheque deposits in A/C are subject to clearing",
+   "type": "credit",
+   "amount": "45000.00",
+   "topic": "salary",
+   "lang": "en"
+  },
+  {
+   "id": 4,
+   "sender": "VM-SBIINB-S",
+   "body": "Dear Customer, Your A/C XXXXX5678 has a debit by transfer of Rs 1,200.00 on 03Dec26. Avl Bal Rs 23,456.78.-SBI",
+   "type": "debit",
+   "amount": "1200.00",
+   "topic": "transfer",
+   "lang": "en"
+  },
+  {
+   "id": 5,
+   "sender": "VM-SBIUPI-S",
+   "body": "Dear SBI User, your A/c X5678-credited by Rs.25000 on 05Dec26 transfer from RAVI KUMAR Ref No 634012345678 -SBI",
+   "type": "credit",
+   "amount": "25000.00",
+   "topic": "upi",
+   "lang": "en"
+  },
+  {
+   "id": 6,
+   "sender": "AD-ICICIT-S",
+   "body": "ICICI Bank Acct XX1234 debited for Rs 799.00 on 06-Dec-26; JIO PREPAID credited. UPI:634112345678. Call 18002662 for dispute. SMS BLOCK 1234 to 9215676766.",
+   "type": "debit",
+   "amount": "799.00",
+   "topic": "upi",
+   "lang": "en"
+  },
+  {
+   "id": 7,
+   "sender": "AD-ICICIT-S",
+   "body": "Dear Customer, Acct XX1234 is credited with Rs 2,000.00 on 07-Dec-26 from SURESH B. UPI:634212345678-ICICI Bank.",
+   "type": "credit",
+   "amount": "2000.00",
+   "topic": "upi",
+   "lang": "en"
+  },
+  {
+   "id": 8,
+   "sender": "BZ-AXISBK-S",
+   "body": "INR 1,450.00 debited\nA/c no. XX7788\n08-12-26, 14:22:10\nUPI/P2M/634312345678/SWIGGY\nNot you? SMS BLOCKUPI Cust ID to 919951860002\nAxis Bank",
+   "type": "debit",
+   "amount": "1450.00",
+   "topic": "upi",
+   "lang": "en"
+  },
+  {
+   "id": 9,
+   "sender": "JD-KOTAKB-S",
+   "body": "Sent Rs.320.00 from Kotak Bank AC X3344 to rapido@ybl on 09-12-26.UPI Ref 634412345679. Not you, https://kotak.com/KBANKT/Fraud",
+   "type": "debit",
+   "amount": "320.00",
+   "topic": "upi",
+   "lang": "en"
+  },
+  {
+   "id": 10,
+   "sender": "JD-KOTAKB-S",
+   "body": "Received Rs.1,500.00 in your Kotak Bank AC X3344 from priya@okaxis on 10-12-26.UPI Ref:634512345670.",
+   "type": "credit",
+   "amount": "1500.00",
+   "topic": "upi",
+   "lang": "en"
+  },
+  {
+   "id": 11,
+   "sender": "VK-CANBNK-S",
+   "body": "An amount of INR 2,000.00 has been DEBITED to your account XXX890 on 11/12/2026 towards ATM withdrawal. Total Avail.bal INR 8,765.00 - Canara Bank",
+   "type": "debit",
+   "amount": "2000.00",
+   "topic": "atm",
+   "lang": "en"
+  },
+  {
+   "id": 12,
+   "sender": "CP-PNBSMS-S",
+   "body": "A/c XX4455 debited INR 600.00 Dt 12-12-26 thru UPI:634612345678. Bal INR 3,210.55 CR Not u? Fwd this SMS to 9264092640 to block UPI. -PNB",
+   "type": "debit",
+   "amount": "600.00",
+   "topic": "upi",
+   "lang": "en"
+  },
+  {
+   "id": 13,
+   "sender": "JM-BOIIND-S",
+   "body": "BOI - Rs.150.00 Credited to your Ac XX2233 on 13-12-26 by UPI ref No.634712345678.Avl Bal 4501.20",
+   "type": "credit",
+   "amount": "150.00",
+   "topic": "upi",
+   "lang": "en"
+  },
+  {
+   "id": 14,
+   "sender": "TM-IDFCFB-S",
+   "body": "Your A/C XXXXXXX6677 has been debited with INR 999.00 on 14-DEC-2026 10:15 towards NACH/ACH D-BSE ICCL MF SIP. New Bal :INR 12,001.00. -IDFC FIRST Bank",
+   "type": "debit",
+   "amount": "999.00",
+   "topic": "sip",
+   "lang": "en"
+  },
+  {
+   "id": 15,
+   "sender": "VM-YESBNK-S",
+   "body": "INR 15,000.00 debited from A/c XX1122 on 15-Dec-26 via NEFT to RAMESH RENT. Avl Bal INR 20,000.00 -YES BANK",
+   "type": "debit",
+   "amount": "15000.00",
+   "topic": "rent",
+   "lang": "en"
+  },
+  {
+   "id": 16,
+   "sender": "AD-UNIONB-S",
+   "body": "Your A/c XX9988 credited INR 52,000.00 on 01-12-2026 by NEFT SALARY ACME CORP. Avl Bal INR 60,120.00 -Union Bank of India",
+   "type": "credit",
+   "amount": "52000.00",
+   "topic": "salary",
+   "lang": "en"
+  },
+  {
+   "id": 17,
+   "sender": "AD-ICICIT-S",
+   "body": "Rs.3,450.00 debited from A/c XX1234 on 05-12-26 towards ACH D- BAJAJ FIN. Avl Bal: Rs.950.00",
+   "type": "debit",
+   "amount": "3450.00",
+   "topic": "nach",
+   "lang": "en"
+  },
+  {
+   "id": 18,
+   "sender": "BZ-AXISBK-S",
+   "body": "Your A/c no. XX7788 has been debited with INR 2,500.00 on 10-12-26 towards ACH-DR-ICICI PRU MF SIP. Avl Bal INR 31,240.00 - Axis Bank",
+   "type": "debit",
+   "amount": "2500.00",
+   "topic": "sip",
+   "lang": "en"
+  },
+  {
+   "id": 19,
+   "sender": "AX-HDFCBK-S",
+   "body": "Spent Rs.1,299.00 On HDFC Bank Card 4521 At AMAZON PAY INDIA On 2026-12-16:18:22:10.Not You? To Block+Reissue Call 18002586161/SMS BLOCK CC 4521 to 7308080808",
+   "type": "card_spend",
+   "amount": "1299.00",
+   "topic": "card",
+   "lang": "en"
+  },
+  {
+   "id": 20,
+   "sender": "AD-ICICIT-S",
+   "body": "INR 2,350.00 spent using ICICI Bank Card XX9012 on 14-Dec-26 on BILLDESK*SPTFY. Avl Limit: INR 67,650.00. If not you, call 18002662.",
+   "type": "card_spend",
+   "amount": "2350.00",
+   "topic": "card",
+   "lang": "en"
+  },
+  {
+   "id": 21,
+   "sender": "BZ-AXISBK-S",
+   "body": "Spent\nCard no. XX3311\nINR 649.00\n17-12-26 20:11:05\nSWIGGY\nAvl Lmt INR 48,351.00\nSMS BLOCK 3311 to 919951860002, if not you - Axis Bank",
+   "type": "card_spend",
+   "amount": "649.00",
+   "topic": "card",
+   "lang": "en"
+  },
+  {
+   "id": 22,
+   "sender": "VM-SBICRD-S",
+   "body": "Transaction of Rs.2,100.00 at FLIPKART on your SBI Credit Card ending 7788 on 18/12/26. Not you? Report at https://sbicard.com/Dispute",
+   "type": "card_spend",
+   "amount": "2100.00",
+   "topic": "card",
+   "lang": "en"
+  },
+  {
+   "id": 23,
+   "sender": "JD-KOTAKB-S",
+   "body": "Rs.450.00 spent on your Kotak Credit Card x5566 at UBER INDIA on 19/12/2026. Avl limit Rs 74,550.00",
+   "type": "card_spend",
+   "amount": "450.00",
+   "topic": "card",
+   "lang": "en"
+  },
+  {
+   "id": 24,
+   "sender": "AD-ICICIT-S",
+   "body": "ICICI Bank Credit Card XX9012 statement: Total due INR 8,400.00, Min due INR 420.00, Due date 20-Jan-27.",
+   "type": "card_statement",
+   "amount": "8400.00",
+   "topic": "statement",
+   "lang": "en"
+  },
+  {
+   "id": 25,
+   "sender": "AX-HDFCBK-S",
+   "body": "Your HDFC Bank Credit Card XX4521 statement is generated. Total Amt Due: Rs.12,450.00, Min Amt Due: Rs.620.00, Pay by 05-Jan-27. Ignore if paid.",
+   "type": "card_statement",
+   "amount": "12450.00",
+   "topic": "statement",
+   "lang": "en"
+  },
+  {
+   "id": 26,
+   "sender": "BZ-AXISBK-S",
+   "body": "Axis Bank Credit Card XX3311 statement: Total Amount Due INR 6,780.50, Minimum Amount Due INR 340.00, Payment Due Date 10-01-2027.",
+   "type": "card_statement",
+   "amount": "6780.50",
+   "topic": "statement",
+   "lang": "en"
+  },
+  {
+   "id": 27,
+   "sender": "VM-SBICRD-S",
+   "body": "Your SBI Card ending 7788 statement dated 18-Dec-26: Total Amount Due Rs.9,999.00, Min Amount Due Rs.500.00, due by 07-Jan-27.",
+   "type": "card_statement",
+   "amount": "9999.00",
+   "topic": "statement",
+   "lang": "en"
+  },
+  {
+   "id": 28,
+   "sender": "AD-ICICIT-S",
+   "body": "Payment of INR 5,200.00 received on ICICI Bank Credit Card XX9012 on 15-Dec-26. Thank you.",
+   "type": "card_payment",
+   "amount": "5200.00",
+   "topic": "card",
+   "lang": "en"
+  },
+  {
+   "id": 29,
+   "sender": "AX-HDFCBK-S",
+   "body": "Payment of Rs.12,450.00 has been received towards your HDFC Bank Credit Card XX4521 on 20-Dec-26. Thank you.",
+   "type": "card_payment",
+   "amount": "12450.00",
+   "topic": "card",
+   "lang": "en"
+  },
+  {
+   "id": 30,
+   "sender": "AD-ICICIT-S",
+   "body": "Your NACH debit of Rs.3,450.00 towards BAJAJ FIN on 05-12-26 from A/c XX1234 is returned due to insufficient funds. Return charges may apply.",
+   "type": "bounce",
+   "amount": "3450.00",
+   "topic": "bounce",
+   "lang": "en"
+  },
+  {
+   "id": 31,
+   "sender": "VM-SBIINB-S",
+   "body": "Dear Customer, ECS/NACH debit of Rs 2,100.00 towards HDB FIN SERV on 07Dec26 in A/c XXXXX5678 has been dishonoured for insufficient balance. -SBI",
+   "type": "bounce",
+   "amount": "2100.00",
+   "topic": "bounce",
+   "lang": "en"
+  },
+  {
+   "id": 32,
+   "sender": "AX-HDFCBK-S",
+   "body": "Alert: Your A/C XX4521 EMI of Rs.5,600.00 for loan no XXXX8899 could not be processed due to insufficient funds on 05-12-26. Please fund your account to avoid charges.",
+   "type": "bounce",
+   "amount": "5600.00",
+   "topic": "bounce",
+   "lang": "en"
+  },
+  {
+   "id": 33,
+   "sender": "AD-ICICIT-S",
+   "body": "Your UPI-Mandate is successfully created towards Spotify India for INR 119.00 from A/c XX1234. Frequency: Monthly. -ICICI Bank",
+   "type": "mandate",
+   "amount": "119.00",
+   "topic": "mandate",
+   "lang": "en"
+  },
+  {
+   "id": 34,
+   "sender": "AX-HDFCBK-S",
+   "body": "E-mandate registered for HDFC LIFE INSURANCE for max amount Rs.25,000.00 on A/C XX4521. -HDFC Bank",
+   "type": "mandate",
+   "amount": "25000.00",
+   "topic": "mandate",
+   "lang": "en"
+  },
+  {
+   "id": 35,
+   "sender": "VM-LICIND-S",
+   "body": "Dear Customer, premium of Rs.12,500.00 for policy no XXXX3456 is due on 15-Jan-27. Pay via LIC app. -LIC",
+   "type": "premium",
+   "amount": "12500.00",
+   "topic": "insurance",
+   "lang": "en"
+  },
+  {
+   "id": 36,
+   "sender": "AD-STARHL-S",
+   "body": "Your Star Health policy premium of Rs 18,900.00 is due on 28-Dec-26. Renew on time to stay covered. -Star Health",
+   "type": "premium",
+   "amount": "18900.00",
+   "topic": "insurance",
+   "lang": "en"
+  },
+  {
+   "id": 37,
+   "sender": "AD-BAJAJF-S",
+   "body": "Your EMI of Rs.3,450 for loan XXXX1122 is unpaid. A bounce charge of Rs.590 has been levied. Pay now to avoid further charges. -Bajaj Finance",
+   "type": "lender_notice",
+   "amount": "3450.00",
+   "topic": "emi",
+   "lang": "en"
+  },
+  {
+   "id": 38,
+   "sender": "VM-HDBFIN-S",
+   "body": "Congratulations! Your loan account XXXX7766 with HDB Financial Services is closed. NOC will be sent to your registered email.",
+   "type": "loan_closed",
+   "amount": null,
+   "topic": "loan",
+   "lang": "en"
+  },
+  {
+   "id": 39,
+   "sender": "VM-SBIUPI-S",
+   "body": "आपके खाते XX5678 से रु 312.00 डेबिट किए गए, 21Dec26 को SWIGGY को UPI से। उपलब्ध शेष रु 15,950.70 -SBI",
+   "type": "debit",
+   "amount": "312.00",
+   "topic": "upi",
+   "lang": "hi"
+  },
+  {
+   "id": 40,
+   "sender": "AX-HDFCBK-S",
+   "body": "आपके खाते XX4521 में रु.45,000.00 वेतन जमा किया गया। उपलब्ध शेष रु.52,300.10 -HDFC बैंक",
+   "type": "credit",
+   "amount": "45000.00",
+   "topic": "salary",
+   "lang": "hi"
+  },
+  {
+   "id": 41,
+   "sender": "AD-ICICIT-S",
+   "body": "आपके ICICI बैंक कार्ड XX9012 से 14-12-26 को AMAZON पर रु.1,250.00 खर्च किए गए। उपलब्ध सीमा रु.60,000.00",
+   "type": "card_spend",
+   "amount": "1250.00",
+   "topic": "card",
+   "lang": "hi"
+  },
+  {
+   "id": 42,
+   "sender": "AX-HDFCBK-S",
+   "body": "आपके HDFC बैंक क्रेडिट कार्ड XX4521 का स्टेटमेंट: कुल देय राशि रु.12,450.00, न्यूनतम देय राशि रु.620.00, अंतिम तिथि 05-01-2027।",
+   "type": "card_statement",
+   "amount": "12450.00",
+   "topic": "statement",
+   "lang": "hi"
+  },
+  {
+   "id": 43,
+   "sender": "VM-SBIINB-S",
+   "body": "आपके खाते XX5678 से BAJAJ FIN को रु.3,450.00 का NACH भुगतान अपर्याप्त शेष के कारण वापस हो गया। -SBI",
+   "type": "bounce",
+   "amount": "3450.00",
+   "topic": "bounce",
+   "lang": "hi"
+  },
+  {
+   "id": 44,
+   "sender": "AD-ICICIT-S",
+   "body": "आपके खाते XX1234 पर NETFLIX के लिए रु.649.00 तक का UPI ऑटोपे मैंडेट बनाया गया है। -ICICI बैंक",
+   "type": "mandate",
+   "amount": "649.00",
+   "topic": "mandate",
+   "lang": "hi"
+  },
+  {
+   "id": 45,
+   "sender": "VM-LICIND-S",
+   "body": "प्रिय ग्राहक, आपकी पॉलिसी XXXX3456 का प्रीमियम रु.12,500.00 दिनांक 15-01-2027 को देय है। -LIC",
+   "type": "premium",
+   "amount": "12500.00",
+   "topic": "insurance",
+   "lang": "hi"
+  },
+  {
+   "id": 46,
+   "sender": "JD-HDFCBK-P",
+   "body": "Get a Pre-approved Personal Loan of Rs.5,00,000 at 10.5% p.a. Apply now: hdfcbk.io/xyz T&C",
+   "type": "promo",
+   "amount": null,
+   "topic": "promo",
+   "lang": "en"
+  },
+  {
+   "id": 47,
+   "sender": "AD-ICICIT-S",
+   "body": "Dear Customer, you are pre-approved for an ICICI Bank Credit Card with limit up to Rs.2,00,000. Apply in 2 mins: icici.co/abc T&C apply",
+   "type": "promo",
+   "amount": null,
+   "topic": "promo",
+   "lang": "en"
+  },
+  {
+   "id": 48,
+   "sender": "BZ-AXISBK-S",
+   "body": "Exclusive offer! Get 10% cashback up to Rs.150 on your Axis Bank Debit Card at Swiggy. Use code AXIS10. T&C apply",
+   "type": "promo",
+   "amount": null,
+   "topic": "promo",
+   "lang": "en"
+  },
+  {
+   "id": 49,
+   "sender": "VM-FLPKRT-P",
+   "body": "Big Billion Days! Flat Rs.500 off on orders above Rs.2,999. Shop now at fkrt.it/abc",
+   "type": "promo",
+   "amount": null,
+   "topic": "promo",
+   "lang": "en"
+  },
+  {
+   "id": 50,
+   "sender": "VK-KOTAKB-S",
+   "body": "कोटक 811 के साथ पाएं रु.2,000 तक का कैशबैक ऑफर! अभी खाता खोलें: kotak.com/811 शर्तें लागू",
+   "type": "promo",
+   "amount": null,
+   "topic": "promo",
+   "lang": "hi"
+  }
+ ]
+}

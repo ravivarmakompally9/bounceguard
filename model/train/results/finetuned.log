@@ -1,0 +1,154 @@
+Loading weights:   0%|          | 0/236 [00:00<?, ?it/s]Loading weights: 100%|██████████| 236/236 [00:00<00:00, 12391.01it/s]
+{
+ "label": "finetuned",
+ "model": "out/bounceguard-brain",
+ "seconds": 38.5,
+ "overall": {
+  "n": 363,
+  "function": 78.5,
+  "amount": 98.3,
+  "exact": 65.0
+ },
+ "by_lang": {
+  "en": {
+   "n": 67,
+   "function": 86.6,
+   "amount": 100.0,
+   "exact": 74.6
+  },
+  "hg": {
+   "n": 52,
+   "function": 67.3,
+   "amount": 94.7,
+   "exact": 40.4
+  },
+  "hi": {
+   "n": 53,
+   "function": 71.7,
+   "amount": 100.0,
+   "exact": 52.8
+  },
+  "sms": {
+   "n": 86,
+   "function": 100.0,
+   "amount": 100.0,
+   "exact": 100.0
+  },
+  "te": {
+   "n": 53,
+   "function": 71.7,
+   "amount": 94.7,
+   "exact": 52.8
+  },
+  "tg": {
+   "n": 52,
+   "function": 57.7,
+   "amount": 94.7,
+   "exact": 44.2
+  }
+ },
+ "by_func": {
+  "add_goal": {
+   "n": 6,
+   "function": 100.0,
+   "amount": null,
+   "exact": 100.0
+  },
+  "add_reminder": {
+   "n": 8,
+   "function": 75.0,
+   "amount": null,
+   "exact": 25.0
+  },
+  "bounce_status": {
+   "n": 12,
+   "function": 50.0,
+   "amount": null,
+   "exact": 50.0
+  },
+  "check_bill": {
+   "n": 30,
+   "function": 86.7,
+   "amount": null,
+   "exact": 86.7
+  },
+  "check_spend": {
+   "n": 35,
+   "function": 100.0,
+   "amount": 97.1,
+   "exact": 77.1
+  },
+  "clarify": {
+   "n": 1,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "coach": {
+   "n": 18,
+   "function": 72.2,
+   "amount": null,
+   "exact": 0.0
+  },
+  "explain": {
+   "n": 25,
+   "function": 68.0,
+   "amount": null,
+   "exact": 68.0
+  },
+  "free_to_spend": {
+   "n": 10,
+   "function": 60.0,
+   "amount": null,
+   "exact": 60.0
+  },
+  "goal_status": {
+   "n": 25,
+   "function": 44.0,
+   "amount": null,
+   "exact": 44.0
+  },
+  "health_status": {
+   "n": 20,
+   "function": 15.0,
+   "amount": null,
+   "exact": 15.0
+  },
+  "list_bills": {
+   "n": 6,
+   "function": 66.7,
+   "amount": null,
+   "exact": 16.7
+  },
+  "log_cash": {
+   "n": 35,
+   "function": 97.1,
+   "amount": 97.1,
+   "exact": 74.3
+  },
+  "record_transaction": {
+   "n": 86,
+   "function": 100.0,
+   "amount": 100.0,
+   "exact": 100.0
+  },
+  "salary_plan": {
+   "n": 24,
+   "function": 58.3,
+   "amount": 95.0,
+   "exact": 50.0
+  },
+  "set_profile": {
+   "n": 16,
+   "function": 75.0,
+   "amount": null,
+   "exact": 6.2
+  },
+  "what_if": {
+   "n": 6,
+   "function": 100.0,
+   "amount": null,
+   "exact": 100.0
+  }
+ }
+}

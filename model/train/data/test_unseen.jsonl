@@ -1,0 +1,103 @@
+{"func": "check_bill", "lang": "te", "kind": "asr", "query": "ఫోన్ EMIకి సరిపడా డెబ్బు ఉందా", "call": {"name": "check_bill", "arguments": {"bill": "phone emi"}}}
+{"func": "add_reminder", "lang": "tg", "kind": "asr", "query": "రేపు నెట్ఫ్లిక్స్ క్యాన్సిల్ చేయమని గుర్తు చేయి", "call": {"name": "add_reminder", "arguments": {"trigger": "tomorrow", "text": "cancel Netflix"}}}
+{"func": "check_spend", "lang": "tg", "kind": "asr", "query": "రూపాయలు 100000 పెద్దితే ప్రాబ్లం అవుతుందా అది", "call": {"name": "check_spend", "arguments": {"amount": 100000}}}
+{"func": "log_cash", "lang": "te", "kind": "asr", "query": "క్యాష్లో మందులుకి అరవై రూపాయలు", "call": {"name": "log_cash", "arguments": {"amount": 60, "category": "health"}}}
+{"func": "log_cash", "lang": "te", "kind": "asr", "query": "ట్యాష్లు కూరగాయలు క 350", "call": {"name": "log_cash", "arguments": {"amount": 350, "category": "groceries"}}}
+{"func": "log_cash", "lang": "tg", "kind": "asr", "query": "క్యా త్యాకిీ 450", "call": {"name": "log_cash", "arguments": {"amount": 450, "category": "food"}}}
+{"func": "coach", "lang": "te", "kind": "asr", "query": "పెలి గోల్ వెనుక బిడ్డ మోటివే చే", "call": {"name": "coach", "arguments": {"kind": "goal_behind", "goal": "wedding"}}}
+{"func": "health_status", "lang": "tg", "kind": "asr", "query": "బదుక సరిపోతుందా అవు", "call": {"name": "health_status", "arguments": {"meter": "savings_rate"}}}
+{"func": "salary_plan", "lang": "te", "kind": "asr", "query": "ఖర్చుల పాటు 3000 చేయి", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "spending", "amount": 3000}}}
+{"func": "health_status", "lang": "te", "kind": "asr", "query": "ఇన్సూరెన్స్ సరిపోతుందా ఓ", "call": {"name": "health_status", "arguments": {"meter": "insurance"}}}
+{"func": "bounce_status", "lang": "te", "kind": "asr", "query": "బౌండ్స్ ఛార్జీలు ఎంత", "call": {"name": "bounce_status", "arguments": {}}}
+{"func": "check_bill", "lang": "tg", "kind": "asr", "query": "ఫోన్ EMIకి ఎనోగో మనియు ఉండ", "call": {"name": "check_bill", "arguments": {"bill": "phone emi"}}}
+{"func": "set_profile", "lang": "te", "kind": "asr", "query": "నాకు 28 ఏలుు సొంత వ్యాపారం", "call": {"name": "set_profile", "arguments": {"age": 28, "job": "self_employed"}}}
+{"func": "add_reminder", "lang": "te", "kind": "asr", "query": "పేపు నెట్ఫ్లిక్స్ క్యాన్సల్ చేయమని గోర్తు చేయి", "call": {"name": "add_reminder", "arguments": {"trigger": "tomorrow", "text": "cancel Netflix"}}}
+{"func": "salary_plan", "lang": "tg", "kind": "asr", "query": "కలుసు కొత్త 3000 చేయి", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "goals", "amount": 3000}}}
+{"func": "health_status", "lang": "te", "kind": "asr", "query": "ఈమ భారం సరిపోతుందా", "call": {"name": "health_status", "arguments": {"meter": "emi_income"}}}
+{"func": "check_spend", "lang": "te", "kind": "asr", "query": "టివీకి వెయి అయఐదు 100 రూపాయలు పెట్టడం సరైనదైనా", "call": {"name": "check_spend", "arguments": {"amount": 1500}}}
+{"func": "check_spend", "lang": "te", "kind": "asr", "query": "చీరకి 2500 పెట్టడం సరైనదేనా", "call": {"name": "check_spend", "arguments": {"amount": 2500}}}
+{"func": "add_reminder", "lang": "tg", "kind": "asr", "query": "తదరపు నెట్ఫ్లిక్స్ క్యాన్సిల్ చేయమని గుర్తు చేయ", "call": {"name": "add_reminder", "arguments": {"trigger": "tomorrow", "text": "cancel Netflix"}}}
+{"func": "set_profile", "lang": "te", "kind": "asr", "query": "నాకు 29 ఏళ్లుు సొంత వ్యాపారం", "call": {"name": "set_profile", "arguments": {"age": 29, "job": "self_employed"}}}
+{"func": "goal_status", "lang": "te", "kind": "asr", "query": "గోవాటికి ఇంకా ఎంత కావాలి", "call": {"name": "goal_status", "arguments": {"goal": "goa"}}}
+{"func": "goal_status", "lang": "te", "kind": "asr", "query": "ల్యాప్టాప్ కి ఇంకా ఎంత కావాలి", "call": {"name": "goal_status", "arguments": {"goal": "laptop"}}}
+{"func": "goal_status", "lang": "te", "kind": "asr", "query": "గోవా ట్రిప్ కి ఇంకా ఎంత కావాలి", "call": {"name": "goal_status", "arguments": {"goal": "goa"}}}
+{"func": "goal_status", "lang": "tg", "kind": "asr", "query": "ల్యాప్టాప్కిి ఇంకా ఎంత కబాలి", "call": {"name": "goal_status", "arguments": {"goal": "laptop"}}}
+{"func": "check_bill", "lang": "te", "kind": "asr", "query": "EMIలుకి సరిపడ డబ్బు ఉందా", "call": {"name": "check_bill", "arguments": {"bill": "all_emis"}}}
+{"func": "coach", "lang": "tg", "kind": "asr", "query": "ల్యాప్టాప్ గోల్లో వెనుకబద్ద మోతివత చేయి", "call": {"name": "coach", "arguments": {"kind": "goal_behind", "goal": "laptop"}}}
+{"func": "salary_plan", "lang": "tg", "kind": "asr", "query": "గలుసు పొతుపది వెలిచయి", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "goals", "amount": 10000}}}
+{"func": "salary_plan", "lang": "te", "kind": "asr", "query": "ఖర్చుల పా పన్నెడు 1000 చే", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "spending", "amount": 12000}}}
+{"func": "free_to_spend", "lang": "tg", "kind": "asr", "query": "ఈ మంత్ ఎంత వాదుకవచ్చు", "call": {"name": "free_to_spend", "arguments": {}}}
+{"func": "coach", "lang": "tg", "kind": "asr", "query": "గోవా ట్రిప్గోలో వెనుక వద్ద మొతివతి చేయి", "call": {"name": "coach", "arguments": {"kind": "goal_behind", "goal": "goa"}}}
+{"func": "log_cash", "lang": "tg", "kind": "asr", "query": "క్యాష్ లో కూరగాయలు క రూపాయలు 750", "call": {"name": "log_cash", "arguments": {"amount": 750, "category": "groceries"}}}
+{"func": "salary_plan", "lang": "tg", "kind": "asr", "query": "గర్ల్స్ పతి రూపాయలు 20000 చేయ", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "goals", "amount": 20000}}}
+{"func": "log_cash", "lang": "te", "kind": "asr", "query": "క్యాష్ లో మందులుకి 900 రూపాయలు", "call": {"name": "log_cash", "arguments": {"amount": 900, "category": "health"}}}
+{"func": "check_bill", "lang": "tg", "kind": "asr", "query": "సకార్ EMIకి ఎనోగు మని ఉందా", "call": {"name": "check_bill", "arguments": {"bill": "car emi"}}}
+{"func": "coach", "lang": "te", "kind": "asr", "query": "గోవా గోలు వెనుకబడ్డ మోటివేట్ చేయి", "call": {"name": "coach", "arguments": {"kind": "goal_behind", "goal": "goa"}}}
+{"func": "list_bills", "lang": "tg", "kind": "asr", "query": "పప్కోమింగ్ పైమెన్సు చూపించు", "call": {"name": "list_bills", "arguments": {}}}
+{"func": "free_to_spend", "lang": "te", "kind": "asr", "query": "ఈ నెల ఎంత వడుగవచ్చురా", "call": {"name": "free_to_spend", "arguments": {}}}
+{"func": "check_bill", "lang": "te", "kind": "asr", "query": "కరెంట్ కి సరిపడా డబ్బు ఉందా", "call": {"name": "check_bill", "arguments": {"bill": "rent"}}}
+{"func": "list_bills", "lang": "te", "kind": "asr", "query": "రాబోయి చెల్లింపులు చూపించు", "call": {"name": "list_bills", "arguments": {}}}
+{"func": "check_spend", "lang": "tg", "kind": "asr", "query": "ముప్పై అయఐదు 1000 పెద్దతే ప్రాబ్లమ్ అవుతుందా", "call": {"name": "check_spend", "arguments": {"amount": 35000}}}
+{"func": "explain", "lang": "te", "kind": "asr", "query": "క్లైమక్స్ గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "playmax"}}}
+{"func": "explain", "lang": "te", "kind": "asr", "query": "నెట్ఫ్లిక్స్ గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "netflix"}}}
+{"func": "check_bill", "lang": "te", "kind": "asr", "query": "కరెంట్ కి సరిపడ డబు ఉందా", "call": {"name": "check_bill", "arguments": {"bill": "rent"}}}
+{"func": "salary_plan", "lang": "tg", "kind": "asr", "query": "గర్ల్స్ ఫట ఈీడు వెలు చేయం", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "goals", "amount": 7000}}}
+{"func": "set_profile", "lang": "tg", "kind": "asr", "query": "నేను ప్రతి నెల స్వప్ చేస్తాను", "call": {"name": "set_profile", "arguments": {"invests_monthly": true}}}
+{"func": "bounce_status", "lang": "tg", "kind": "asr", "query": "బన్స్ చెరికిసు ఎంత", "call": {"name": "bounce_status", "arguments": {}}}
+{"func": "explain", "lang": "te", "kind": "asr", "query": "నా సేవింగ్స్ గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "savings_rate"}}}
+{"func": "set_profile", "lang": "te", "kind": "asr", "query": "నాకు నలభై అయఐదు ఏళ్లుు సొంత వ్యాపారం", "call": {"name": "set_profile", "arguments": {"age": 45, "job": "self_employed"}}}
+{"func": "free_to_spend", "lang": "te", "kind": "asr", "query": "ఈ నెల ఎంత వాడుకోవచ్చు", "call": {"name": "free_to_spend", "arguments": {}}}
+{"func": "explain", "lang": "tg", "kind": "asr", "query": "క్లైమాక్స్ గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "playmax"}}}
+{"func": "check_spend", "lang": "te", "kind": "asr", "query": "షూస్ కి 8000 రూపాయలు పెట్టడం సరైనదేనాదా", "call": {"name": "check_spend", "arguments": {"amount": 8000}}}
+{"func": "explain", "lang": "tg", "kind": "asr", "query": "స్పాటిఫై గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "spotify"}}}
+{"func": "goal_status", "lang": "te", "kind": "asr", "query": "గోవా క ఇంకా ఎంత కావాలి", "call": {"name": "goal_status", "arguments": {"goal": "goa"}}}
+{"func": "salary_plan", "lang": "tg", "kind": "asr", "query": "గల్స్ పతు 6000 చేయి", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "goals", "amount": 6000}}}
+{"func": "check_spend", "lang": "te", "kind": "asr", "query": "టీదికి 18000 పెట్టడం సరైనదేనా", "call": {"name": "check_spend", "arguments": {"amount": 18000}}}
+{"func": "set_profile", "lang": "tg", "kind": "asr", "query": "నేను ప్రతి నెల శిక్షిస్తను", "call": {"name": "set_profile", "arguments": {"invests_monthly": true}}}
+{"func": "explain", "lang": "te", "kind": "asr", "query": "నెట్ఫ్లిక్స్ గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "netflix"}}}
+{"func": "log_cash", "lang": "tg", "kind": "asr", "query": "క్యాష్ లో అతుకి 600 రూపలు", "call": {"name": "log_cash", "arguments": {"amount": 600, "category": "transport"}}}
+{"func": "health_status", "lang": "tg", "kind": "asr", "query": "ఇన్వెస్ట్మెంట్ో సరిపోతుందా రా", "call": {"name": "health_status", "arguments": {"meter": "investing"}}}
+{"func": "log_cash", "lang": "te", "kind": "asr", "query": "స్క్యాష్ లో బస్సు క 350", "call": {"name": "log_cash", "arguments": {"amount": 350, "category": "transport"}}}
+{"func": "check_bill", "lang": "tg", "kind": "asr", "query": "ఎని ఉా", "call": {"name": "check_bill", "arguments": {"bill": "bike emi"}}}
+{"func": "goal_status", "lang": "tg", "kind": "asr", "query": "గోవాకి ఇంకా ఎంత కవలి", "call": {"name": "goal_status", "arguments": {"goal": "goa"}}}
+{"func": "check_spend", "lang": "tg", "kind": "asr", "query": "రూపాయలు 18000 పెదితే ప్రాబ్లమ్ అవుతుందా", "call": {"name": "check_spend", "arguments": {"amount": 18000}}}
+{"func": "goal_status", "lang": "tg", "kind": "asr", "query": "ఇ ఎంత వె", "call": {"name": "goal_status", "arguments": {"goal": "wedding"}}}
+{"func": "goal_status", "lang": "tg", "kind": "asr", "query": "గోవా ట్రిప్ కి ఇంకా ఎంత కవలిరావు", "call": {"name": "goal_status", "arguments": {"goal": "goa"}}}
+{"func": "salary_plan", "lang": "te", "kind": "asr", "query": "ఖర్చుల పాటు 12000 రూపాయలు చేయి", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "spending", "amount": 12000}}}
+{"func": "log_cash", "lang": "tg", "kind": "asr", "query": "కేష్ లోలుంచుకి 350", "call": {"name": "log_cash", "arguments": {"amount": 350, "category": "food"}}}
+{"func": "check_spend", "lang": "tg", "kind": "asr", "query": "మరెడు 100000 పెడితే ప్రాబ్లమ్ అవుతుందా", "call": {"name": "check_spend", "arguments": {"amount": 200000}}}
+{"func": "explain", "lang": "tg", "kind": "asr", "query": "హెల్త్ స్కోర్ గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "health_score"}}}
+{"func": "coach", "lang": "tg", "kind": "asr", "query": "పెళ్లి గోల్లో వెనుకబద్ద మతివతి చేయి", "call": {"name": "coach", "arguments": {"kind": "goal_behind", "goal": "wedding"}}}
+{"func": "goal_status", "lang": "te", "kind": "asr", "query": "కొత్త బైక్కి ఇంకా ఎంత కావాలి రా", "call": {"name": "goal_status", "arguments": {"goal": "bike"}}}
+{"func": "set_profile", "lang": "te", "kind": "asr", "query": "నాకు 36 ఏళ్లు సొంత వ్యాపారం", "call": {"name": "set_profile", "arguments": {"age": 36, "job": "self_employed"}}}
+{"func": "log_cash", "lang": "tg", "kind": "asr", "query": "క్యాష్ లో పిస్తున్ క 800 రూపాయలు", "call": {"name": "log_cash", "arguments": {"amount": 800, "category": "food"}}}
+{"func": "explain", "lang": "te", "kind": "asr", "query": "హెల్త్ స్కోర్ గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "health_score"}}}
+{"func": "explain", "lang": "tg", "kind": "asr", "query": "సెమ్స్ చెర్గే గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "sms_charge"}}}
+{"func": "log_cash", "lang": "te", "kind": "asr", "query": "క్యాష్ లో కూరగాయలకి 450", "call": {"name": "log_cash", "arguments": {"amount": 450, "category": "groceries"}}}
+{"func": "health_status", "lang": "te", "kind": "asr", "query": "ఇన్వెస్ట్మెంట్ సరిపోతుందా కా", "call": {"name": "health_status", "arguments": {"meter": "investing"}}}
+{"func": "check_spend", "lang": "te", "kind": "asr", "query": "చీరకి 80000 పెట్టడం సరైనదేనాడ్రా", "call": {"name": "check_spend", "arguments": {"amount": 80000}}}
+{"func": "check_bill", "lang": "te", "kind": "asr", "query": "EMIలుకి సరిపడా డబ్బు ఉందా", "call": {"name": "check_bill", "arguments": {"bill": "all_emis"}}}
+{"func": "check_spend", "lang": "tg", "kind": "asr", "query": "ఇరవై అయఐదు వలుపు ఎదితే ప్రాబ్ల అవుతుందా ఓ", "call": {"name": "check_spend", "arguments": {"amount": 25000}}}
+{"func": "coach", "lang": "te", "kind": "asr", "query": "ల్యాప్ టాప్ గోల్లు వెనుకబడ్డ మోటివేట్ చేయి", "call": {"name": "coach", "arguments": {"kind": "goal_behind", "goal": "laptop"}}}
+{"func": "health_status", "lang": "te", "kind": "asr", "query": "స సా", "call": {"name": "health_status", "arguments": {"meter": "savings_rate"}}}
+{"func": "check_bill", "lang": "te", "kind": "asr", "query": "అని బిల్లులుకి సరిపడ డబ్బు ఉందా", "call": {"name": "check_bill", "arguments": {"bill": "all"}}}
+{"func": "bounce_status", "lang": "te", "kind": "asr", "query": "బౌండ్ ఛార్జీలు ఎంత", "call": {"name": "bounce_status", "arguments": {}}}
+{"func": "check_bill", "lang": "tg", "kind": "asr", "query": "అన్ని ఈయమైలుకి ఎనగు మొనిి ఉంద పా", "call": {"name": "check_bill", "arguments": {"bill": "all_emis"}}}
+{"func": "free_to_spend", "lang": "tg", "kind": "asr", "query": "ఈ మంత్రి ఎంత వాదుకోవచ్చుదా", "call": {"name": "free_to_spend", "arguments": {}}}
+{"func": "health_status", "lang": "tg", "kind": "asr", "query": "సేవింగ్స్ సరిపోతుందా", "call": {"name": "health_status", "arguments": {"meter": "savings_rate"}}}
+{"func": "salary_plan", "lang": "te", "kind": "asr", "query": "ఖర్చుల పాటు ఇరవై అయఐదు 1000 రూపాయలు చేయి", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "spending", "amount": 25000}}}
+{"func": "check_spend", "lang": "tg", "kind": "asr", "query": "20000 పెడితే ప్రాబ్లం అవుతుందా", "call": {"name": "check_spend", "arguments": {"amount": 20000}}}
+{"func": "log_cash", "lang": "tg", "kind": "asr", "query": "క్యాష్ లో తుకి రూపాయలు 900", "call": {"name": "log_cash", "arguments": {"amount": 900, "category": "transport"}}}
+{"func": "health_status", "lang": "tg", "kind": "asr", "query": "సేవింగ్ సరిపోతుందా", "call": {"name": "health_status", "arguments": {"meter": "savings_rate"}}}
+{"func": "explain", "lang": "tg", "kind": "asr", "query": "డైమక్స గురించి చెప్పు", "call": {"name": "explain", "arguments": {"item": "playmax"}}}
+{"func": "check_spend", "lang": "te", "kind": "asr", "query": "టీవీకి 9000 పెట్టడం సరైనదేనా", "call": {"name": "check_spend", "arguments": {"amount": 9000}}}
+{"func": "coach", "lang": "tg", "kind": "asr", "query": "ఎమర్జెన్సీ ఫండ్గోల్లో వెనుక బద్ద మొతివతి చేయి", "call": {"name": "coach", "arguments": {"kind": "goal_behind", "goal": "emergency"}}}
+{"func": "log_cash", "lang": "tg", "kind": "asr", "query": "క్యాష్ లోథిఫింగ క రూపాయలు 400", "call": {"name": "log_cash", "arguments": {"amount": 400, "category": "food"}}}
+{"func": "log_cash", "lang": "te", "kind": "asr", "query": "క్యాష్ లో బొదనం క అరవ రూపాయలు", "call": {"name": "log_cash", "arguments": {"amount": 60, "category": "food"}}}
+{"func": "check_bill", "lang": "tg", "kind": "asr", "query": "ఫోన్ EMI క ఎనగు మొనియు ఉందా రా", "call": {"name": "check_bill", "arguments": {"bill": "phone emi"}}}
+{"func": "check_spend", "lang": "te", "kind": "asr", "query": "ల్యాప్టాప్ 20000 పెట్టడం సరైనదేైన", "call": {"name": "check_spend", "arguments": {"amount": 20000}}}
+{"func": "coach", "lang": "te", "kind": "asr", "query": "కొత్త బైగోలో వెనుకబడ్డ మోటివేట్ చేయి", "call": {"name": "coach", "arguments": {"kind": "goal_behind", "goal": "bike"}}}
+{"func": "goal_status", "lang": "tg", "kind": "asr", "query": "ఎమర్జెన్సీ ఫండ్ కి ఇంకెంత గవలి", "call": {"name": "goal_status", "arguments": {"goal": "emergency"}}}
+{"func": "salary_plan", "lang": "te", "kind": "asr", "query": "ఖర్చుల పాటు 2500 రూపాయలు చేయి", "call": {"name": "salary_plan", "arguments": {"action": "change", "pot": "spending", "amount": 2500}}}
+{"func": "check_spend", "lang": "tg", "kind": "asr", "query": "100000 రూపాయలు పెదిత ప్రాబ్లం అవుతుందా గుదుగా", "call": {"name": "check_spend", "arguments": {"amount": 100000}}}
+{"func": "bounce_status", "lang": "tg", "kind": "asr", "query": "బ చర్గ ఎంతందో", "call": {"name": "bounce_status", "arguments": {}}}

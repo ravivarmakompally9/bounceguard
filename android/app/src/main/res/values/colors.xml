@@ -1,0 +1,5 @@
+<resources>
+    <!-- names kept from the old look; values follow the 20 Dec redesign (light page, near-black, money green) -->
+    <color name="blush_top">#FFF6F2FD</color>
+    <color name="maroon">#FF1E1035</color>
+</resources>

@@ -1,0 +1,695 @@
+{
+ "label": "demo-q",
+ "bos": true,
+ "seconds": 9.1,
+ "overall": {
+  "n": 39,
+  "function": 97.4,
+  "amount": null,
+  "exact": 20.5
+ },
+ "by_lang": {
+  "en": {
+   "n": 15,
+   "function": 100.0,
+   "amount": null,
+   "exact": 20.0
+  },
+  "hi": {
+   "n": 12,
+   "function": 100.0,
+   "amount": null,
+   "exact": 25.0
+  },
+  "te": {
+   "n": 12,
+   "function": 91.7,
+   "amount": null,
+   "exact": 16.7
+  }
+ },
+ "predictions": [
+  {
+   "func": "health_status",
+   "lang": "en",
+   "kind": "voice",
+   "query": "How is my money health?",
+   "call": {
+    "name": "health_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:health_status{}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "voice",
+   "query": "నా మనీ హెల్త్ ఎలా ఉంది?",
+   "call": {
+    "name": "health_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:health_status{}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "मेरी मनी हेल्थ कैसी है?",
+   "call": {
+    "name": "health_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:health_status{}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "en",
+   "kind": "voice",
+   "query": "What if my salary comes 5 days late?",
+   "call": {
+    "name": "what_if",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:what_if{days:5,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 5,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "te",
+   "kind": "voice",
+   "query": "జీతం 5 రోజులు లేట్ అయితే ఏమవుతుంది?",
+   "call": {
+    "name": "what_if",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:what_if{days:5,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 5,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "what_if",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "अगर सैलरी 5 दिन लेट आए तो क्या होगा?",
+   "call": {
+    "name": "what_if",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:what_if{days:5,event:<escape>salary_late<escape>}<end_function_call>",
+   "pred": {
+    "name": "what_if",
+    "arguments": {
+     "days": 5,
+     "event": "salary_late"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Spent 200 cash on auto",
+   "call": {
+    "name": "log_cash",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:log_cash{amount:200,category:<escape>transport<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 200,
+     "category": "transport"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "voice",
+   "query": "ఆటోకి 200 క్యాష్ ఖర్చు పెట్టాను",
+   "call": {
+    "name": "log_cash",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:log_cash{amount:200,category:<escape>transport<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 200,
+     "category": "transport"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "ऑटो पर 200 कैश खर्च किए",
+   "call": {
+    "name": "log_cash",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:log_cash{amount:200,category:<escape>transport<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 200,
+     "category": "transport"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Show my salary plan",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>show<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "show"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "te",
+   "kind": "voice",
+   "query": "నా జీతం ప్లాన్ చూపించు",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>show<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "show"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "मेरा सैलरी प्लान दिखाओ",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>show<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "show"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Remind me tomorrow to pay rent",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>rent<escape>,trigger:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "rent",
+     "trigger": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "te",
+   "kind": "voice",
+   "query": "రేపు రెంట్ కట్టమని గుర్తు చేయి",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>cancel spending<escape>,trigger:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "cancel spending",
+     "trigger": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "कल किराया भरने की याद दिलाना",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>cancel rent<escape>,trigger:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "cancel rent",
+     "trigger": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Motivate me, I am behind on my Goa goal",
+   "call": {
+    "name": "coach",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>goa<escape>,kind:<escape>goal_behind<escape>,tone:<escape>strict<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "goa",
+     "kind": "goal_behind",
+     "tone": "strict"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "te",
+   "kind": "voice",
+   "query": "గోవా గోల్ లో వెనకబడ్డా, మోటివేట్ చేయి",
+   "call": {
+    "name": "coach",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>goa<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "goa",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "गोवा गोल में पीछे हूँ, मोटिवेट करो",
+   "call": {
+    "name": "coach",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>goa<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "goa",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "add_goal",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Start a goal for a new laptop",
+   "call": {
+    "name": "add_goal",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "laptop"
+    }
+   }
+  },
+  {
+   "func": "add_goal",
+   "lang": "te",
+   "kind": "voice",
+   "query": "కొత్త ల్యాప్‌టాప్ కోసం గోల్ పెట్టు",
+   "call": {
+    "name": "add_goal",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "laptop"
+    }
+   }
+  },
+  {
+   "func": "add_goal",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "नए लैपटॉप के लिए गोल बनाओ",
+   "call": {
+    "name": "add_goal",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "laptop"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Can I spend 15000 on a phone?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:check_spend{amount:15000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 15000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "voice",
+   "query": "15000 ఫోన్ కొనొచ్చా?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:check_spend{amount:15000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 15000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "क्या मैं 15000 का फोन ले सकता हूँ?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:check_spend{amount:15000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 15000
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "How much can I spend till salary?",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "te",
+   "kind": "voice",
+   "query": "జీతం వరకు ఎంత ఖర్చు పెట్టొచ్చు?",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "सैलरी तक कितना खर्च कर सकता हूँ?",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Is my bike EMI safe?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>bike emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "voice",
+   "query": "బైక్ EMI కి బ్యాలెన్స్ సరిపోతుందా?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>bike emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "बाइक EMI के लिए बैलेंस काफी है?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>bike emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Did any payment bounce?",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "te",
+   "kind": "voice",
+   "query": "ఏదైనా పేమెంట్ బౌన్స్ అయిందా?",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "कोई पेमेंट बाउंस हुआ क्या?",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "en",
+   "kind": "voice",
+   "query": "How is my Goa trip goal?",
+   "call": {
+    "name": "goal_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "te",
+   "kind": "voice",
+   "query": "నా గోవా ట్రిప్ గోల్ ఎలా ఉంది?",
+   "call": {
+    "name": "goal_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "मेरा गोवा ट्रिप गोल कैसा चल रहा है?",
+   "call": {
+    "name": "goal_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Show all my EMIs",
+   "call": {
+    "name": "list_bills",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:list_bills{type:<escape>emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {
+     "type": "emi"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Explain Netflix",
+   "call": {
+    "name": "explain",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>netflix<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "en",
+   "kind": "voice",
+   "query": "I am 27 and live in Hyderabad",
+   "call": {
+    "name": "set_profile",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:set_profile{age:27,city:<escape>Hyderabad<escape>,job:<escape>salaried<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 27,
+     "city": "Hyderabad",
+     "job": "salaried"
+    }
+   }
+  }
+ ]
+}

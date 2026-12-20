@@ -1,0 +1,931 @@
+{
+ "persona": "Ravi, 27, Hyderabad, salaried",
+ "today": "2027-02-03T09:14:00+05:30",
+ "note": "Made-up sample SMS for demo mode. Never written to the phone inbox.",
+ "messages": [
+  {
+   "id": 1,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-04T21:03:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 382.00 on date 04Nov26 trf to UBER INDIA Refno 503400053950. Avl Bal Rs.36,251.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 2,
+   "sender": "AD-ICICIT-S",
+   "receivedAt": "2026-11-05T06:02:00+05:30",
+   "body": "Rs.3,450.00 debited from A/c XX1234 on 05-11-26 towards ACH D- BAJAJ FIN. Avl Bal: Rs.950.00",
+   "label": "debit"
+  },
+  {
+   "id": 3,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-06T09:58:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 134.00 on date 06Nov26 trf to CHAI POINT Refno 503400104856. Avl Bal Rs.36,117.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 4,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-07T19:26:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 304.00 on date 07Nov26 trf to SWIGGY Refno 503400132080. Avl Bal Rs.35,813.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 5,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-08T07:05:00+05:30",
+   "body": "Rs.499.00 debited from A/c XX5678 on 08Nov26 for UPI AutoPay NETFLIX COM mandate. Avl Bal Rs.35,314.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 6,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2026-11-10T06:05:00+05:30",
+   "body": "Rs.1,000.00 debited from A/c XX5678 on 10Nov26 for NACH-DR-ICCL-MF SIP. Avl Bal Rs.34,314.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 7,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-10T21:40:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 354.00 on date 10Nov26 trf to ZOMATO Refno 503400211649. Avl Bal Rs.33,960.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 8,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-11T20:25:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 554.00 on date 11Nov26 trf to SWIGGY Refno 503400236084. Avl Bal Rs.33,406.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 9,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2026-11-12T06:05:00+05:30",
+   "body": "Rs.2,100.00 debited from A/c XX5678 on 12Nov26 for NACH-DR-HDB FIN SERV EMI. Avl Bal Rs.31,306.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 10,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2026-11-14T15:10:00+05:30",
+   "body": "INR 2,350.00 spent using ICICI Bank Card XX9012 on 14-Nov-26 on AMAZON PAY. Avl Limit: INR 67,650.00. If not you, call 18002662.",
+   "label": "card_spend"
+  },
+  {
+   "id": 11,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-14T19:09:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 328.00 on date 14Nov26 trf to UBER INDIA Refno 503400267264. Avl Bal Rs.30,978.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 12,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-15T07:05:00+05:30",
+   "body": "Rs.119.00 debited from A/c XX5678 on 15Nov26 for UPI AutoPay SPOTIFY INDIA mandate. Avl Bal Rs.30,859.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 13,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-15T09:37:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 404.00 on date 15Nov26 trf to BLINKIT Refno 503400300826. Avl Bal Rs.30,455.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 14,
+   "sender": "JD-SBIATM-S",
+   "receivedAt": "2026-11-15T18:20:00+05:30",
+   "body": "Rs.3,000.00 withdrawn at ATM SBI KONDAPUR from A/c XX5678 on 15Nov26. Avl Bal Rs.27,455.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 15,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-16T09:35:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 184.00 on date 16Nov26 trf to RAPIDO Refno 503400319290. Avl Bal Rs.27,271.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 16,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-17T13:31:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 576.00 on date 17Nov26 trf to SWIGGY Refno 503400331638. Avl Bal Rs.26,695.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 17,
+   "sender": "AD-ICICIP-P",
+   "receivedAt": "2026-11-18T12:00:00+05:30",
+   "body": "Pre-approved personal loan up to Rs 5,00,000 at 10.5%! Apply in 2 mins. T&C apply.",
+   "label": "promo"
+  },
+  {
+   "id": 18,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-18T14:29:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 348.00 on date 18Nov26 trf to HYD METRO RAIL Refno 503400365556. Avl Bal Rs.26,347.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 19,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-19T14:15:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 510.00 on date 19Nov26 trf to RAMESH KIRANA STORES Refno 503400462111. Avl Bal Rs.25,837.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 20,
+   "sender": "VM-FSTCRD-S",
+   "receivedAt": "2026-11-20T12:00:00+05:30",
+   "body": "Dear Customer, your loan A/c FC20231187 with FastCredit is now CLOSED. Thank you for banking with us. NOC will be emailed.",
+   "label": "loan_closed"
+  },
+  {
+   "id": 21,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-20T20:19:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 110.00 on date 20Nov26 trf to RAPIDO Refno 503400513320. Avl Bal Rs.25,727.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 22,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-21T19:18:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 152.00 on date 21Nov26 trf to CHAI POINT Refno 503400583894. Avl Bal Rs.25,575.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 23,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2026-11-22T15:10:00+05:30",
+   "body": "INR 1,890.00 spent using ICICI Bank Card XX9012 on 22-Nov-26 on MYNTRA. Avl Limit: INR 65,760.00. If not you, call 18002662.",
+   "label": "card_spend"
+  },
+  {
+   "id": 24,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-22T20:26:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 300.00 on date 22Nov26 trf to ZOMATO Refno 503400674587. Avl Bal Rs.25,275.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 25,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-24T09:42:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 570.00 on date 24Nov26 trf to RAMESH KIRANA STORES Refno 503400767401. Avl Bal Rs.24,705.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 26,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-26T21:22:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 102.00 on date 26Nov26 trf to CHAI POINT Refno 503400839000. Avl Bal Rs.24,603.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 27,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-27T09:17:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 210.00 on date 27Nov26 trf to RAMESH KIRANA STORES Refno 503400851775. Avl Bal Rs.24,393.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 28,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2026-11-28T15:10:00+05:30",
+   "body": "INR 960.00 spent using ICICI Bank Card XX9012 on 28-Nov-26 on HP PETROL BUNK. Avl Limit: INR 64,800.00. If not you, call 18002662.",
+   "label": "card_spend"
+  },
+  {
+   "id": 29,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-28T21:44:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 270.00 on date 28Nov26 trf to ZOMATO Refno 503400934553. Avl Bal Rs.24,123.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 30,
+   "sender": "JD-SBIATM-S",
+   "receivedAt": "2026-11-29T18:20:00+05:30",
+   "body": "Rs.3,000.00 withdrawn at ATM SBI KONDAPUR from A/c XX5678 on 29Nov26. Avl Bal Rs.21,123.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 31,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-29T21:24:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 430.00 on date 29Nov26 trf to RAMESH KIRANA STORES Refno 503400999683. Avl Bal Rs.20,693.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 32,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-11-30T19:22:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 62.00 on date 30Nov26 trf to CHAI POINT Refno 503401026827. Avl Bal Rs.20,631.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 33,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2026-12-01T09:30:00+05:30",
+   "body": "ICICI Bank Credit Card XX9012 statement: Total due INR 5,200.00, Min due INR 260.00, Due date 20-Dec-26.",
+   "label": "card_statement"
+  },
+  {
+   "id": 34,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-02T08:40:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 12000.00 on date 02Dec26 trf to LAKSHMI K Refno 503401083092. Avl Bal Rs.8,631.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 35,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-04T07:15:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 1299.00 on date 04Dec26 trf to CULTFIT Refno 503401178755. Avl Bal Rs.7,332.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 36,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-04T19:25:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 306.00 on date 04Dec26 trf to UBER INDIA Refno 503401260130. Avl Bal Rs.7,026.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 37,
+   "sender": "AD-ICICIT-S",
+   "receivedAt": "2026-12-05T06:04:00+05:30",
+   "body": "ACH debit of Rs.3,450.00 towards BAJAJ FIN on 05-12-26 in A/c XX1234 has been returned due to INSUFFICIENT FUNDS. Avl Bal: Rs.950.00",
+   "label": "bounce"
+  },
+  {
+   "id": 38,
+   "sender": "BX-BAJAJF-S",
+   "receivedAt": "2026-12-05T10:20:00+05:30",
+   "body": "Dear Customer, your EMI of Rs 3,450 for loan 4TW2209381 due on 05-Dec-26 is unpaid. Bounce charge Rs 708 (incl GST) will be added. Pay at bajajfinserv.in -Bajaj Finance",
+   "label": "lender"
+  },
+  {
+   "id": 39,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-05T13:28:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 222.00 on date 05Dec26 trf to RAMESH KIRANA STORES Refno 503401338253. Avl Bal Rs.6,804.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 40,
+   "sender": "AD-ICICIT-S",
+   "receivedAt": "2026-12-06T08:00:00+05:30",
+   "body": "Rs.590.00 debited from A/c XX1234 on 06-12-26 towards ACH RTN CHG INCL GST. Avl Bal: Rs.360.00",
+   "label": "charge"
+  },
+  {
+   "id": 41,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2026-12-06T16:10:00+05:30",
+   "body": "INR 3,200.00 spent using ICICI Bank Card XX9012 on 06-Dec-26 on AMAZON PAY. Avl Limit: INR 66,800.00. If not you, call 18002662.",
+   "label": "card_spend"
+  },
+  {
+   "id": 42,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-06T19:55:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 360.00 on date 06Dec26 trf to BLINKIT Refno 503401367655. Avl Bal Rs.6,444.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 43,
+   "sender": "AD-ICICIT-S",
+   "receivedAt": "2026-12-07T10:12:00+05:30",
+   "body": "Dear Customer, your A/c XX1234 is credited with INR 42,000.00 on 07-Dec-26 by NEFT-ACME SOFTWARE PVT LTD-SALARY DEC. Avl Bal INR 42,360.00. -ICICI Bank",
+   "label": "credit"
+  },
+  {
+   "id": 44,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-07T21:56:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 240.00 on date 07Dec26 trf to HYD METRO RAIL Refno 503401417673. Avl Bal Rs.6,204.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 45,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-08T07:05:00+05:30",
+   "body": "Rs.499.00 debited from A/c XX5678 on 08Dec26 for UPI AutoPay NETFLIX COM mandate. Avl Bal Rs.5,705.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 46,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-08T09:11:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 128.00 on date 08Dec26 trf to RAPIDO Refno 503401469543. Avl Bal Rs.5,577.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 47,
+   "sender": "AD-ICICIT-S",
+   "receivedAt": "2026-12-09T06:01:00+05:30",
+   "body": "Rs.3,450.00 debited from A/c XX1234 on 09-12-26 towards ACH D- BAJAJ FIN. Avl Bal: Rs.38,910.00",
+   "label": "debit"
+  },
+  {
+   "id": 48,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2026-12-10T06:05:00+05:30",
+   "body": "Rs.1,000.00 debited from A/c XX5678 on 10Dec26 for NACH-DR-ICCL-MF SIP. Avl Bal Rs.4,577.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 49,
+   "sender": "AD-ICICIT-S",
+   "receivedAt": "2026-12-10T13:02:00+05:30",
+   "body": "Rs.25,000.00 debited from A/c XX1234 on 10-12-26 for IMPS to A/c XX5678 (RAVI KUMAR). Avl Bal: Rs.13,910.00",
+   "label": "transfer"
+  },
+  {
+   "id": 50,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2026-12-10T13:30:00+05:30",
+   "body": "Your A/c XX5678 credited by Rs.25,000.00 on 10Dec26 transfer from IMPS RAVI KUMAR ICICI XX1234 SELF. Avl Bal Rs.29,577.70 -SBI",
+   "label": "credit"
+  },
+  {
+   "id": 51,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-10T20:11:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 508.00 on date 10Dec26 trf to SWIGGY Refno 503401559982. Avl Bal Rs.29,069.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 52,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2026-12-12T06:05:00+05:30",
+   "body": "Rs.2,100.00 debited from A/c XX5678 on 12Dec26 for NACH-DR-HDB FIN SERV EMI. Avl Bal Rs.26,969.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 53,
+   "sender": "JD-SBIATM-S",
+   "receivedAt": "2026-12-13T18:20:00+05:30",
+   "body": "Rs.3,000.00 withdrawn at ATM SBI KONDAPUR from A/c XX5678 on 13Dec26. Avl Bal Rs.23,969.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 54,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-13T20:20:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 138.00 on date 13Dec26 trf to CHAI POINT Refno 503401588846. Avl Bal Rs.23,831.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 55,
+   "sender": "AD-ICICIT-S",
+   "receivedAt": "2026-12-14T11:15:00+05:30",
+   "body": "ICICI Bank Acct XX1234 debited for Rs 8,400.00 on 14-Dec-26; SRI SAI MOTORS credited. UPI:503348120931. Avl Bal Rs 5,510.00. Call 18002662 for dispute.",
+   "label": "debit"
+  },
+  {
+   "id": 56,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-14T21:43:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 1052.00 on date 14Dec26 trf to DMART HYDERABAD Refno 503401609805. Avl Bal Rs.22,779.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 57,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-15T07:05:00+05:30",
+   "body": "Rs.119.00 debited from A/c XX5678 on 15Dec26 for UPI AutoPay SPOTIFY INDIA mandate. Avl Bal Rs.22,660.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 58,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2026-12-15T11:05:00+05:30",
+   "body": "Rs.5,200.00 debited from A/c XX5678 on 15Dec26 for CC PAYMENT ICICI CARD XX9012. Avl Bal Rs.17,460.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 59,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2026-12-15T11:20:00+05:30",
+   "body": "Payment of INR 5,200.00 received on ICICI Bank Credit Card XX9012 on 15-Dec-26. Thank you.",
+   "label": "card_payment"
+  },
+  {
+   "id": 60,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-15T19:25:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 712.00 on date 15Dec26 trf to RAMESH KIRANA STORES Refno 503401671292. Avl Bal Rs.16,748.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 61,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-16T21:25:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 486.00 on date 16Dec26 trf to ZOMATO Refno 503401758873. Avl Bal Rs.16,262.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 62,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2026-12-19T16:10:00+05:30",
+   "body": "INR 2,900.00 spent using ICICI Bank Card XX9012 on 19-Dec-26 on TANISHQ. Avl Limit: INR 63,900.00. If not you, call 18002662.",
+   "label": "card_spend"
+  },
+  {
+   "id": 63,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-21T09:36:00+05:30",
+   "body": "आपके खाते XX5678 से रु 312.00 डेबिट किए गए, 21Dec26 को SWIGGY को UPI से। उपलब्ध शेष रु 15,950.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 64,
+   "sender": "VK-SBICRD-P",
+   "receivedAt": "2026-12-21T12:00:00+05:30",
+   "body": "Get 10X reward points on SBI Card this Christmas! Apply now.",
+   "label": "promo"
+  },
+  {
+   "id": 65,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-24T13:39:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 296.00 on date 24Dec26 trf to SWIGGY Refno 503401783335. Avl Bal Rs.15,654.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 66,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-24T19:12:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 6000.00 on date 24Dec26 trf to CMR SHOPPING MALL Refno 503401858641. Avl Bal Rs.9,654.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 67,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-25T20:23:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 574.00 on date 25Dec26 trf to BLINKIT Refno 503401904049. Avl Bal Rs.9,080.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 68,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-26T19:30:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 488.00 on date 26Dec26 trf to ZOMATO Refno 503401915923. Avl Bal Rs.8,592.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 69,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-27T09:47:00+05:30",
+   "body": "आपके खाते XX5678 से रु 312.00 डेबिट किए गए, 27Dec26 को ZOMATO को UPI से। उपलब्ध शेष रु 8,280.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 70,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2026-12-27T16:10:00+05:30",
+   "body": "INR 2,300.00 spent using ICICI Bank Card XX9012 on 27-Dec-26 on MAKEMYTRIP. Avl Limit: INR 61,600.00. If not you, call 18002662.",
+   "label": "card_spend"
+  },
+  {
+   "id": 71,
+   "sender": "JD-SBIATM-S",
+   "receivedAt": "2026-12-27T18:20:00+05:30",
+   "body": "Rs.3,000.00 withdrawn at ATM SBI KONDAPUR from A/c XX5678 on 27Dec26. Avl Bal Rs.5,280.70 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 72,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-28T21:10:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 710.00 on date 28Dec26 trf to BLINKIT Refno 503402010859. Avl Bal Rs.4,570.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 73,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-29T14:09:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 224.00 on date 29Dec26 trf to RAPIDO Refno 503402081158. Avl Bal Rs.4,346.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 74,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-30T14:41:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 530.00 on date 30Dec26 trf to SWIGGY Refno 503402170943. Avl Bal Rs.3,816.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 75,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2026-12-31T14:58:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 750.00 on date 31Dec26 trf to BLINKIT Refno 503402183451. Avl Bal Rs.3,066.70. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 76,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2026-12-31T23:05:00+05:30",
+   "body": "Rs.17.70 debited from A/c XX5678 on 31Dec26 for SMS ALERT CHGS QTR. Avl Bal Rs.3,049.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 77,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2027-01-01T09:30:00+05:30",
+   "body": "ICICI Bank Credit Card XX9012 statement: Total due INR 8,400.00, Min due INR 420.00, Due date 20-Jan-27.",
+   "label": "card_statement"
+  },
+  {
+   "id": 78,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2027-01-01T10:30:00+05:30",
+   "body": "Your A/c XX5678 credited by Rs.42,000.00 on 01Jan27 transfer from ACME SOFTWARE PVT LTD SALARY JAN. Avl Bal Rs.45,049.00 -SBI",
+   "label": "credit"
+  },
+  {
+   "id": 79,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-02T08:40:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 12000.00 on date 02Jan27 trf to LAKSHMI K Refno 503402245928. Avl Bal Rs.33,049.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 80,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-02T20:21:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 974.00 on date 02Jan27 trf to DMART HYDERABAD Refno 503402288396. Avl Bal Rs.32,075.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 81,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-03T13:52:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 296.00 on date 03Jan27 trf to RAPIDO Refno 503402342168. Avl Bal Rs.31,779.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 82,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-04T07:10:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 1299.00 on date 04Jan27 trf to CULTFIT Refno 503402348758. Avl Bal Rs.30,480.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 83,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-04T20:31:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 140.00 on date 04Jan27 trf to RAPIDO Refno 503402385068. Avl Bal Rs.30,340.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 84,
+   "sender": "AD-ICICIT-S",
+   "receivedAt": "2027-01-05T06:03:00+05:30",
+   "body": "Rs.3,450.00 debited from A/c XX1234 on 05-01-27 towards ACH D- BAJAJ FIN. Avl Bal: Rs.2,060.00",
+   "label": "debit"
+  },
+  {
+   "id": 85,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-05T14:30:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 274.00 on date 05Jan27 trf to SWIGGY Refno 503402459199. Avl Bal Rs.30,066.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 86,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-07T21:22:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 116.00 on date 07Jan27 trf to CHAI POINT Refno 503402461197. Avl Bal Rs.29,950.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 87,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-08T07:05:00+05:30",
+   "body": "Rs.649.00 debited from A/c XX5678 on 08Jan27 for UPI AutoPay NETFLIX COM mandate. Avl Bal Rs.29,301.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 88,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-08T13:06:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 70.00 on date 08Jan27 trf to CHAI POINT Refno 503402517929. Avl Bal Rs.29,231.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 89,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2027-01-09T17:10:00+05:30",
+   "body": "INR 1,250.00 spent using ICICI Bank Card XX9012 on 09-Jan-27 on AMAZON PAY. Avl Limit: INR 61,550.00. If not you, call 18002662.",
+   "label": "card_spend"
+  },
+  {
+   "id": 90,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2027-01-10T06:05:00+05:30",
+   "body": "Rs.1,000.00 debited from A/c XX5678 on 10Jan27 for NACH-DR-ICCL-MF SIP. Avl Bal Rs.28,231.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 91,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2027-01-12T06:05:00+05:30",
+   "body": "Rs.2,100.00 debited from A/c XX5678 on 12Jan27 for NACH-DR-HDB FIN SERV EMI. Avl Bal Rs.26,131.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 92,
+   "sender": "JD-SBIATM-S",
+   "receivedAt": "2027-01-12T18:20:00+05:30",
+   "body": "Rs.3,000.00 withdrawn at ATM SBI KONDAPUR from A/c XX5678 on 12Jan27. Avl Bal Rs.23,131.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 93,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-12T20:45:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 5000.00 on date 12Jan27 trf to TSRTC SANKRANTI TRIP Refno 503402545636. Avl Bal Rs.18,131.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 94,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-12T21:22:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 504.00 on date 12Jan27 trf to SWIGGY Refno 503402594153. Avl Bal Rs.17,627.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 95,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-13T09:58:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 578.00 on date 13Jan27 trf to ZOMATO Refno 503402665186. Avl Bal Rs.17,049.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 96,
+   "sender": "JM-BLNKIT-P",
+   "receivedAt": "2027-01-14T12:00:00+05:30",
+   "body": "Sankranti sale! Flat Rs 150 off on orders above Rs 799. Use code KITE150.",
+   "label": "promo"
+  },
+  {
+   "id": 97,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-14T13:27:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 212.00 on date 14Jan27 trf to RAPIDO Refno 503402676778. Avl Bal Rs.16,837.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 98,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-15T07:05:00+05:30",
+   "body": "Rs.119.00 debited from A/c XX5678 on 15Jan27 for UPI AutoPay SPOTIFY INDIA mandate. Avl Bal Rs.16,718.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 99,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-15T21:25:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 70.00 on date 15Jan27 trf to CHAI POINT Refno 503402738344. Avl Bal Rs.16,648.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 100,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-16T13:08:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 320.00 on date 16Jan27 trf to ZOMATO Refno 503402807325. Avl Bal Rs.16,328.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 101,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2027-01-18T11:05:00+05:30",
+   "body": "Rs.1,200.00 debited from A/c XX5678 on 18Jan27 for CC PAYMENT ICICI CARD XX9012. Avl Bal Rs.15,128.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 102,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2027-01-18T11:20:00+05:30",
+   "body": "Payment of INR 1,200.00 received on ICICI Bank Credit Card XX9012 on 18-Jan-27. Thank you.",
+   "label": "card_payment"
+  },
+  {
+   "id": 103,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-18T20:52:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 288.00 on date 18Jan27 trf to RAMESH KIRANA STORES Refno 503402834287. Avl Bal Rs.14,840.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 104,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-19T13:35:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 498.00 on date 19Jan27 trf to RAMESH KIRANA STORES Refno 503402914652. Avl Bal Rs.14,342.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 105,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-20T21:41:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 266.00 on date 20Jan27 trf to SWIGGY Refno 503402976299. Avl Bal Rs.14,076.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 106,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-20T21:41:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 266.00 on date 20Jan27 trf to SWIGGY Refno 503402976299. Avl Bal Rs.14,076.00. If not u? call 1800111109 -SBI",
+   "label": "duplicate"
+  },
+  {
+   "id": 107,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-22T13:52:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 402.00 on date 22Jan27 trf to UBER INDIA Refno 503402984025. Avl Bal Rs.13,674.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 108,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-23T13:18:00+05:30",
+   "body": "आपके खाते XX5678 से रु 388.00 डेबिट किए गए, 23Jan27 को SWIGGY को UPI से। उपलब्ध शेष रु 13,286.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 109,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2027-01-24T17:10:00+05:30",
+   "body": "INR 1,150.00 spent using ICICI Bank Card XX9012 on 24-Jan-27 on HP PETROL BUNK. Avl Limit: INR 60,400.00. If not you, call 18002662.",
+   "label": "card_spend"
+  },
+  {
+   "id": 110,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-24T20:26:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 92.00 on date 24Jan27 trf to CHAI POINT Refno 503403031886. Avl Bal Rs.13,194.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 111,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-25T14:57:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 638.00 on date 25Jan27 trf to SWIGGY Refno 503403049812. Avl Bal Rs.12,556.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 112,
+   "sender": "JD-SBIATM-S",
+   "receivedAt": "2027-01-26T18:20:00+05:30",
+   "body": "Rs.3,000.00 withdrawn at ATM SBI KONDAPUR from A/c XX5678 on 26Jan27. Avl Bal Rs.9,556.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 113,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-26T20:08:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 850.00 on date 26Jan27 trf to DMART HYDERABAD Refno 503403079100. Avl Bal Rs.8,706.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 114,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-27T09:55:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 942.00 on date 27Jan27 trf to DMART HYDERABAD Refno 503403173835. Avl Bal Rs.7,764.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 115,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-28T09:49:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 490.00 on date 28Jan27 trf to UBER INDIA Refno 503403195912. Avl Bal Rs.7,274.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 116,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-28T17:30:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 5200.00 on date 28Jan27 trf to LENSKART Refno 503403294889. Avl Bal Rs.2,074.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 117,
+   "sender": "VM-STARHL-S",
+   "receivedAt": "2027-01-29T11:00:00+05:30",
+   "body": "Dear Customer, premium of Rs 8,400 for your health policy 11223344 is due on 14-Mar-27. Renew on time to keep your cover active. -Star Health",
+   "label": "premium_due"
+  },
+  {
+   "id": 118,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-29T19:39:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 252.00 on date 29Jan27 trf to UBER INDIA Refno 503403353785. Avl Bal Rs.1,822.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 119,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-30T14:43:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 482.00 on date 30Jan27 trf to DMART HYDERABAD Refno 503403432827. Avl Bal Rs.1,340.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 120,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-01-31T09:56:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 914.00 on date 31Jan27 trf to DMART HYDERABAD Refno 503403457108. Avl Bal Rs.426.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 121,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2027-02-01T09:30:00+05:30",
+   "body": "ICICI Bank Credit Card XX9012 statement: Total due INR 9,850.00, Min due INR 500.00, Due date 20-Feb-27.",
+   "label": "card_statement"
+  },
+  {
+   "id": 122,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2027-02-01T10:30:00+05:30",
+   "body": "Your A/c XX5678 credited by Rs.42,000.00 on 01Feb27 transfer from ACME SOFTWARE PVT LTD SALARY FEB. Avl Bal Rs.42,426.00 -SBI",
+   "label": "credit"
+  },
+  {
+   "id": 123,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-02-01T14:02:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 138.00 on date 01Feb27 trf to RAPIDO Refno 503403524062. Avl Bal Rs.42,288.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 124,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-02-01T21:02:00+05:30",
+   "body": "UPI AutoPay mandate created for YT PREMIUM, max Rs.149.00, monthly, from A/C X5678. To revoke, open your UPI app. -SBI",
+   "label": "mandate"
+  },
+  {
+   "id": 125,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-02-01T21:03:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 2.00 on date 01Feb27 trf to YT PREMIUM Refno 503403611608. Avl Bal Rs.42,286.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 126,
+   "sender": "JD-SBIINB-S",
+   "receivedAt": "2027-02-02T06:05:00+05:30",
+   "body": "Rs.1,850.00 debited from A/c XX5678 on 02Feb27 for NACH-DR-FASTCREDIT. Avl Bal Rs.40,436.00 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 127,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-02-02T08:40:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 12000.00 on date 02Feb27 trf to LAKSHMI K Refno 503403635679. Avl Bal Rs.28,436.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 128,
+   "sender": "AD-ICICIT-S",
+   "receivedAt": "2027-02-02T18:40:00+05:30",
+   "body": "ICICI Bank Acct XX1234 debited for Rs 460.00 on 02-Feb-27; DMART HYDERABAD credited. UPI:503399812211. Avl Bal Rs 1,600.00. Call 18002662 for dispute.",
+   "label": "debit"
+  },
+  {
+   "id": 129,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-02-02T20:01:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 882.00 on date 02Feb27 trf to DMART HYDERABAD Refno 503403641536. Avl Bal Rs.27,554.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  },
+  {
+   "id": 130,
+   "sender": "AX-ICICIO-T",
+   "receivedAt": "2027-02-02T23:09:00+05:30",
+   "body": "482913 is the OTP for your transaction of INR 2,999.00 at CCAVENUE*PLAYMAX on card XX9012. Do not share it with anyone. -ICICI Bank",
+   "label": "otp"
+  },
+  {
+   "id": 131,
+   "sender": "AX-ICICIC-T",
+   "receivedAt": "2027-02-02T23:10:00+05:30",
+   "body": "INR 2,999.00 spent using ICICI Bank Card XX9012 on 02-Feb-27 on CCAVENUE*PLAYMAX. Avl Limit: INR 57,401.00. If not you, call 18002662.",
+   "label": "card_spend"
+  },
+  {
+   "id": 132,
+   "sender": "VM-SBIUPI-S",
+   "receivedAt": "2027-02-03T09:14:00+05:30",
+   "body": "Dear UPI user A/C X5678 debited by 186.00 on date 03Feb27 trf to SWIGGY Refno 503403656926. Avl Bal Rs.27,368.00. If not u? call 1800111109 -SBI",
+   "label": "debit"
+  }
+ ]
+}

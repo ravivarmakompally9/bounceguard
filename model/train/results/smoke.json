@@ -1,0 +1,386 @@
+{
+ "label": "smoke",
+ "model": "functiongemma-270m-it",
+ "seconds": 4.7,
+ "overall": {
+  "n": 16,
+  "function": 0.0,
+  "amount": 11.1,
+  "exact": 0.0
+ },
+ "by_lang": {
+  "en": {
+   "n": 2,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "hg": {
+   "n": 2,
+   "function": 0.0,
+   "amount": 100.0,
+   "exact": 0.0
+  },
+  "hi": {
+   "n": 3,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  },
+  "sms": {
+   "n": 5,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  },
+  "te": {
+   "n": 2,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  },
+  "tg": {
+   "n": 2,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  }
+ },
+ "by_func": {
+  "add_reminder": {
+   "n": 1,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "check_bill": {
+   "n": 1,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "check_spend": {
+   "n": 2,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  },
+  "coach": {
+   "n": 2,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "list_bills": {
+   "n": 2,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "log_cash": {
+   "n": 2,
+   "function": 0.0,
+   "amount": 50.0,
+   "exact": 0.0
+  },
+  "record_transaction": {
+   "n": 5,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  },
+  "salary_plan": {
+   "n": 1,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  }
+ },
+ "predictions": [
+  {
+   "func": "list_bills",
+   "lang": "en",
+   "kind": "voice",
+   "query": "show all my EMIs",
+   "call": {
+    "name": "list_bills",
+    "arguments": {
+     "type": "emi"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:30,dependants:5,health_ins:true,invests:true,job:<escape>homemaker<escape>,language:<escape>hi<escape>,term_ins:true,tone:<escape>gentle<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 30,
+     "dependants": 5,
+     "health_ins": true,
+     "invests": true,
+     "job": "homemaker",
+     "language": "hi",
+     "term_ins": true,
+     "tone": "gentle"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "voice",
+   "query": "ఫోన్ EMI కి సరిపడా డబ్బు ఉందా?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "I cannot assist with this request. My current capabilities are limited to assisting with financial management tasks such as saving, budgeting, and managing finances. I cannot provide financial advice or recommendations regarding EMI or other financial products.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "salary_plan",
+   "lang": "en",
+   "kind": "voice",
+   "query": "how is my salary split?",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "show"
+    }
+   },
+   "raw": "I cannot assist with calculating salary splits. My current tools are designed for managing financial transactions like savings, bill payments, and checking bank statements. I cannot provide personalized financial advice or insights into salary distribution patterns.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "add_reminder",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "repu Netflix cancel cheyyamani gurthu cheyyi",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "tomorrow",
+     "text": "cancel Netflix"
+    }
+   },
+   "raw": "I apologize, but I cannot assist with canceling Netflix subscriptions. My current tools are designed for managing financial transactions and savings goals, and I cannot access or manage user account information for canceling subscriptions.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "axis_debit",
+   "query": "INR 27,500.00 debited from A/c no. XX7362 on 07-10-2026 at BLINKIT. Avl Bal INR 24,055.19. -Axis Bank",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7362",
+     "type": "debit",
+     "amount": 27500,
+     "merchant": "BLINKIT",
+     "balance": 24055.19,
+     "date": "2026-10-07"
+    }
+   },
+   "raw": "I apologize, but I cannot assist with debits or refunds. My current tools are designed for managing finances, such as saving, budgeting, checking bills, and listing transactions. I cannot access or process financial or transaction-related inquiries.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "क्या 8000 का तोहफ़ा लेना ठीक रहेगा?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   },
+   "raw": "I cannot assist with this request. My current capabilities are limited to assisting with financial management through tools like setting budgets, tracking expenses, and managing savings goals. I cannot provide financial advice or recommendations.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "hdfc_sent",
+   "query": "Sent Rs.17,500.00 From HDFC Bank A/C *3618 To APOLLO PHARMACY On 06/03/26 Ref 826867457009 Not You? Call 18002586161",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x3618",
+     "type": "debit",
+     "amount": 17500,
+     "merchant": "APOLLO PHARMACY",
+     "date": "2026-03-06"
+    }
+   },
+   "raw": "<start_function_call>call:coach{kind:<escape>goal_behind<escape>,tone:<escape>gentle<escape>}<end_function_call><start_function_call>call:clarify{options:[<escape>Up to 3 function names<escape>]}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "tone": "gentle"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "canara_debit",
+   "query": "Your a/c XX5882 is debited for Rs.478.33 on 17-08-2027 by BAJAJ FIN. Available balance Rs.58,234.60 - Canara Bank",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x5882",
+     "type": "debit",
+     "amount": 478.33,
+     "merchant": "BAJAJ FIN",
+     "balance": 58234.6,
+     "date": "2027-08-17"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>a/c XX5882:debited<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "a/c XX5882:debited"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "नई बाइक गोल में पीछे हूँ, मोटिवेट करो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "bike"
+    }
+   },
+   "raw": "I am sorry, but I cannot assist with recommending new bike rides. My current capabilities are focused on managing financial and personal affairs such as saving, budgeting, and checking bill status. I cannot browse or recommend new bike rides.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "sbi_upi",
+   "query": "Dear UPI user A/C X3509 debited by 6000.00 on date 26Sep26 trf to BLINKIT Refno 548329919369. Avl Bal Rs.72,672.31. If not u? call 1800111109 -SBI",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x3509",
+     "type": "debit",
+     "amount": 6000,
+     "merchant": "BLINKIT",
+     "balance": 72672.31,
+     "date": "2026-09-26"
+    }
+   },
+   "raw": "I apologize, but I cannot assist with contacting or resolving account issues like debitting an account. My current tools are designed for managing financial transactions, such as saving, checking bills, setting goals, and monitoring cash flows. I cannot connect with financial services or access sensitive account information like debitting an account.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "axis_debit",
+   "query": "INR 427.00 debited from A/c no. XX3743 on 07-06-2026 at BILLDESK*SPTFY. Avl Bal INR 6,918.79. -Axis Bank",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x3743",
+     "type": "debit",
+     "amount": 427,
+     "merchant": "BILLDESK*SPTFY",
+     "balance": 6918.79,
+     "date": "2026-06-07"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>427.00<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "427.00"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "rs.1,00,000 pedithe problem avtunda?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 100000
+    }
+   },
+   "raw": "I apologize, but I cannot assist with diagnosing or recommending solutions to software issues like \"rs.1, 00,000 pedithe problem.\" My current capabilities are limited to assisting with financial and personal operations using the provided tools. I cannot provide expert advice or technical assistance on software-related problems.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "coach",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "nayi bike goal mein peeche hoon, motivate karo",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "bike"
+    }
+   },
+   "raw": "I cannot assist with motivating someone to achieve a goal. My current capabilities are focused on managing financial and personal affairs like saving, budgeting, and checking bills. I cannot provide motivational advice or support.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "list_bills",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "आने वाले पेमेंट बताओ",
+   "call": {
+    "name": "list_bills",
+    "arguments": {}
+   },
+   "raw": "I can help with that. What amount of rupees would you like to deposit?<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "voice",
+   "query": "క్యాష్ లో మందులు కి ₹60 రూపాయలు",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 60,
+     "category": "health"
+    }
+   },
+   "raw": "I apologize, but I cannot assist with curating or recommending specific financial or legal advice. My current capabilities are limited to assisting with financial management tasks such as saving, managing budgets, and tracking transactions. I cannot provide legal or financial advice.<end_of_turn>",
+   "pred": null
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "voice",
+   "query": "cash se chai ke liye 250 rupaye",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 250,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:250,when:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 250,
+     "when": "tomorrow"
+    }
+   }
+  }
+ ]
+}

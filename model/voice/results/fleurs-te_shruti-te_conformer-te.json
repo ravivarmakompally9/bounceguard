@@ -1,0 +1,12 @@
+{
+ "shruti-te": {
+  "WER": 35.6,
+  "CER": 16.3,
+  "RTF": 0.05
+ },
+ "conformer-te": {
+  "WER": 26.4,
+  "CER": 8.1,
+  "RTF": 0.04
+ }
+}

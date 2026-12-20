@@ -1,0 +1,387 @@
+[
+{
+"wav": "testsets/en_say/000_Aman.wav",
+"text": "show all my EMIs",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/001_Rishi.wav",
+"text": "how is my salary split?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/002_Tara.wav",
+"text": "Start a goal for new phone",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/003_Aman.wav",
+"text": "what happens if salary is delayed by 10 days",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/004_Rishi.wav",
+"text": "Tell me more about Spotify",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/005_Tara.wav",
+"text": "Is a 80K headphones affordable for me",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/006_Aman.wav",
+"text": "what happens if salary is delayed by 3 days",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/007_Rishi.wav",
+"text": "I drive for Swiggy, I'm 42",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/008_Tara.wav",
+"text": "give me a pep talk for salary day",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/009_Aman.wav",
+"text": "I gave 300 rupees cash for bus ticket",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/010_Rishi.wav",
+"text": "Is my credit card bill covered?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/011_Tara.wav",
+"text": "Is my investments good enough",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/012_Aman.wav",
+"text": "Tell me more about my health score",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/013_Rishi.wav",
+"text": "is a \u20b97,000 phone affordable for me?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/014_Tara.wav",
+"text": "new phone savings status",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/015_Aman.wav",
+"text": "how much money do i have free",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/016_Rishi.wav",
+"text": "my home loan EMI got returned, help",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/017_Tara.wav",
+"text": "I gave rs.450 cash for haircut",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/018_Aman.wav",
+"text": "Is a \u20b980,000 cycle affordable for me?",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/019_Rishi.wav",
+"text": "Give me a pep talk for salary day",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/020_Tara.wav",
+"text": "my credit card bill got returned, help",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/021_Aman.wav",
+"text": "Start a goal for Goa",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/022_Rishi.wav",
+"text": "goa savings status",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/023_Tara.wav",
+"text": "I drive for Swiggy, I'm 34",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/024_Aman.wav",
+"text": "I drive for Swiggy, I'm 39",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/025_Rishi.wav",
+"text": "Goa trip savings status",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/026_Tara.wav",
+"text": "is my sip covered?",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/027_Aman.wav",
+"text": "i gave rs.150 cash for milk",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/028_Rishi.wav",
+"text": "new bike savings status",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/029_Tara.wav",
+"text": "i gave 200 cash for tea",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/030_Aman.wav",
+"text": "Set a reminder for rent on salary day",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/031_Rishi.wav",
+"text": "Is my home loan EMI covered?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/032_Tara.wav",
+"text": "is a 7000 rupees mixer affordable for me",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/033_Aman.wav",
+"text": "I gave \u20b9250 cash for doctor",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/034_Rishi.wav",
+"text": "Is my buffer good enough?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/035_Tara.wav",
+"text": "Start a goal for laptop",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/036_Aman.wav",
+"text": "how much money do I have free",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/037_Rishi.wav",
+"text": "start a goal for new phone",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/038_Tara.wav",
+"text": "Is a 6k cycle affordable for me?",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/039_Aman.wav",
+"text": "my rent got returned, help",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/040_Rishi.wav",
+"text": "tell me more about spotify",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/041_Tara.wav",
+"text": "Start a goal for emergency fund",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/042_Aman.wav",
+"text": "Is my all my bills covered?",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/043_Rishi.wav",
+"text": "what happens if salary is delayed by 5 days",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/044_Tara.wav",
+"text": "How is my salary split?",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/045_Aman.wav",
+"text": "Start a goal for new bike",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/046_Rishi.wav",
+"text": "is my savings good enough?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/047_Tara.wav",
+"text": "is my sip covered",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/048_Aman.wav",
+"text": "I drive for Swiggy, I'm 35",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/049_Rishi.wav",
+"text": "what happens if salary is delayed by 2 days",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/050_Tara.wav",
+"text": "i gave \u20b9450 cash for bus ticket",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/051_Aman.wav",
+"text": "Is my insurance good enough?",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/052_Rishi.wav",
+"text": "my Netflix got returned, help",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/053_Tara.wav",
+"text": "Is a 80K cycle affordable for me?",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/054_Aman.wav",
+"text": "wedding savings status",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/055_Rishi.wav",
+"text": "i gave \u20b9750 cash for shirt",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/056_Tara.wav",
+"text": "How is my salary split",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/057_Aman.wav",
+"text": "hmm what about that",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/058_Rishi.wav",
+"text": "how is my salary split",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/059_Tara.wav",
+"text": "is a 60000 laptop affordable for me?",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/060_Aman.wav",
+"text": "Tell me more about bike EMI",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/061_Rishi.wav",
+"text": "show all my emis",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/062_Tara.wav",
+"text": "what happens if salary is delayed by 4 days",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/063_Aman.wav",
+"text": "tell me more about bike emi",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/064_Rishi.wav",
+"text": "Is my car EMI covered?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/065_Tara.wav",
+"text": "set a reminder for rent on salary day",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/066_Aman.wav",
+"text": "what happens if salary is delayed by 7 days",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/067_Rishi.wav",
+"text": "Hey, can I spend fifteen thousand for my bike EMI?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/068_Tara.wav",
+"text": "Can I spend 15,000 on a phone today?",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/069_Aman.wav",
+"text": "Is my bike EMI safe this month?",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/070_Rishi.wav",
+"text": "How much money is left till salary?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/071_Tara.wav",
+"text": "Will my Netflix payment bounce?",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/072_Aman.wav",
+"text": "How is my Goa trip goal going?",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/073_Rishi.wav",
+"text": "Can I buy a laptop for 45,000 rupees?",
+"voice": "Rishi"
+},
+{
+"wav": "testsets/en_say/074_Tara.wav",
+"text": "What is my money health?",
+"voice": "Tara"
+},
+{
+"wav": "testsets/en_say/075_Aman.wav",
+"text": "Remind me tomorrow to pay rent",
+"voice": "Aman"
+},
+{
+"wav": "testsets/en_say/076_Rishi.wav",
+"text": "I paid 500 cash for groceries",
+"voice": "Rishi"
+}
+]

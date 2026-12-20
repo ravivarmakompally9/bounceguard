@@ -1,0 +1,146 @@
+{
+ "label": "litert-smoke",
+ "bos": false,
+ "seconds": 1.4,
+ "overall": {
+  "n": 5,
+  "function": 80.0,
+  "amount": 100.0,
+  "exact": 80.0
+ },
+ "by_lang": {
+  "en": {
+   "n": 2,
+   "function": 100.0,
+   "amount": null,
+   "exact": 100.0
+  },
+  "sms": {
+   "n": 1,
+   "function": 100.0,
+   "amount": 100.0,
+   "exact": 100.0
+  },
+  "te": {
+   "n": 1,
+   "function": 100.0,
+   "amount": null,
+   "exact": 100.0
+  },
+  "tg": {
+   "n": 1,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  }
+ },
+ "predictions": [
+  {
+   "func": "list_bills",
+   "lang": "en",
+   "kind": "voice",
+   "query": "show all my EMIs",
+   "call": {
+    "name": "list_bills",
+    "arguments": {
+     "type": "emi"
+    }
+   },
+   "raw": "<start_function_call>call:list_bills{type:<escape>emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {
+     "type": "emi"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "voice",
+   "query": "ఫోన్ EMI కి సరిపడా డబ్బు ఉందా?",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>phone emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "en",
+   "kind": "voice",
+   "query": "how is my salary split?",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "show"
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>show<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "show"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "tg",
+   "kind": "voice",
+   "query": "repu Netflix cancel cheyyamani gurthu cheyyi",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "tomorrow",
+     "text": "cancel Netflix"
+    }
+   },
+   "raw": "<start_function_call>call:list_bills{period:<escape>month<escape>,type:<escape>subscription<escape>}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {
+     "period": "month",
+     "type": "subscription"
+    }
+   }
+  },
+  {
+   "func": "record_transaction",
+   "lang": "sms",
+   "kind": "axis_debit",
+   "query": "INR 27,500.00 debited from A/c no. XX7362 on 07-10-2026 at BLINKIT. Avl Bal INR 24,055.19. -Axis Bank",
+   "call": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7362",
+     "type": "debit",
+     "amount": 27500,
+     "merchant": "BLINKIT",
+     "balance": 24055.19,
+     "date": "2026-10-07"
+    }
+   },
+   "raw": "<start_function_call>call:record_transaction{account:<escape>x7362<escape>,amount:27500,balance:24055.19,date:<escape>2026-10-07<escape>,merchant:<escape>BLINKIT<escape>,type:<escape>debit<escape>",
+   "pred": {
+    "name": "record_transaction",
+    "arguments": {
+     "account": "x7362",
+     "amount": 27500,
+     "balance": 24055.19,
+     "date": "2026-10-07",
+     "merchant": "BLINKIT",
+     "type": "debit"
+    }
+   }
+  }
+ ]
+}

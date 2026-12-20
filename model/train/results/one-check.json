@@ -1,0 +1,86 @@
+{
+ "label": "one-check",
+ "bos": true,
+ "seconds": 1.1,
+ "overall": {
+  "n": 3,
+  "function": 66.7,
+  "amount": 100.0,
+  "exact": 66.7
+ },
+ "by_lang": {
+  "en": {
+   "n": 2,
+   "function": 100.0,
+   "amount": 100.0,
+   "exact": 100.0
+  },
+  "hi": {
+   "n": 1,
+   "function": 0.0,
+   "amount": 100.0,
+   "exact": 0.0
+  }
+ },
+ "predictions": [
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "hey can I spend 15000 for my bike am",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 15000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:15000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 15000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "en",
+   "kind": "voice",
+   "query": "Hey, can I spend 15000 for my bike EMI?",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 15000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:15000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 15000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "voice",
+   "query": "ही कन ई स्पेंड अ 15000 फॉर मी बाक ी",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 15000
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:15000,pot:<escape>savings<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 15000,
+     "pot": "savings"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+Loading weights:   0%|          | 0/236 [00:00<?, ?it/s]Loading weights: 100%|██████████| 236/236 [00:00<00:00, 13768.27it/s]
+{
+ "label": "base",
+ "model": "functiongemma-270m-it",
+ "seconds": 89.5,
+ "overall": {
+  "n": 363,
+  "function": 2.5,
+  "amount": 5.1,
+  "exact": 0.8
+ },
+ "by_lang": {
+  "en": {
+   "n": 67,
+   "function": 6.0,
+   "amount": 0.0,
+   "exact": 3.0
+  },
+  "hg": {
+   "n": 52,
+   "function": 0.0,
+   "amount": 31.6,
+   "exact": 0.0
+  },
+  "hi": {
+   "n": 53,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  },
+  "sms": {
+   "n": 86,
+   "function": 4.7,
+   "amount": 1.2,
+   "exact": 0.0
+  },
+  "te": {
+   "n": 53,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  },
+  "tg": {
+   "n": 52,
+   "function": 1.9,
+   "amount": 10.5,
+   "exact": 1.9
+  }
+ },
+ "by_func": {
+  "add_goal": {
+   "n": 6,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "add_reminder": {
+   "n": 8,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "bounce_status": {
+   "n": 12,
+   "function": 8.3,
+   "amount": null,
+   "exact": 8.3
+  },
+  "check_bill": {
+   "n": 30,
+   "function": 3.3,
+   "amount": null,
+   "exact": 0.0
+  },
+  "check_spend": {
+   "n": 35,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  },
+  "clarify": {
+   "n": 1,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "coach": {
+   "n": 18,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "explain": {
+   "n": 25,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "free_to_spend": {
+   "n": 10,
+   "function": 20.0,
+   "amount": null,
+   "exact": 20.0
+  },
+  "goal_status": {
+   "n": 25,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "health_status": {
+   "n": 20,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "list_bills": {
+   "n": 6,
+   "function": 16.7,
+   "amount": null,
+   "exact": 0.0
+  },
+  "log_cash": {
+   "n": 35,
+   "function": 0.0,
+   "amount": 22.9,
+   "exact": 0.0
+  },
+  "record_transaction": {
+   "n": 86,
+   "function": 4.7,
+   "amount": 1.2,
+   "exact": 0.0
+  },
+  "salary_plan": {
+   "n": 24,
+   "function": 0.0,
+   "amount": 0.0,
+   "exact": 0.0
+  },
+  "set_profile": {
+   "n": 16,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  },
+  "what_if": {
+   "n": 6,
+   "function": 0.0,
+   "amount": null,
+   "exact": 0.0
+  }
+ }
+}

@@ -1,0 +1,962 @@
+[
+{
+"wav": "testsets/en_say_train/000_Aman.wav",
+"text": "Is my investments at a safe level"
+},
+{
+"wav": "testsets/en_say_train/001_Rishi.wav",
+"text": "list my subscriptions"
+},
+{
+"wav": "testsets/en_say_train/002_Tara.wav",
+"text": "note rs.40 paid in cash for lunch"
+},
+{
+"wav": "testsets/en_say_train/003_Aman.wav",
+"text": "Log five hundred cash for lunch"
+},
+{
+"wav": "testsets/en_say_train/004_Rishi.wav",
+"text": "set aside \u20b94,500 for savings this salary"
+},
+{
+"wav": "testsets/en_say_train/005_Tara.wav",
+"text": "my budget for today?"
+},
+{
+"wav": "testsets/en_say_train/006_Aman.wav",
+"text": "Which payments are coming up?"
+},
+{
+"wav": "testsets/en_say_train/007_Rishi.wav",
+"text": "How much is in my wedding fund?"
+},
+{
+"wav": "testsets/en_say_train/008_Tara.wav",
+"text": "how healthy am i financially"
+},
+{
+"wav": "testsets/en_say_train/009_Aman.wav",
+"text": "What's left to save for new phone"
+},
+{
+"wav": "testsets/en_say_train/010_Rishi.wav",
+"text": "can i afford rs.1,00,000 after my salary comes"
+},
+{
+"wav": "testsets/en_say_train/011_Tara.wav",
+"text": "do i have money for the rent this month"
+},
+{
+"wav": "testsets/en_say_train/012_Aman.wav",
+"text": "Will my phone EMI go through?"
+},
+{
+"wav": "testsets/en_say_train/013_Rishi.wav",
+"text": "1 people depend on me"
+},
+{
+"wav": "testsets/en_say_train/014_Tara.wav",
+"text": "Should I spend 3000 rupees on a mixer?"
+},
+{
+"wav": "testsets/en_say_train/015_Aman.wav",
+"text": "explain my savings"
+},
+{
+"wav": "testsets/en_say_train/016_Rishi.wav",
+"text": "why is netflix so high?"
+},
+{
+"wav": "testsets/en_say_train/017_Tara.wav",
+"text": "How is my emergency fund goal going?"
+},
+{
+"wav": "testsets/en_say_train/018_Aman.wav",
+"text": "i want to save 25 thousand for new bike by october"
+},
+{
+"wav": "testsets/en_say_train/019_Rishi.wav",
+"text": "Log \u20b980 cash for snacks"
+},
+{
+"wav": "testsets/en_say_train/020_Tara.wav",
+"text": "What do I have to pay this month?"
+},
+{
+"wav": "testsets/en_say_train/021_Aman.wav",
+"text": "emergency fund goal progress?"
+},
+{
+"wav": "testsets/en_say_train/022_Rishi.wav",
+"text": "be funny with me"
+},
+{
+"wav": "testsets/en_say_train/023_Tara.wav",
+"text": "I'm 45"
+},
+{
+"wav": "testsets/en_say_train/024_Aman.wav",
+"text": "i'm 38"
+},
+{
+"wav": "testsets/en_say_train/025_Rishi.wav",
+"text": "Am I on track for wedding?"
+},
+{
+"wav": "testsets/en_say_train/026_Tara.wav",
+"text": "Remind me every week to check my spending"
+},
+{
+"wav": "testsets/en_say_train/027_Aman.wav",
+"text": "how much can i spend per day?"
+},
+{
+"wav": "testsets/en_say_train/028_Rishi.wav",
+"text": "What if my salary is 7 days late"
+},
+{
+"wav": "testsets/en_say_train/029_Tara.wav",
+"text": "Make the spending pot Rs 7500"
+},
+{
+"wav": "testsets/en_say_train/030_Aman.wav",
+"text": "be strict with me"
+},
+{
+"wav": "testsets/en_say_train/031_Rishi.wav",
+"text": "What does a bounce cost me?"
+},
+{
+"wav": "testsets/en_say_train/032_Tara.wav",
+"text": "Save 7000 for a laptop"
+},
+{
+"wav": "testsets/en_say_train/033_Aman.wav",
+"text": "new phone progress please"
+},
+{
+"wav": "testsets/en_say_train/034_Rishi.wav",
+"text": "What does Netflix mean for me?"
+},
+{
+"wav": "testsets/en_say_train/035_Tara.wav",
+"text": "what's my free money till salary"
+},
+{
+"wav": "testsets/en_say_train/036_Aman.wav",
+"text": "change my goals pot to 2.5k"
+},
+{
+"wav": "testsets/en_say_train/037_Rishi.wav",
+"text": "Change my goals pot to 15K"
+},
+{
+"wav": "testsets/en_say_train/038_Tara.wav",
+"text": "i'm falling behind on wedding, motivate me"
+},
+{
+"wav": "testsets/en_say_train/039_Aman.wav",
+"text": "can i afford 7 thousand now"
+},
+{
+"wav": "testsets/en_say_train/040_Rishi.wav",
+"text": "What's my money health score"
+},
+{
+"wav": "testsets/en_say_train/041_Tara.wav",
+"text": "What is my health score?"
+},
+{
+"wav": "testsets/en_say_train/042_Aman.wav",
+"text": "What did the bounce charge come to?"
+},
+{
+"wav": "testsets/en_say_train/043_Rishi.wav",
+"text": "can the phone emi be paid without trouble?"
+},
+{
+"wav": "testsets/en_say_train/044_Tara.wav",
+"text": "new goal: goa trip, rs.1,800, by august"
+},
+{
+"wav": "testsets/en_say_train/045_Aman.wav",
+"text": "set aside rs 8000 for savings this salary"
+},
+{
+"wav": "testsets/en_say_train/046_Rishi.wav",
+"text": "What if I get a surprise bill of Rs 1200?"
+},
+{
+"wav": "testsets/en_say_train/047_Tara.wav",
+"text": "i want to save rs.1,200 for wedding by december"
+},
+{
+"wav": "testsets/en_say_train/048_Aman.wav",
+"text": "goa trip goal progress?"
+},
+{
+"wav": "testsets/en_say_train/049_Rishi.wav",
+"text": "What's behind bike EMI?"
+},
+{
+"wav": "testsets/en_say_train/050_Tara.wav",
+"text": "Where does my salary go"
+},
+{
+"wav": "testsets/en_say_train/051_Aman.wav",
+"text": "what do i have to pay this month"
+},
+{
+"wav": "testsets/en_say_train/052_Rishi.wav",
+"text": "do i have 30k to spare for a tv?"
+},
+{
+"wav": "testsets/en_say_train/053_Tara.wav",
+"text": "I am 22, I work in IT in Warangal"
+},
+{
+"wav": "testsets/en_say_train/054_Aman.wav",
+"text": "Is there enough for my car EMI?"
+},
+{
+"wav": "testsets/en_say_train/055_Rishi.wav",
+"text": "40 years old"
+},
+{
+"wav": "testsets/en_say_train/056_Tara.wav",
+"text": "What does Spotify mean for me?"
+},
+{
+"wav": "testsets/en_say_train/057_Aman.wav",
+"text": "show this week's payments"
+},
+{
+"wav": "testsets/en_say_train/058_Rishi.wav",
+"text": "why is this sms charge so high?"
+},
+{
+"wav": "testsets/en_say_train/059_Tara.wav",
+"text": "check my car EMI"
+},
+{
+"wav": "testsets/en_say_train/060_Aman.wav",
+"text": "How much have I saved for laptop?"
+},
+{
+"wav": "testsets/en_say_train/061_Rishi.wav",
+"text": "Should I spend Rs 1200 on a TV?"
+},
+{
+"wav": "testsets/en_say_train/062_Tara.wav",
+"text": "note Rs 900 paid in cash for medicine"
+},
+{
+"wav": "testsets/en_say_train/063_Aman.wav",
+"text": "Will the Netflix bounce"
+},
+{
+"wav": "testsets/en_say_train/064_Rishi.wav",
+"text": "push me, i'm behind on my wedding goal"
+},
+{
+"wav": "testsets/en_say_train/065_Tara.wav",
+"text": "check my car emi"
+},
+{
+"wav": "testsets/en_say_train/066_Aman.wav",
+"text": "i want a watch worth 3500 rupees, is that fine"
+},
+{
+"wav": "testsets/en_say_train/067_Rishi.wav",
+"text": "new phone savings update"
+},
+{
+"wav": "testsets/en_say_train/068_Tara.wav",
+"text": "will my card bill go through?"
+},
+{
+"wav": "testsets/en_say_train/069_Aman.wav",
+"text": "rate my bill payments"
+},
+{
+"wav": "testsets/en_say_train/070_Rishi.wav",
+"text": "why did my rent get rejected?"
+},
+{
+"wav": "testsets/en_say_train/071_Tara.wav",
+"text": "Save 12000 for a Goa trip"
+},
+{
+"wav": "testsets/en_say_train/072_Aman.wav",
+"text": "why is my health score so high?"
+},
+{
+"wav": "testsets/en_say_train/073_Rishi.wav",
+"text": "goa savings update"
+},
+{
+"wav": "testsets/en_say_train/074_Tara.wav",
+"text": "What happened to my card bill payment"
+},
+{
+"wav": "testsets/en_say_train/075_Aman.wav",
+"text": "what's my spending limit till payday"
+},
+{
+"wav": "testsets/en_say_train/076_Rishi.wav",
+"text": "new bike goal progress?"
+},
+{
+"wav": "testsets/en_say_train/077_Tara.wav",
+"text": "help me understand this sms charge"
+},
+{
+"wav": "testsets/en_say_train/078_Aman.wav",
+"text": "enough balance for home loan EMI?"
+},
+{
+"wav": "testsets/en_say_train/079_Rishi.wav",
+"text": "What if I get a surprise bill of \u20b918,000?"
+},
+{
+"wav": "testsets/en_say_train/080_Tara.wav",
+"text": "What do I have to pay this month"
+},
+{
+"wav": "testsets/en_say_train/081_Aman.wav",
+"text": "Be funny with me"
+},
+{
+"wav": "testsets/en_say_train/082_Rishi.wav",
+"text": "how far am i from my goa trip target?"
+},
+{
+"wav": "testsets/en_say_train/083_Tara.wav",
+"text": "can i afford 1200 right now"
+},
+{
+"wav": "testsets/en_say_train/084_Aman.wav",
+"text": "what if my salary is 5 days late?"
+},
+{
+"wav": "testsets/en_say_train/085_Rishi.wav",
+"text": "Why did free to spend go up"
+},
+{
+"wav": "testsets/en_say_train/086_Tara.wav",
+"text": "Do I have money for the car EMI this month"
+},
+{
+"wav": "testsets/en_say_train/087_Aman.wav",
+"text": "new bike savings update"
+},
+{
+"wav": "testsets/en_say_train/088_Rishi.wav",
+"text": "The EMI bounced, what should I do?"
+},
+{
+"wav": "testsets/en_say_train/089_Tara.wav",
+"text": "Am I okay for the all my bills"
+},
+{
+"wav": "testsets/en_say_train/090_Aman.wav",
+"text": "can i buy a 30k cycle?"
+},
+{
+"wav": "testsets/en_say_train/091_Rishi.wav",
+"text": "note Rs 120 paid in cash for milk"
+},
+{
+"wav": "testsets/en_say_train/092_Tara.wav",
+"text": "Tell me where my new phone savings stand"
+},
+{
+"wav": "testsets/en_say_train/093_Aman.wav",
+"text": "emergency fund progress please"
+},
+{
+"wav": "testsets/en_say_train/094_Rishi.wav",
+"text": "Can I buy a 80k TV"
+},
+{
+"wav": "testsets/en_say_train/095_Tara.wav",
+"text": "Which meter is red for me?"
+},
+{
+"wav": "testsets/en_say_train/096_Aman.wav",
+"text": "Save Rs 12000 for a new phone"
+},
+{
+"wav": "testsets/en_say_train/097_Rishi.wav",
+"text": "What if salary comes 5 days late"
+},
+{
+"wav": "testsets/en_say_train/098_Tara.wav",
+"text": "Roast me for my Swiggy spending"
+},
+{
+"wav": "testsets/en_say_train/099_Aman.wav",
+"text": "Remind me on salary day to move 4500 rupees to Kotak"
+},
+{
+"wav": "testsets/en_say_train/100_Rishi.wav",
+"text": "Is it okay to buy a mixer for 1 lakh after salary?"
+},
+{
+"wav": "testsets/en_say_train/101_Tara.wav",
+"text": "Talk me through this SMS charge"
+},
+{
+"wav": "testsets/en_say_train/102_Aman.wav",
+"text": "Rate my savings rate"
+},
+{
+"wav": "testsets/en_say_train/103_Rishi.wav",
+"text": "How is my investments?"
+},
+{
+"wav": "testsets/en_say_train/104_Tara.wav",
+"text": "Be strict with me"
+},
+{
+"wav": "testsets/en_say_train/105_Aman.wav",
+"text": "how much money is free right now"
+},
+{
+"wav": "testsets/en_say_train/106_Rishi.wav",
+"text": "I'm 35"
+},
+{
+"wav": "testsets/en_say_train/107_Tara.wav",
+"text": "New goal: new phone, 45k, by August"
+},
+{
+"wav": "testsets/en_say_train/108_Aman.wav",
+"text": "what if i spend 1 thousand on something big"
+},
+{
+"wav": "testsets/en_say_train/109_Rishi.wav",
+"text": "Am I doing okay with money"
+},
+{
+"wav": "testsets/en_say_train/110_Tara.wav",
+"text": "what does a bounce cost me"
+},
+{
+"wav": "testsets/en_say_train/111_Aman.wav",
+"text": "Put rs.7,500 in savings from salary"
+},
+{
+"wav": "testsets/en_say_train/112_Rishi.wav",
+"text": "should i spend rs 12000 on a headphones"
+},
+{
+"wav": "testsets/en_say_train/113_Tara.wav",
+"text": "snacks \u20b9900 cash"
+},
+{
+"wav": "testsets/en_say_train/114_Aman.wav",
+"text": "cash 750 lunch"
+},
+{
+"wav": "testsets/en_say_train/115_Rishi.wav",
+"text": "I want a cycle worth 3000 rupees, is that fine?"
+},
+{
+"wav": "testsets/en_say_train/116_Tara.wav",
+"text": "I want to save 8k for new phone by March"
+},
+{
+"wav": "testsets/en_say_train/117_Aman.wav",
+"text": "which payments are coming up"
+},
+{
+"wav": "testsets/en_say_train/118_Rishi.wav",
+"text": "how am i doing on savings rate?"
+},
+{
+"wav": "testsets/en_say_train/119_Tara.wav",
+"text": "I want a phone worth 30000, is that fine?"
+},
+{
+"wav": "testsets/en_say_train/120_Aman.wav",
+"text": "Make the spending pot 4500"
+},
+{
+"wav": "testsets/en_say_train/121_Rishi.wav",
+"text": "Is it okay to buy a gift for 35000 once salary is credited?"
+},
+{
+"wav": "testsets/en_say_train/122_Tara.wav",
+"text": "how much is left to spend"
+},
+{
+"wav": "testsets/en_say_train/123_Aman.wav",
+"text": "How much have I saved for Goa?"
+},
+{
+"wav": "testsets/en_say_train/124_Rishi.wav",
+"text": "what if salary comes 3 days late"
+},
+{
+"wav": "testsets/en_say_train/125_Tara.wav",
+"text": "3 people depend on me"
+},
+{
+"wav": "testsets/en_say_train/126_Aman.wav",
+"text": "Goa progress please"
+},
+{
+"wav": "testsets/en_say_train/127_Rishi.wav",
+"text": "will the phone emi bounce?"
+},
+{
+"wav": "testsets/en_say_train/128_Tara.wav",
+"text": "Make the spending pot 1800 rupees"
+},
+{
+"wav": "testsets/en_say_train/129_Aman.wav",
+"text": "can i spend 50000 right now?"
+},
+{
+"wav": "testsets/en_say_train/130_Rishi.wav",
+"text": "what if my salary is 4 days late"
+},
+{
+"wav": "testsets/en_say_train/131_Tara.wav",
+"text": "Why is my emergency buffer so high?"
+},
+{
+"wav": "testsets/en_say_train/132_Aman.wav",
+"text": "Save 10K for a new phone"
+},
+{
+"wav": "testsets/en_say_train/133_Rishi.wav",
+"text": "List my subscriptions"
+},
+{
+"wav": "testsets/en_say_train/134_Tara.wav",
+"text": "Am I on track for Goa trip?"
+},
+{
+"wav": "testsets/en_say_train/135_Aman.wav",
+"text": "Motivate me, I'm lagging on laptop"
+},
+{
+"wav": "testsets/en_say_train/136_Rishi.wav",
+"text": "Do I have enough savings for my age?"
+},
+{
+"wav": "testsets/en_say_train/137_Tara.wav",
+"text": "Ping me tomorrow to stop Netflix"
+},
+{
+"wav": "testsets/en_say_train/138_Aman.wav",
+"text": "Is there enough for my credit card bill"
+},
+{
+"wav": "testsets/en_say_train/139_Rishi.wav",
+"text": "what if i spend 15000 rupees on something big?"
+},
+{
+"wav": "testsets/en_say_train/140_Tara.wav",
+"text": "i live in pune"
+},
+{
+"wav": "testsets/en_say_train/141_Aman.wav",
+"text": "My EMIs bounced, what now"
+},
+{
+"wav": "testsets/en_say_train/142_Rishi.wav",
+"text": "How healthy am I financially"
+},
+{
+"wav": "testsets/en_say_train/143_Tara.wav",
+"text": "am i okay for the all my emis?"
+},
+{
+"wav": "testsets/en_say_train/144_Aman.wav",
+"text": "I'm 44 years old and self-employed"
+},
+{
+"wav": "testsets/en_say_train/145_Rishi.wav",
+"text": "Goa trip savings update"
+},
+{
+"wav": "testsets/en_say_train/146_Tara.wav",
+"text": "How is my wedding goal going"
+},
+{
+"wav": "testsets/en_say_train/147_Aman.wav",
+"text": "36 years old"
+},
+{
+"wav": "testsets/en_say_train/148_Rishi.wav",
+"text": "Why did my car EMI get rejected"
+},
+{
+"wav": "testsets/en_say_train/149_Tara.wav",
+"text": "How are my goals doing"
+},
+{
+"wav": "testsets/en_say_train/150_Aman.wav",
+"text": "What if salary comes 7 days late"
+},
+{
+"wav": "testsets/en_say_train/151_Rishi.wav",
+"text": "total penalty for the bounced emi"
+},
+{
+"wav": "testsets/en_say_train/152_Tara.wav",
+"text": "Will spending 5000 rupees tomorrow hurt my bills?"
+},
+{
+"wav": "testsets/en_say_train/153_Aman.wav",
+"text": "How is my emergency fund?"
+},
+{
+"wav": "testsets/en_say_train/154_Rishi.wav",
+"text": "enough balance for phone EMI?"
+},
+{
+"wav": "testsets/en_say_train/155_Tara.wav",
+"text": "Is my savings rate in good shape?"
+},
+{
+"wav": "testsets/en_say_train/156_Aman.wav",
+"text": "will spending 1.2 lakh once salary is credited hurt my bills?"
+},
+{
+"wav": "testsets/en_say_train/157_Rishi.wav",
+"text": "How am I doing on rent ratio?"
+},
+{
+"wav": "testsets/en_say_train/158_Tara.wav",
+"text": "Do I have money for the insurance premium this month?"
+},
+{
+"wav": "testsets/en_say_train/159_Aman.wav",
+"text": "Why did my bills get rejected?"
+},
+{
+"wav": "testsets/en_say_train/160_Rishi.wav",
+"text": "remind me every week to check my spending"
+},
+{
+"wav": "testsets/en_say_train/161_Tara.wav",
+"text": "Will spending Rs 1200 right now hurt my bills?"
+},
+{
+"wav": "testsets/en_say_train/162_Aman.wav",
+"text": "i invest every month in a sip"
+},
+{
+"wav": "testsets/en_say_train/163_Rishi.wav",
+"text": "enough balance for bike emi"
+},
+{
+"wav": "testsets/en_say_train/164_Tara.wav",
+"text": "Will spending rs.8,000 tomorrow hurt my bills?"
+},
+{
+"wav": "testsets/en_say_train/165_Aman.wav",
+"text": "How far am I from my Goa target"
+},
+{
+"wav": "testsets/en_say_train/166_Rishi.wav",
+"text": "lock my salary plan"
+},
+{
+"wav": "testsets/en_say_train/167_Tara.wav",
+"text": "I want a jacket worth rs.4,000, is that fine?"
+},
+{
+"wav": "testsets/en_say_train/168_Aman.wav",
+"text": "Praise me, I didn't overspend this week"
+},
+{
+"wav": "testsets/en_say_train/169_Rishi.wav",
+"text": "help me understand bike emi"
+},
+{
+"wav": "testsets/en_say_train/170_Tara.wav",
+"text": "enough balance for car EMI?"
+},
+{
+"wav": "testsets/en_say_train/171_Aman.wav",
+"text": "can the car emi be paid without trouble"
+},
+{
+"wav": "testsets/en_say_train/172_Rishi.wav",
+"text": "will i reach my new bike goal in time?"
+},
+{
+"wav": "testsets/en_say_train/173_Tara.wav",
+"text": "How is my bill payments?"
+},
+{
+"wav": "testsets/en_say_train/174_Aman.wav",
+"text": "I invest every month in a SIP"
+},
+{
+"wav": "testsets/en_say_train/175_Rishi.wav",
+"text": "Will the SIP bounce?"
+},
+{
+"wav": "testsets/en_say_train/176_Tara.wav",
+"text": "tell me where my emergency fund savings stand"
+},
+{
+"wav": "testsets/en_say_train/177_Aman.wav",
+"text": "I live in Delhi"
+},
+{
+"wav": "testsets/en_say_train/178_Rishi.wav",
+"text": "Am I doing fine on savings rate?"
+},
+{
+"wav": "testsets/en_say_train/179_Tara.wav",
+"text": "Why is my savings red"
+},
+{
+"wav": "testsets/en_say_train/180_Aman.wav",
+"text": "Where does my salary go?"
+},
+{
+"wav": "testsets/en_say_train/181_Rishi.wav",
+"text": "Talk me through bike EMI"
+},
+{
+"wav": "testsets/en_say_train/182_Tara.wav",
+"text": "I don't have term cover"
+},
+{
+"wav": "testsets/en_say_train/183_Aman.wav",
+"text": "can i take \u20b93,500 from hdfc for a phone?"
+},
+{
+"wav": "testsets/en_say_train/184_Rishi.wav",
+"text": "make the spending pot rs.7,000"
+},
+{
+"wav": "testsets/en_say_train/185_Tara.wav",
+"text": "why did my card bill get rejected?"
+},
+{
+"wav": "testsets/en_say_train/186_Aman.wav",
+"text": "what's my money health score"
+},
+{
+"wav": "testsets/en_say_train/187_Rishi.wav",
+"text": "Is my savings rate at a safe level?"
+},
+{
+"wav": "testsets/en_say_train/188_Tara.wav",
+"text": "Remind me before the card bill"
+},
+{
+"wav": "testsets/en_say_train/189_Aman.wav",
+"text": "show my salary plan"
+},
+{
+"wav": "testsets/en_say_train/190_Rishi.wav",
+"text": "Should I spend 1500 on a pair of shoes?"
+},
+{
+"wav": "testsets/en_say_train/191_Tara.wav",
+"text": "note \u20b9350 paid in cash for lunch"
+},
+{
+"wav": "testsets/en_say_train/192_Aman.wav",
+"text": "rate my rent ratio"
+},
+{
+"wav": "testsets/en_say_train/193_Rishi.wav",
+"text": "my auto debit failed, now what"
+},
+{
+"wav": "testsets/en_say_train/194_Tara.wav",
+"text": "what if i spend 3 thousand on something big?"
+},
+{
+"wav": "testsets/en_say_train/195_Aman.wav",
+"text": "money"
+},
+{
+"wav": "testsets/en_say_train/196_Rishi.wav",
+"text": "Put 4500 rupees in savings from salary"
+},
+{
+"wav": "testsets/en_say_train/197_Tara.wav",
+"text": "38 years old"
+},
+{
+"wav": "testsets/en_say_train/198_Aman.wav",
+"text": "Am I okay for the bills"
+},
+{
+"wav": "testsets/en_say_train/199_Rishi.wav",
+"text": "how are my goals doing?"
+},
+{
+"wav": "testsets/en_say_train/200_Tara.wav",
+"text": "Remind me on salary day to move \u20b94,000 to Kotak"
+},
+{
+"wav": "testsets/en_say_train/201_Aman.wav",
+"text": "how are my goals doing"
+},
+{
+"wav": "testsets/en_say_train/202_Rishi.wav",
+"text": "am i doing okay with money?"
+},
+{
+"wav": "testsets/en_say_train/203_Tara.wav",
+"text": "Will I reach my Goa goal in time?"
+},
+{
+"wav": "testsets/en_say_train/204_Aman.wav",
+"text": "How much can I spend per day"
+},
+{
+"wav": "testsets/en_say_train/205_Rishi.wav",
+"text": "will the all my bills bounce"
+},
+{
+"wav": "testsets/en_say_train/206_Tara.wav",
+"text": "2 people depend on me"
+},
+{
+"wav": "testsets/en_say_train/207_Aman.wav",
+"text": "Change my goals pot to 10000"
+},
+{
+"wav": "testsets/en_say_train/208_Rishi.wav",
+"text": "cash rs.80 tea"
+},
+{
+"wav": "testsets/en_say_train/209_Tara.wav",
+"text": "Make the spending pot 4.5k"
+},
+{
+"wav": "testsets/en_say_train/210_Aman.wav",
+"text": "Change my goals pot to rs.3,500"
+},
+{
+"wav": "testsets/en_say_train/211_Rishi.wav",
+"text": "scold me for shopping too much"
+},
+{
+"wav": "testsets/en_say_train/212_Tara.wav",
+"text": "Spent \u20b9180 cash on medicine"
+},
+{
+"wav": "testsets/en_say_train/213_Aman.wav",
+"text": "Will the all my bills bounce?"
+},
+{
+"wav": "testsets/en_say_train/214_Rishi.wav",
+"text": "What bills are due this week?"
+},
+{
+"wav": "testsets/en_say_train/215_Tara.wav",
+"text": "Can I buy a 12K gift?"
+},
+{
+"wav": "testsets/en_say_train/216_Aman.wav",
+"text": "Is it okay to buy a mixer for rs.5,000 right now?"
+},
+{
+"wav": "testsets/en_say_train/217_Rishi.wav",
+"text": "how much can i spend?"
+},
+{
+"wav": "testsets/en_say_train/218_Tara.wav",
+"text": "Can I buy a 35000 rupees pair of shoes?"
+},
+{
+"wav": "testsets/en_say_train/219_Aman.wav",
+"text": "what is my health score?"
+},
+{
+"wav": "testsets/en_say_train/220_Rishi.wav",
+"text": "Log rs.150 cash for bus ticket"
+},
+{
+"wav": "testsets/en_say_train/221_Tara.wav",
+"text": "Do I have \u20b912,000 to spare for a laptop"
+},
+{
+"wav": "testsets/en_say_train/222_Aman.wav",
+"text": "How much is in my laptop fund?"
+},
+{
+"wav": "testsets/en_say_train/223_Rishi.wav",
+"text": "Will spending 30 thousand tomorrow hurt my bills?"
+},
+{
+"wav": "testsets/en_say_train/224_Tara.wav",
+"text": "cheer me up, i saved money this week"
+},
+{
+"wav": "testsets/en_say_train/225_Aman.wav",
+"text": "do i have 10 thousand to spare for a gift?"
+},
+{
+"wav": "testsets/en_say_train/226_Rishi.wav",
+"text": "Tell me where my Goa savings stand"
+},
+{
+"wav": "testsets/en_say_train/227_Tara.wav",
+"text": "How much is safe to spend before payday?"
+},
+{
+"wav": "testsets/en_say_train/228_Aman.wav",
+"text": "can i take 1800 rupees from axis for a gift?"
+},
+{
+"wav": "testsets/en_say_train/229_Rishi.wav",
+"text": "Alert me before my card bill is due"
+},
+{
+"wav": "testsets/en_say_train/230_Tara.wav",
+"text": "Is there money in the account for the home loan EMI debit?"
+},
+{
+"wav": "testsets/en_say_train/231_Aman.wav",
+"text": "Yes, I invest monthly"
+},
+{
+"wav": "testsets/en_say_train/232_Rishi.wav",
+"text": "spare money till salary?"
+},
+{
+"wav": "testsets/en_say_train/233_Tara.wav",
+"text": "enough balance for EMIs?"
+},
+{
+"wav": "testsets/en_say_train/234_Aman.wav",
+"text": "Is my buffer in good shape?"
+},
+{
+"wav": "testsets/en_say_train/235_Rishi.wav",
+"text": "Am I okay for the SIP?"
+},
+{
+"wav": "testsets/en_say_train/236_Tara.wav",
+"text": "Lock my salary plan"
+},
+{
+"wav": "testsets/en_say_train/237_Aman.wav",
+"text": "Do I have 40K to spare for a headphones?"
+},
+{
+"wav": "testsets/en_say_train/238_Rishi.wav",
+"text": "Show my salary plan"
+},
+{
+"wav": "testsets/en_say_train/239_Tara.wav",
+"text": "How much is left to spend?"
+}
+]

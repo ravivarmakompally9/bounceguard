@@ -1,0 +1,20 @@
+# build outputs
+**/build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+# large models (shipped inside the APK release)
+android/app/src/main/assets/brain/*.litertlm
+android/app/src/main/assets/voice/stt-*/
+android/app/src/main/assets/voice/tts-*/
+# python
+__pycache__/
+.venv*/
+model/out/
+*.wav
+*.mp3
+.DS_Store

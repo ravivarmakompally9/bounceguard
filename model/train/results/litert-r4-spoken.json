@@ -1,0 +1,4136 @@
+{
+ "label": "litert-r4-spoken",
+ "bos": true,
+ "seconds": 49.3,
+ "overall": {
+  "n": 210,
+  "function": 79.0,
+  "amount": 81.6,
+  "exact": 59.0
+ },
+ "by_lang": {
+  "hg": {
+   "n": 52,
+   "function": 75.0,
+   "amount": 94.7,
+   "exact": 65.4
+  },
+  "hi": {
+   "n": 53,
+   "function": 90.6,
+   "amount": 84.2,
+   "exact": 71.7
+  },
+  "te": {
+   "n": 53,
+   "function": 77.4,
+   "amount": 68.4,
+   "exact": 49.1
+  },
+  "tg": {
+   "n": 52,
+   "function": 73.1,
+   "amount": 78.9,
+   "exact": 50.0
+  }
+ },
+ "predictions": [
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఫోన్ ఈ ఎనైకి సరిపడా డబ్బు ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>phone emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "రెపు నెట్ఫ్లిక్ క్యాన్సిల్ చేయ్యమని గుర్తు చేయ్యి",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "tomorrow",
+     "text": "cancel Netflix"
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>cancel Netflix<escape>,trigger:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "cancel Netflix",
+     "trigger": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "क्या 8000 का तोहफ़ा लेना ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:8000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "नहीं बाई गोल में पीछे हों मोटिवेट करो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>bike<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "bike",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "రూపాయలు 100000 పెదిట ప్రొబ్లం అవుతుందా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 100000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:100000,when:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 100000,
+     "when": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "नहींई बाय गोलमेन पीछे हू मोतीते करो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>goa<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "goa",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "आने वाले पेमेंट बताओ",
+   "call": {
+    "name": "list_bills",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:list_bills{}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "asr",
+   "query": "క్యాష్ లో మందులు కి అరవై రూపాయిలు",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 60,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:50,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 50,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "स्कैश से चेय के लिए 250 रुपय",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 250,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:250,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 250,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "asr",
+   "query": "క్యాష్లు కూరగాయలు క 350",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "groceries"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:350,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "క్యాష్ లో తేకి 450",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 450,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:450,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 450,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "te",
+   "kind": "asr",
+   "query": "పెళ్లి గోల్ లో వెనుకబడ్డ మోటివేట్ చే",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "wedding"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>wedding<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "wedding"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "सारी EMI भरने के पैसे हैं",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "పొదుపు సరిపోతుంద",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>bike emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "इंश्योरेंस ठीक है क्या",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "insurance"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "కారు ఈ ఎనకి ఎనౌకు మొనియు ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>car emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఖర్చుల పాట్ 3000 చేయి",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 3000
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:3000,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 3000,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఇన్సూరెన్స్ సరిపోతుందా",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "insurance"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "బౌన్స్ చార్జీలు ఎంత",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "स्पॉटिफाई संझो",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "spotify"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>spotify<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "spotify"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ఫోన్ ఈ ఎనయకి ఎనవగు మొనియు ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>phone emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "te",
+   "kind": "asr",
+   "query": "నాకు 28 ఏలు సొంత వ్యాపారం",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 28,
+     "job": "self_employed"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:28}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 28
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "te",
+   "kind": "asr",
+   "query": "రేపు నెట్ఫ్లిక్స్ క్యాన్సర్ చేయమని గుర్తు చేయి",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "tomorrow",
+     "text": "cancel Netflix"
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>cancel Netflix<escape>,trigger:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "cancel Netflix",
+     "trigger": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "గొల్సు పోతు 3000 చెయ్యి",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 3000
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:3000,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 3000,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "खर्च वाला हिस्सा 6000 रुपय करो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 6000
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:6000,pot:<escape>spending<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 6000,
+     "pot": "spending"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఈయనై భారం సరిపోతుంద",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "emi_income"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "asr",
+   "query": "టీవీ క 1000 అయఐదు 100 రూపాయలు పెట్టడం సరైనదేనా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1500
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:15000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 15000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "asr",
+   "query": "చీరాకి 2500 పెట్టడం సరైనదేనా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 2500
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:2500,from_account:<escape>chira<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 2500,
+     "from_account": "chira"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "मेरी उम्र अठाईस है अपना काम करता हूं",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 28,
+     "job": "self_employed"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:24,job:<escape>salaried<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 24,
+     "job": "salaried"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "25000 लगौन लैपटॉप पे ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 25000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:25000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 25000
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "बाउन्स का कितना चार्ज लगेगा",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "मेरी उम्र सताईस है अपना काम करता हूं",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 27,
+     "job": "self_employed"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:35,job:<escape>salaried<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 35,
+     "job": "salaried"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "రెప్పు నెట్ఫ్లిక్స్ క్యాంసీ చెయ్యమని గుర్తు చెయ్యి",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "tomorrow",
+     "text": "cancel Netflix"
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>cancel Netflix<escape>,trigger:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "cancel Netflix",
+     "trigger": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "फ़्री टू स्पेंड समझाओ",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>free_to_spend<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "te",
+   "kind": "asr",
+   "query": "నాకు 29 ఏళ్ళు సొంత వ్యాపారం",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 29,
+     "job": "self_employed"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:29,city:<escape>Mumbai<escape>,job:<escape>self_employed<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 29,
+     "city": "Mumbai",
+     "job": "self_employed"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "గోవా ట్రిప్ కి ఇంకా ఇంత కావాలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ల్యాప్ టాప్ కి ఇంకా ఎంత కావాలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "గోవా ట్రిక్కీ ఇంకా ఎంత కావాలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "इंश्योरेंस भरने लायक पैसा है",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ల్యా టాప్ కి ఇంక ఎంత కవలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఈ ఎనైలుకి సరిపడా డబ్బు ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "बाउंस का चरगे कितना लगेगा",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "लैपटॉप गोल में पीछे हों मोटिवेट करो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>laptop<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "laptop",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ల్యాప్ టాప్ గోల్ లో వెనకబద్ద మోతివతే చేయి",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>cancel gaming headset<escape>,trigger:<escape>before_bill<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "cancel gaming headset",
+     "trigger": "before_bill"
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "इस महीने कितना उदा सकता हूं",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "గోల్సు పోతూ 10000 చెయ్యి",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 10000
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>goa<escape>,target_amount:10000}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "goa",
+     "target_amount": 10000
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఖర్చుల పాట్ 12000 చేయ్యి",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 12000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:12000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 12000
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "क्या 9000 रुपये का लैपटॉप लेना ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 9000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:9000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 9000
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "कैश से चाय के लिए 500",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 500,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:500,category:<escape>food<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 500,
+     "category": "food"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "शादी गोल में पीछे हों मोटिवेट करो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "wedding"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>wedding<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "क्या 2000 पाच 100 का फोन लेना ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 2500
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:2000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 2000
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "खर्च वाला हिस्सा 1000 पाच 100 करो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 1500
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:1500,pot:<escape>spending<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 1500,
+     "pot": "spending"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "लैपटॉप के लिए और कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ఈ మంత్ ఎంతో వాదుకోవచ్చు",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:set_profile{dependants:1}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "dependants": 1
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "గోవా ట్రీప్ గోల్లో వెనక బద్ద మొతి ఒతి చేయ",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "goa"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "फिर तो स्पेनस समझो",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{language:<escape>es<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "language": "es"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "तय मत समझो",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   },
+   "raw": "<start_function_call>call:clarify{options:[<escape>free_to_spend<escape>,<escape>check_bill<escape>,<escape>goal_status<escape>]}<end_function_call>",
+   "pred": {
+    "name": "clarify",
+    "arguments": {
+     "options": [
+      "free_to_spend",
+      "check_bill",
+      "goal_status"
+     ]
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कैश से चेक के लिए 900 रूपए",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 900,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:900,from_account:<escape>sbi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 900,
+     "from_account": "sbi"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "క్యాష్ లో కూరగాయలు క రూపాయలు 750",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 750,
+     "category": "groceries"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:750,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 750,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "గొల్సు పోతు రూపాయలు 20000 చెయ్యి",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 20000
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:20000,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 20000,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "लैपटॉप के लिए और कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "शादी के लिए और कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>wedding<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "सारे बिल्स भरने के पैसे हैंड",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:100,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 100,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "asr",
+   "query": "క్యాష్ లో మందులుకి 900 రూపాయలు",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 900,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:900,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 900,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "कैश से चाय के लिए 900 रुपय",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 900,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:900,category:<escape>food<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 900,
+     "category": "food"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "अपल मत समझाओ",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>free_to_spend<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "इमरजेंसी फंड ठीक है क्या",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "buffer"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>emergency<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "कैश से नाश्ता के लिए 120 रुपय",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:120,category:<escape>food<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "food"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "కార్ ఈయనే కి ఎనోగు మొనే ఉంద",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>car emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "te",
+   "kind": "asr",
+   "query": "గోవా గోల్ లో వెనుకబడ్డ మోటివేట్ చేయి",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>goa<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "goa",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "కుకుమింగు పైమెన్స్ చూపించు",
+   "call": {
+    "name": "list_bills",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>emi_income<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "emi_income"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "रुपए 2500 लगनत व पेठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 2500
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:2500}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 2500
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఈ నెల ఎంత వడుకోవచ్చు",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "कल नेटफ्लिक्स कैंसल करने की याद दिलाना",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "tomorrow",
+     "text": "cancel Netflix"
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>cancel Netflix<escape>,trigger:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "cancel Netflix",
+     "trigger": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "asr",
+   "query": "రెంట్ కి సరిపడాడబ్బు ఉంద",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "rent"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>rent<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "rent"
+    }
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "te",
+   "kind": "asr",
+   "query": "రాబోయే చెల్లింపులు చూపించు",
+   "call": {
+    "name": "list_bills",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:list_bills{}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कार EMI भरने के पैसे हैं",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>car emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कैश से दोतोर के लिए 350",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "health"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:350,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "गोल् स्पोत 1800 कर दो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 1800
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:1800,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 1800,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ముప్పై అయఐదు 1000 పెతితే ప్రాబ్లెం అవుతుంద",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 35000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:25000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 25000
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ప్లైమక్స్ గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>playmax<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "te",
+   "kind": "asr",
+   "query": "స్ నెట్ ఫ్లిక్స్ గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>spotify<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "spotify"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఫ్రెంట్ కి సరిపడా డబ్బు ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "rent"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>free_to_spend<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "free_to_spend"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "इमरजेंसी फण्ंड के लिए कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>emergency<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "क्रेडिट कार्ड बिल भरने लायक पैसा है",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "card"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>card<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "card"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "గోలుసు పోతు ఏడు వెలుచే",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 7000
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "నేను ప్రతి నెల సిఫ చేస్తాను",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "invests_monthly": true
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{invests_monthly:true}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "invests_monthly": true
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "लैपटॉप के लिए और कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ౌస్ జరిగేసి ఎంత",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>free_to_spend<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "free_to_spend"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "क्या 3000 पाच 100 रूपये का लैपटॉप लेना ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 3500
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:3500}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 3500
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "bike EMI भरने लायक पैसा है",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>bike emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "te",
+   "kind": "asr",
+   "query": "నా సేవింగ్స్ గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "te",
+   "kind": "asr",
+   "query": "నాకు నలభై అయదు ఏళ్ళు సొంత వ్యాపార",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 45,
+     "job": "self_employed"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{dependants:500}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "dependants": 500
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఈ నెల ఎంత వాడుకోవచ్చు",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "मैं हर महीने सिफ करता हूँ",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "invests_monthly": true
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{invests_monthly:true}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "invests_monthly": true
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "हेल्थ स्कोर समझाओ",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "health_score"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>health_score<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "health_score"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "స్లైమత్సు గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>spotify<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "spotify"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "खर्च वाला हिस्सा 5000 रुपय करो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 5000
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:5000,pot:<escape>spending<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 5000,
+     "pot": "spending"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "इमरजेंसी फंड के लिए और कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>emergency<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "गोवा के लिए और कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "asr",
+   "query": "షూస్ కి 8000 రూపాయలు పెట్టడం సరైనదేనా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:8000,when:<escape>this_week<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000,
+     "when": "this_week"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "सिप भरने लायक पैसा है",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "sip"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>sip<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "sip"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "స్పాటిపై గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "spotify"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>spotify<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "spotify"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "इमरजेंसी फंड गोलमेन पीछे होन मोतिबतें करो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>emergency<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "emergency",
+     "kind": "goal_behind"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "గోవా కీ ఇంకా ఎంత కావాలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "గోల్సు పోటు 6000 చేయి",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 6000
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>goa<escape>,target_amount:6000}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "goa",
+     "target_amount": 6000
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "फ़ोन EMI भरने लायक पैसा है",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>phone emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "asr",
+   "query": "టీవీకి ప్ద్దెనిమిది 1000 పెట్టడం సరైనదేనా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 18000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:1000,when:<escape>next_month<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 1000,
+     "when": "next_month"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "कैश सिंचाई के लिए 120 रुपय",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:120,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "कैश से बस के लिए 120",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "transport"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:120,category:<escape>transport<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "transport"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "నేను ప్రతి నెలషవిఫ చేస్తను",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "invests_monthly": true
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{invests_monthly:true}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "invests_monthly": true
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "te",
+   "kind": "asr",
+   "query": "నెట్ ఫ్లిక్స్ గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>netflix<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "క్యాష్ లో అవుతొక్కి 600 రూపలు",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 600,
+     "category": "transport"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:600,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 600,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ఇన్వెస్ట్మెంట్స్ సరిపోతుందా",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "investing"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>investing<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "investing"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "बच्चा ठीक है क्या",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>baby<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "baby"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "संस्चार्ज समझाओ",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>sms_charge<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "क्या 8000 रुपये का हेडफ़ोन लेना ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:8000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 8000
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "खर्च वाला हिस्सा 4000 पाच 100 करो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 4500
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:4000,pot:<escape>spending<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 4000,
+     "pot": "spending"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "क्या 50000 का जूते लेना ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 50000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:50000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 50000
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "asr",
+   "query": "క్యాష్ లో బస్సు క 350",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "transport"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:350,category:<escape>transport<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "transport"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कैश से खाना के लिए 150",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 150,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:150,category:<escape>food<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 150,
+     "category": "food"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "गोल स्पोत सात पाच 1000 कर दो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 7500
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:750,category:<escape>health<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 750,
+     "category": "health"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "బైకి ఈనైకి ఎనవుగు మునిి ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>bike emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "bike emi"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "कैश से नाश्ता के लिए 180",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 180,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:180,category:<escape>food<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 180,
+     "category": "food"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "EMI भरने के पैसे हैं",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "शादी के लिए और कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>wedding<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "इस महीने कितना उड़ा सकता हूं",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "గోవా కి ఇంక ఎంత కవలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "गोल् स्पोत 6000 कर दो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 6000
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:6000,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 6000,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "రూపాయలు 18000 పెదితే ప్రాబ్లెం అవుతుందా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 18000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:18000,when:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 18000,
+     "when": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "పెళ్ళకి ఇంకా ఎంత కబలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>wedding<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "wedding"
+    }
+   }
+  },
+  {
+   "func": "list_bills",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "आने वाले पेमेंट्स बताओ",
+   "call": {
+    "name": "list_bills",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:list_bills{}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "గోవా ట్రిప్ కి ఇంకా ఎంత కవలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कार EMI भरने के पैसे हैं",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>car emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "car emi"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఖర్చుల పాట 12000 రూపాయలు చేయి",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 12000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:12000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 12000
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "క్యాష్ లోడ్ంచిుకి 350",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:350,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 350,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "200000 పెదిత ప్రొగ్వెం అవుతుందా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 200000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:200000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 200000
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "హెల్ప్ స్కోరు గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "health_score"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>health_score<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "health_score"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "खर्च वाला हिस्सा 15000 रुपये करो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 15000
+    }
+   },
+   "raw": "<start_function_call>call:salary_plan{action:<escape>change<escape>,amount:15000,pot:<escape>spending<escape>}<end_function_call>",
+   "pred": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "amount": 15000,
+     "pot": "spending"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "పెళ్లి గోల్ లో వెనక బద్ద ముతివత చెయి",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "wedding"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>wedding<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "wedding"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "बाउं्स का कितना चार्ज लगेगा",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "కొత్త బై కి ఇంకా ఎంత కావాలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>bike<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "bike"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "क्या 45000 रुपये का टीवी लेना ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 45000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:45000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 45000
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "te",
+   "kind": "asr",
+   "query": "నాకు 36 ఏళ్ళు సొంత వ్యాపారం",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 36,
+     "job": "self_employed"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:36}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 36
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "క్యాష్ లో తిఫింగ క 800 రూపాయలు",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 800,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:800,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 800,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "te",
+   "kind": "asr",
+   "query": "హెల్త్ స్కోరు గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "health_score"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>health_score<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "health_score"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "సంంసు చర్గే గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>sms_charge<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "200000 रुपय लगॉन फ़ोन पे ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 200000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:200000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 200000
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "asr",
+   "query": "క్యాష్ లో కూరగాయలు కి 450",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 450,
+     "category": "groceries"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:450,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 450,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఇన్వెస్ట్మెంట్ సరిపోతుందా",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "investing"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>investing<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "investing"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "समस्टर के साछों",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "sms_charge"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:22}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 22
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "गोवल्सपोत 9000 कर दो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 9000
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:9000,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 9000,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कल नेटफ़्लिक्स कैंसिल करने की याद दिलना",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "tomorrow",
+     "text": "cancel Netflix"
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>cancel Netflix<escape>,trigger:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "cancel Netflix",
+     "trigger": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "इस महीने कितना उदा सकता हूं",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "asr",
+   "query": "చిరా కి 80000 పెట్టడం సరైనదేనా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 80000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:80000,from_account:<escape>sbi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 80000,
+     "from_account": "sbi"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "पEMI का बोझ ठीक है क्या",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "emi_income"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>emi_income<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "emi_income"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఈ ఎనైలుకి సరిపడా డబ్బు ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "इंश्योरेंस भरने के पैसे हैं",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "रुपय 7500 लगॉन हेरफोन इसपे ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 7500
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:7500}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 7500
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "25000 పెదితే ప్రొబ్లెం అవుతుంద",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 25000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:25000,when:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 25000,
+     "when": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "बाउन्स का चरगे कितना लगेगा",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "add_reminder",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कल नेटफ़्लिक्स कैंसिल करने की याद दे लेना",
+   "call": {
+    "name": "add_reminder",
+    "arguments": {
+     "trigger": "tomorrow",
+     "text": "cancel Netflix"
+    }
+   },
+   "raw": "<start_function_call>call:add_reminder{text:<escape>cancel Netflix<escape>,trigger:<escape>tomorrow<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_reminder",
+    "arguments": {
+     "text": "cancel Netflix",
+     "trigger": "tomorrow"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "te",
+   "kind": "asr",
+   "query": "యాప్టాప్ గోల్ లో వెనుగ వడ్డ మోటివేటు చేయి",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "laptop"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "సేవింగ్స్ సరిపోతుందా",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "लैपटॉप गोल्मेन पीछे होन मुतिबतें करो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "te",
+   "kind": "asr",
+   "query": "అన్ని బిల్లులుకిీ సరిపడ డబ్బు ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "पीएमआई का बोझ ठीक है क्या",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "emi_income"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>income<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "income"
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "te",
+   "kind": "asr",
+   "query": "బౌన్స్ ఛార్జీలు ఎంత",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "मेरी उम्र इक्कीस है अपना काम करता हूं",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 21,
+     "job": "self_employed"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:18,city:<escape>Ahmedabad<escape>,job:<escape>salaried<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 18,
+     "city": "Ahmedabad",
+     "job": "salaried"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "120000 लगौनतव पे ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 120000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:120000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 120000
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "पीएमआई का बोझ ठीक है क्या",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "emi_income"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>income<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "income"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "అన్ని వియనలుకి ఎనౌగు మొనియు ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all_emis<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all_emis"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "गोवा ट्रिप के लिए और कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कैश से सब्जी के लिए 200",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 200,
+     "category": "groceries"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:200,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 200,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "asr",
+   "query": "కియాశిలో పీకి యాభై",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 50,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:41}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 41
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ఈ మ ఎంత వాదుకోచు",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:list_bills{period:<escape>month<escape>}<end_function_call>",
+   "pred": {
+    "name": "list_bills",
+    "arguments": {
+     "period": "month"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "सेविंग्स ठीक है क्या",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "सारे बिल भरने लायक पैसा है",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>all<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "all"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "సేవింగ్స్ సరిపోతుందా",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "35000 लगॉन गिफ़्ट पे ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 35000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:35000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 35000
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఖర్చుల పాట ఇరవై అయఐదు 1000 రూపాయలు చేయి",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 25000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:25000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 25000
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "गोवा ट्रिप डोलमेन पीछे होोंन मोतेते करो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "goa"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>goa<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "goa"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "20000 పెదిత ప్రాబ్లం అవుతుందా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 20000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:20000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 20000
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "कैश से नाश्ता के लिए साठ रुपए",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 60,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:80,category:<escape>food<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 80,
+     "category": "food"
+    }
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "मैं हर महीने सिफ करता हूं",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "invests_monthly": true
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{invests_monthly:true}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "invests_monthly": true
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "క్యాష్ లో అఔతొకి రూపాయలు 900",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 900,
+     "category": "transport"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:900,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 900,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "मेरी सेविंग समझो",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "సేవింగ్ సరిపోతుందా",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   },
+   "raw": "<start_function_call>call:health_status{meter:<escape>savings_rate<escape>}<end_function_call>",
+   "pred": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "savings_rate"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "नेटफ़्लिक समझाओ",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>netflix<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "netflix"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "गो अल स्पोत 7000 कर दो",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "goals",
+     "amount": 7000
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:7000,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 7000,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "explain",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ప్రైమస్సు గురించి చెప్పు",
+   "call": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   },
+   "raw": "<start_function_call>call:explain{item:<escape>playmax<escape>}<end_function_call>",
+   "pred": {
+    "name": "explain",
+    "arguments": {
+     "item": "playmax"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "asr",
+   "query": "టీవీకి 9000 పెట్టడం సరైనదేనా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 9000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:9000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 9000
+    }
+   }
+  },
+  {
+   "func": "free_to_spend",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "इस महीने कितना उड़ा सकता हूँ",
+   "call": {
+    "name": "free_to_spend",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:free_to_spend{}<end_function_call>",
+   "pred": {
+    "name": "free_to_spend",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ఎమర్జెన్సీ ఫండ గోల్ లో వెనక వద్ద మొతివతె చెయ్యి",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{by_date:<escape>mar<escape>,name:<escape>emergency<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "by_date": "mar",
+     "name": "emergency"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "20000 लगोनधदी पे ठीक रहेगा",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 20000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:20000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 20000
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कैश से सब्जी के लिए रुपय 200",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 200,
+     "category": "groceries"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:200,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 200,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "క్యాష్లో తిఫిన్ కి రూపాయలు 400",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 400,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:400,category:<escape>shopping<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 400,
+     "category": "shopping"
+    }
+   }
+  },
+  {
+   "func": "health_status",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "इंश्योरेंस ठीक है क्या",
+   "call": {
+    "name": "health_status",
+    "arguments": {
+     "meter": "insurance"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>insurance<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "insurance"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "te",
+   "kind": "asr",
+   "query": "క్యాష్ లో భోజనంకి అరవై రూపాయలు",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 60,
+     "category": "food"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:50,category:<escape>food<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 50,
+     "category": "food"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "लैपटॉप के लिए और कितना चाहिए",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>laptop<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "laptop"
+    }
+   }
+  },
+  {
+   "func": "check_bill",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ఫోన్ ఈయనైకి ఎనౌకు మొనియు ఉందా",
+   "call": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   },
+   "raw": "<start_function_call>call:check_bill{bill:<escape>phone emi<escape>}<end_function_call>",
+   "pred": {
+    "name": "check_bill",
+    "arguments": {
+     "bill": "phone emi"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ల్యాప్ టాప్ కి 20000 పెట్టడం సరైనదేనా",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 20000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:20000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 20000
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "te",
+   "kind": "asr",
+   "query": "కొత్త బైక్ గోల్ లో వెనుకబడ్డ మోటివేట్ చేయి",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "bike"
+    }
+   },
+   "raw": "<start_function_call>call:add_goal{name:<escape>bike<escape>}<end_function_call>",
+   "pred": {
+    "name": "add_goal",
+    "arguments": {
+     "name": "bike"
+    }
+   }
+  },
+  {
+   "func": "goal_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "ఎమర్జెన్సీ ఫండ్ కి ఇంక ఎంత కొవలి",
+   "call": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:goal_status{goal:<escape>emergency<escape>}<end_function_call>",
+   "pred": {
+    "name": "goal_status",
+    "arguments": {
+     "goal": "emergency"
+    }
+   }
+  },
+  {
+   "func": "salary_plan",
+   "lang": "te",
+   "kind": "asr",
+   "query": "ఖర్చులో పాటు 2000 అయఐదు 100 రూపాయలు చే",
+   "call": {
+    "name": "salary_plan",
+    "arguments": {
+     "action": "change",
+     "pot": "spending",
+     "amount": 2500
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:2000,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 2000,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "check_spend",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "100000 రూపలు పెతితే ప్రభ్యం అవుతుంద",
+   "call": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 100000
+    }
+   },
+   "raw": "<start_function_call>call:check_spend{amount:100000}<end_function_call>",
+   "pred": {
+    "name": "check_spend",
+    "arguments": {
+     "amount": 100000
+    }
+   }
+  },
+  {
+   "func": "bounce_status",
+   "lang": "tg",
+   "kind": "asr",
+   "query": "బౌన్స్ చర్గిసు ఎంత",
+   "call": {
+    "name": "bounce_status",
+    "arguments": {}
+   },
+   "raw": "<start_function_call>call:bounce_status{}<end_function_call>",
+   "pred": {
+    "name": "bounce_status",
+    "arguments": {}
+   }
+  },
+  {
+   "func": "set_profile",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "मेरी उम्र पैतालीस है अपना काम करता हूँ",
+   "call": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 45,
+     "job": "self_employed"
+    }
+   },
+   "raw": "<start_function_call>call:set_profile{age:41,job:<escape>salaried<escape>}<end_function_call>",
+   "pred": {
+    "name": "set_profile",
+    "arguments": {
+     "age": 41,
+     "job": "salaried"
+    }
+   }
+  },
+  {
+   "func": "log_cash",
+   "lang": "hg",
+   "kind": "asr",
+   "query": "कैश से सब्जी के लिए रुपए 120",
+   "call": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "groceries"
+    }
+   },
+   "raw": "<start_function_call>call:log_cash{amount:120,category:<escape>groceries<escape>}<end_function_call>",
+   "pred": {
+    "name": "log_cash",
+    "arguments": {
+     "amount": 120,
+     "category": "groceries"
+    }
+   }
+  },
+  {
+   "func": "coach",
+   "lang": "hi",
+   "kind": "asr",
+   "query": "इमरजेंसी फंडबोल में पीछे हम मोटिवेट करो",
+   "call": {
+    "name": "coach",
+    "arguments": {
+     "kind": "goal_behind",
+     "goal": "emergency"
+    }
+   },
+   "raw": "<start_function_call>call:coach{goal:<escape>emergency<escape>,kind:<escape>goal_behind<escape>}<end_function_call>",
+   "pred": {
+    "name": "coach",
+    "arguments": {
+     "goal": "emergency",
+     "kind": "goal_behind"
+    }
+   }
+  }
+ ]
+}
